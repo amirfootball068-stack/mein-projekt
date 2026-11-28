@@ -39,21 +39,25 @@ const pruefen = <T extends {von: number}>(l: T[]): T[] => {
 
 // Querformat-Bilder: Fokuspunkt (Gesicht) landet mittig zwischen Titel und Untertitel
 const FOKUS_Y = 830;
-const BILD_SEITE: Record<string, number> = {"r_bank.jpg": 2576 / 1357, "r_lucia.jpg": 2576 / 1344, "r_motorrad.jpg": 2576 / 1348, "r_zaun.jpg": 2576 / 1420, "r_sumpf.jpg": 2576 / 1431};
+const BILD_SEITE: Record<string, number> = {
+  "r_bank.jpg": 4557 / 2300, "r_zaun.jpg": 4353 / 2300, "r_lucia.jpg": 4598 / 2300,
+  "n_lucia.jpg": 4089 / 2300, "n_sumpf.jpg": 4089 / 2300, "n_gewehr.jpg": 4089 / 2300, "n_motorrad.jpg": 4089 / 2300,
+};
 
+// zoom < 1: Bild wird kaum hochgerechnet → schaerfer (Rest: unscharfer Hintergrund)
 const SZENEN: Szene[] = pruefen([
-  {von: 0, bild: B("r_bank.jpg"), fx: [0.4, 0.55], fy: 0.1, zoom: [0.9, 0.98], ursprung: ["", ""], titel: "DAS GEFÄHRLICHSTE PAAR", klein: "IN LEONIDA?", farbe: PINK, glitch: true},
-  {von: wort("Lucia Caminos"), bild: B("r_lucia.jpg"), fx: [0.79, 0.78], fy: 0.27, zoom: [1.0, 1.1], ursprung: ["", ""], titel: "LUCIA CAMINOS", klein: "KÄMPFT, SEIT SIE LAUFEN KANN", farbe: TUERKIS},
-  {von: wort("Sie hat für"), bild: B("r_lucia.jpg"), fx: [0.77, 0.77], fy: 0.2, zoom: [1.15, 1.25], ursprung: ["", ""], titel: "GEFÄNGNIS", titelBei: wort("Gefängnis"), klein: "RAUS DURCH PURES GLÜCK", farbe: PINK},
-  {von: wort("Jason Duval"), bild: B("r_motorrad.jpg"), fx: [0.68, 0.7], fy: 0.14, zoom: [0.95, 1.05], ursprung: ["", ""], titel: "JASON DUVAL", klein: "AUFGEWACHSEN UNTER GAUNERN", farbe: TUERKIS},
-  {von: wort("Gelandet"), bild: B("r_motorrad.jpg"), fx: [0.62, 0.68], fy: 0.3, zoom: [1.3, 1.4], ursprung: ["", ""], titel: "EX-SOLDAT", klein: "HANDLANGER IN DEN KEYS"},
-  {von: wort("Zwei Menschen"), bild: B("r_bank.jpg"), fx: [0.6, 0.55], fy: 0.28, zoom: [1.0, 1.06], ursprung: ["", ""], titel: "DAS SPIEL IST", klein: "GEGEN SIE GEZINKT", farbe: PINK},
-  {von: wort("Dann geht"), bild: B("r_bank.jpg"), fx: [0.3, 0.32], fy: 0.13, zoom: [1.05, 1.15], ursprung: ["", ""], titel: "EIN LEICHTER COUP …", glitch: true},
-  {von: wort("schief") - 0.02, bild: B("r_zaun.jpg"), fx: [0.55, 0.55], fy: 0.42, zoom: [1.0, 1.1], ursprung: ["", ""], titel: "… GEHT SCHIEF.", farbe: PINK, glitch: true},
-  {von: wort("Verschwörung"), bild: B("r_zaun.jpg"), fx: [0.22, 0.3], fy: 0.4, zoom: [0.95, 1.0], ursprung: ["", ""], titel: "VERSCHWÖRUNG", klein: "QUER DURCH LEONIDA", farbe: PINK},
-  {von: wort("Ihre einzige"), bild: B("r_sumpf.jpg"), fx: [0.49, 0.5], fy: 0.2, zoom: [1.05, 1.15], ursprung: ["", ""], titel: "VERTRAUEN", klein: "= ÜBERLEBEN", farbe: TUERKIS},
-  {von: wort("Aber in"), bild: B("r_lucia.jpg"), fx: [0.5, 0.68], fy: 0.38, zoom: [0.95, 1.0], ursprung: ["", ""], titel: "VERRAT?", titelBei: wort("Verrat"), farbe: PINK, glitch: true},
-  {von: wort("Du hast"), bild: B("r_sumpf.jpg"), fx: [0.5, 0.52], fy: 0.15, zoom: [0.8, 0.86], ursprung: ["", ""], titel: "VERTRAUEN ODER VERRAT?", klein: "OHNE SPOILER ↓", farbe: PINK},
+  {von: 0, bild: B("r_bank.jpg"), fx: [0.4, 0.55], fy: 0.1, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "DAS GEFÄHRLICHSTE PAAR", klein: "IN LEONIDA?", farbe: PINK, glitch: true},
+  {von: wort("Lucia Caminos"), bild: B("n_lucia.jpg"), fx: [0.28, 0.29], fy: 0.27, zoom: [0.85, 0.92], ursprung: ["", ""], titel: "LUCIA CAMINOS", klein: "KÄMPFT, SEIT SIE LAUFEN KANN", farbe: TUERKIS},
+  {von: wort("Sie hat für"), bild: B("n_lucia.jpg"), fx: [0.35, 0.6], fy: 0.32, zoom: [0.8, 0.84], ursprung: ["", ""], titel: "GEFÄNGNIS", titelBei: wort("Gefängnis"), klein: "RAUS DURCH PURES GLÜCK", farbe: PINK},
+  {von: wort("Jason Duval"), bild: B("n_motorrad.jpg"), fx: [0.64, 0.65], fy: 0.14, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "JASON DUVAL", klein: "AUFGEWACHSEN UNTER GAUNERN", farbe: TUERKIS},
+  {von: wort("Gelandet"), bild: B("n_gewehr.jpg"), fx: [0.3, 0.34], fy: 0.35, zoom: [0.85, 0.93], ursprung: ["", ""], titel: "EX-SOLDAT", klein: "HANDLANGER IN DEN KEYS"},
+  {von: wort("Zwei Menschen"), bild: B("r_bank.jpg"), fx: [0.6, 0.56], fy: 0.25, zoom: [0.85, 0.88], ursprung: ["", ""], titel: "DAS SPIEL IST", klein: "GEGEN SIE GEZINKT", farbe: PINK},
+  {von: wort("Dann geht"), bild: B("r_bank.jpg"), fx: [0.3, 0.32], fy: 0.13, zoom: [0.95, 1.02], ursprung: ["", ""], titel: "EIN LEICHTER COUP …", glitch: true},
+  {von: wort("schief") - 0.02, bild: B("r_zaun.jpg"), fx: [0.55, 0.55], fy: 0.42, zoom: [0.9, 0.98], ursprung: ["", ""], titel: "… GEHT SCHIEF.", farbe: PINK, glitch: true},
+  {von: wort("Verschwörung"), bild: B("r_zaun.jpg"), fx: [0.22, 0.3], fy: 0.4, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "VERSCHWÖRUNG", klein: "QUER DURCH LEONIDA", farbe: PINK},
+  {von: wort("Ihre einzige"), bild: B("n_sumpf.jpg"), fx: [0.47, 0.48], fy: 0.22, zoom: [0.9, 0.97], ursprung: ["", ""], titel: "VERTRAUEN", klein: "= ÜBERLEBEN", farbe: TUERKIS},
+  {von: wort("Aber in"), bild: B("r_lucia.jpg"), fx: [0.5, 0.68], fy: 0.38, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "VERRAT?", titelBei: wort("Verrat"), farbe: PINK, glitch: true},
+  {von: wort("Du hast"), bild: B("n_sumpf.jpg"), fx: [0.5, 0.52], fy: 0.2, zoom: [0.76, 0.8], ursprung: ["", ""], titel: "VERTRAUEN ODER VERRAT?", klein: "OHNE SPOILER ↓", farbe: PINK},
 ]);
 
 /** Querformat-Bild im Hochformat: unscharfer Hintergrund + scharfes Bild, Fokuspunkt (Gesicht) in der Mitte */

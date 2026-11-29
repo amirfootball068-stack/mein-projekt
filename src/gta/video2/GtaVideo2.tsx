@@ -46,21 +46,24 @@ const BILD_SEITE: Record<string, number> = {
 
 // zoom < 1: Bild wird kaum hochgerechnet → schaerfer (Rest: unscharfer Hintergrund)
 const SZENEN: Szene[] = pruefen([
-  {von: 0, bild: B("r_bank.jpg"), fx: [0.4, 0.55], fy: 0.1, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "DAS GEFÄHRLICHSTE PAAR", klein: "IN LEONIDA?", farbe: PINK, glitch: true},
-  {von: wort("Lucia Caminos"), bild: B("n_lucia.jpg"), fx: [0.28, 0.29], fy: 0.27, zoom: [0.85, 0.92], ursprung: ["", ""], titel: "LUCIA CAMINOS", klein: "KÄMPFT, SEIT SIE LAUFEN KANN", farbe: TUERKIS},
-  {von: wort("Sie hat für"), bild: B("n_lucia.jpg"), fx: [0.35, 0.6], fy: 0.32, zoom: [0.8, 0.84], ursprung: ["", ""], titel: "GEFÄNGNIS", titelBei: wort("Gefängnis"), klein: "RAUS DURCH PURES GLÜCK", farbe: PINK},
-  {von: wort("Jason Duval"), bild: B("n_motorrad.jpg"), fx: [0.64, 0.65], fy: 0.14, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "JASON DUVAL", klein: "AUFGEWACHSEN UNTER GAUNERN", farbe: TUERKIS},
-  {von: wort("Gelandet"), bild: B("n_gewehr.jpg"), fx: [0.3, 0.34], fy: 0.35, zoom: [0.85, 0.93], ursprung: ["", ""], titel: "EX-SOLDAT", klein: "HANDLANGER IN DEN KEYS"},
-  {von: wort("Zwei Menschen"), bild: B("r_bank.jpg"), fx: [0.6, 0.56], fy: 0.25, zoom: [0.85, 0.88], ursprung: ["", ""], titel: "DAS SPIEL IST", klein: "GEGEN SIE GEZINKT", farbe: PINK},
-  {von: wort("Dann geht"), bild: B("r_bank.jpg"), fx: [0.3, 0.32], fy: 0.13, zoom: [0.95, 1.02], ursprung: ["", ""], titel: "EIN LEICHTER COUP …", glitch: true},
-  {von: wort("schief") - 0.02, bild: B("r_zaun.jpg"), fx: [0.55, 0.55], fy: 0.42, zoom: [0.9, 0.98], ursprung: ["", ""], titel: "… GEHT SCHIEF.", farbe: PINK, glitch: true},
-  {von: wort("Verschwörung"), bild: B("r_zaun.jpg"), fx: [0.22, 0.3], fy: 0.4, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "VERSCHWÖRUNG", klein: "QUER DURCH LEONIDA", farbe: PINK},
-  {von: wort("Ihre einzige"), bild: B("n_sumpf.jpg"), fx: [0.47, 0.48], fy: 0.22, zoom: [0.9, 0.97], ursprung: ["", ""], titel: "VERTRAUEN", klein: "= ÜBERLEBEN", farbe: TUERKIS},
-  {von: wort("Aber in"), bild: B("r_lucia.jpg"), fx: [0.5, 0.68], fy: 0.38, zoom: [0.85, 0.9], ursprung: ["", ""], titel: "VERRAT?", titelBei: wort("Verrat"), farbe: PINK, glitch: true},
-  {von: wort("Du hast"), bild: B("n_sumpf.jpg"), fx: [0.5, 0.52], fy: 0.2, zoom: [0.76, 0.8], ursprung: ["", ""], titel: "VERTRAUEN ODER VERRAT?", klein: "OHNE SPOILER ↓", farbe: PINK},
+  {von: 0, bild: B("r_bank.jpg"), fx: [0.34, 0.42], fy: 0.1, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "DAS GEFÄHRLICHSTE PAAR", klein: "IN LEONIDA?", farbe: PINK, glitch: true},
+  {von: wort("Lucia Caminos"), bild: B("n_lucia.jpg"), fx: [0.28, 0.29], fy: 0.27, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "LUCIA CAMINOS", klein: "KÄMPFT, SEIT SIE LAUFEN KANN", farbe: TUERKIS},
+  {von: wort("Sie hat für"), bild: B("n_lucia.jpg"), fx: [0.35, 0.6], fy: 0.32, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "GEFÄNGNIS", titelBei: wort("Gefängnis"), klein: "RAUS DURCH PURES GLÜCK", farbe: PINK},
+  {von: wort("Jason Duval"), bild: B("n_motorrad.jpg"), fx: [0.64, 0.65], fy: 0.14, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "JASON DUVAL", klein: "AUFGEWACHSEN UNTER GAUNERN", farbe: TUERKIS},
+  {von: wort("Gelandet"), bild: B("n_gewehr.jpg"), fx: [0.3, 0.34], fy: 0.35, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "EX-SOLDAT", klein: "HANDLANGER IN DEN KEYS"},
+  {von: wort("Zwei Menschen"), bild: B("r_bank.jpg"), fx: [0.64, 0.7], fy: 0.25, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "DAS SPIEL IST", klein: "GEGEN SIE GEZINKT", farbe: PINK},
+  {von: wort("Dann geht"), bild: B("r_bank.jpg"), fx: [0.3, 0.32], fy: 0.13, zoom: [1.08, 1.14], ursprung: ["", ""], titel: "EIN LEICHTER COUP …", glitch: true},
+  {von: wort("schief") - 0.02, bild: B("r_zaun.jpg"), fx: [0.55, 0.55], fy: 0.42, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "… GEHT SCHIEF.", farbe: PINK, glitch: true},
+  {von: wort("Verschwörung"), bild: B("r_zaun.jpg"), fx: [0.22, 0.3], fy: 0.4, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "VERSCHWÖRUNG", klein: "QUER DURCH LEONIDA", farbe: PINK},
+  {von: wort("Ihre einzige"), bild: B("n_sumpf.jpg"), fx: [0.47, 0.48], fy: 0.22, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "VERTRAUEN", klein: "= ÜBERLEBEN", farbe: TUERKIS},
+  {von: wort("Aber in"), bild: B("r_lucia.jpg"), fx: [0.7, 0.78], fy: 0.38, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "VERRAT?", titelBei: wort("Verrat"), farbe: PINK, glitch: true},
+  {von: wort("Du hast"), bild: B("n_sumpf.jpg"), fx: [0.5, 0.52], fy: 0.2, zoom: [1.00, 1.05], ursprung: ["", ""], titel: "VERTRAUEN ODER VERRAT?", klein: "OHNE SPOILER ↓", farbe: PINK},
 ]);
 
-/** Querformat-Bild im Hochformat: unscharfer Hintergrund + scharfes Bild, Fokuspunkt (Gesicht) in der Mitte */
+/** Bild-Fenster: schwarzer Bereich oben (Titel), scharfes Bild in der Mitte, Untertitel unten.
+ *  Das Bild wird kaum vergroessert (Fensterhoehe < Originalhoehe) → bleibt scharf. */
+const FENSTER_TOP = 0;
+const FENSTER_H = 1920; // Bild fuellt den ganzen Bildschirm
 const Bild: React.FC<{s: Szene; dauer: number}> = ({s, dauer}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -70,22 +73,22 @@ const Bild: React.FC<{s: Szene; dauer: number}> = ({s, dauer}) => {
   const fx = s.fx ? s.fx[0] + (s.fx[1] - s.fx[0]) * p : 0.5;
   const fy = s.fy ?? 0.4;
   const seite = BILD_SEITE[s.bild.split("/").pop() ?? ""] ?? 16 / 9;
-  const h = 1920 * z;
+  const h = FENSTER_H * z;
   const w = h * seite;
   const left = Math.min(0, Math.max(1080 - w, 540 - fx * w));
-  const top = Math.min(1920 * 0.42, Math.max(1920 - h, FOKUS_Y - fy * h));
-  // Glitch beim Schnitt: kurzer Versatz + Aufhellen
+  const top = Math.min(0, Math.max(FENSTER_H - h, 830 - fy * h));
   const stoss = 1 - Math.min(1, t / 0.12);
   const versatz = stoss * 18 * Math.sin(frame * 7);
   const glitchBalken = s.glitch && zufall(Math.floor(t * 8)) > 0.7;
-  const rand = "linear-gradient(transparent 0%, black 9%, black 91%, transparent 100%)";
+  const rand = "none";
   return (
-    <AbsoluteFill style={{overflow: "hidden", filter: `brightness(${1 + 0.6 * stoss}) contrast(1.08) saturate(1.1)`, transform: `translateX(${versatz}px)`}}>
-      <Img src={staticFile(s.bild)} style={{position: "absolute", inset: -60, width: 1200, height: 2040, objectFit: "cover", objectPosition: `${fx * 100}% 50%`, filter: "blur(38px) brightness(0.45)"}} />
-      <Img src={staticFile(s.bild)} style={{position: "absolute", left, top, width: w, height: h, WebkitMaskImage: rand, maskImage: rand}} />
-      {glitchBalken ? (
-        <div style={{position: "absolute", left: 0, right: 0, top: `${zufall(Math.floor(t * 8) + 3) * 90}%`, height: 40 + zufall(Math.floor(t * 8) + 5) * 60, background: `linear-gradient(90deg, ${PINK}55, ${TUERKIS}55)`, mixBlendMode: "screen", transform: `translateX(${(zufall(frame) - 0.5) * 80}px)`}} />
-      ) : null}
+    <AbsoluteFill style={{background: "#000", transform: `translateX(${versatz}px)`}}>
+      <div style={{position: "absolute", left: 0, top: FENSTER_TOP, width: 1080, height: FENSTER_H, overflow: "hidden", WebkitMaskImage: rand, maskImage: rand, filter: `brightness(${1 + 0.6 * stoss}) contrast(1.06) saturate(1.08)`}}>
+        <Img src={staticFile(s.bild)} style={{position: "absolute", left, top, width: w, height: h}} />
+        {glitchBalken ? (
+          <div style={{position: "absolute", left: 0, right: 0, top: `${zufall(Math.floor(t * 8) + 3) * 90}%`, height: 40 + zufall(Math.floor(t * 8) + 5) * 60, background: `linear-gradient(90deg, ${PINK}55, ${TUERKIS}55)`, mixBlendMode: "screen", transform: `translateX(${(zufall(frame) - 0.5) * 80}px)`}} />
+        ) : null}
+      </div>
     </AbsoluteFill>
   );
 };
@@ -116,7 +119,7 @@ const Titel: React.FC<{s: Szene; t: number; bis: number}> = ({s, t, bis}) => {
   const wackeln = (1 - p) * 10 * Math.sin(t * 90);
   const kleinO = ein(t, t0 + 0.25, 0.3);
   return (
-    <div style={{position: "absolute", top: 300, left: 0, right: 0, textAlign: "center", transform: `translateX(${wackeln}px)`}}>
+    <div style={{position: "absolute", top: 1490, left: 0, right: 0, textAlign: "center", transform: `translateX(${wackeln}px)`}}>
       <div
         style={{
           fontFamily: SCHRIFT,
@@ -197,7 +200,7 @@ export const GtaVideo2: React.FC = () => {
       })}
       <Korn />
       {/* dunkler Verlauf oben, damit die Titel immer lesbar sind */}
-      <AbsoluteFill style={{background: "linear-gradient(rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 22%, rgba(0,0,0,0) 38%)"}} />
+      <AbsoluteFill style={{background: "linear-gradient(rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 72%, rgba(0,0,0,0.8) 100%)"}} />
       {SZENEN.map((s, i) => (
         <Titel key={i} s={s} t={t} bis={i + 1 < SZENEN.length ? SZENEN[i + 1].von : GTA2_DAUER} />
       ))}

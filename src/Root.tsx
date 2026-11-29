@@ -7,6 +7,7 @@ import {Profilbild} from "./profilbild/Profilbild";
 import {Folge1, FOLGE1_DAUER} from "./serie/folge1/Folge1";
 import {GtaVideo1, GTA1_DAUER} from "./gta/video1/GtaVideo1";
 import {GtaVideo2, GTA2_DAUER} from "./gta/video2/GtaVideo2";
+import {Kamera17Folge1, K17F1_DAUER} from "./kamera17/folge1/Kamera17Folge1";
 
 const FPS = 30;
 const hochkant = {width: 1080, height: 1920, fps: FPS};
@@ -17,6 +18,7 @@ export const Root: React.FC = () => (
     <Composition id="MeinVideo" component={MeinVideo} durationInFrames={Math.ceil(MEIN_VIDEO_DAUER * FPS)} {...hochkant} />
     {/* GTA-Account, Video 1 */}
     <Composition id="GtaVideo1" component={GtaVideo1} durationInFrames={Math.ceil(GTA1_DAUER * FPS)} {...hochkant} />
+    <Composition id="Kamera17Folge1" component={Kamera17Folge1} durationInFrames={Math.ceil(K17F1_DAUER * 30)} {...hochkant} />
     <Composition id="GtaVideo2" component={GtaVideo2} durationInFrames={Math.ceil(GTA2_DAUER * FPS)} {...hochkant} />
     {/* Serie „Die perfekte Açaí-Bowl“ (Instagram Reels) */}
     <Composition id="Folge1" component={Folge1} durationInFrames={Math.ceil(FOLGE1_DAUER * FPS)} {...hochkant} />

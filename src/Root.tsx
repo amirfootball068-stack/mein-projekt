@@ -9,6 +9,7 @@ import {GtaVideo1, GTA1_DAUER} from "./gta/video1/GtaVideo1";
 import {GtaVideo2, GTA2_DAUER} from "./gta/video2/GtaVideo2";
 import {Kamera17Folge1, K17F1_DAUER} from "./kamera17/folge1/Kamera17Folge1";
 import {Kamera17Titelbild} from "./kamera17/folge1/Titelbild";
+import {Kamera17Folge2, K17F2_DAUER} from "./kamera17/folge2/Kamera17Folge2";
 
 const FPS = 30;
 const hochkant = {width: 1080, height: 1920, fps: FPS};
@@ -20,6 +21,8 @@ export const Root: React.FC = () => (
     {/* GTA-Account, Video 1 */}
     <Composition id="GtaVideo1" component={GtaVideo1} durationInFrames={Math.ceil(GTA1_DAUER * FPS)} {...hochkant} />
     <Composition id="Kamera17Titelbild1" component={Kamera17Titelbild} durationInFrames={1} {...hochkant} defaultProps={{folge: 1, untertitel: "Die Frau nach Mitternacht"}} />
+    <Composition id="Kamera17Folge2" component={Kamera17Folge2} durationInFrames={Math.ceil(K17F2_DAUER * 30)} {...hochkant} />
+    <Composition id="Kamera17Titelbild2" component={Kamera17Titelbild} durationInFrames={1} {...hochkant} defaultProps={{folge: 2, untertitel: "Die Aufnahme", bild: "kamera17/folge2/bilder/b12.jpg"}} />
     <Composition id="Kamera17Folge1" component={Kamera17Folge1} durationInFrames={Math.ceil(K17F1_DAUER * 30)} {...hochkant} />
     <Composition id="GtaVideo2" component={GtaVideo2} durationInFrames={Math.ceil(GTA2_DAUER * FPS)} {...hochkant} />
     {/* Serie „Die perfekte Açaí-Bowl“ (Instagram Reels) */}

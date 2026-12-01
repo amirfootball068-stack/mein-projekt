@@ -4,11 +4,11 @@ import {MONO, SCHRIFT, Schriften} from "../../stil";
 
 /** Titelbild (Cover) fuer Folge 1 – wichtig: alles im mittleren 3:4-Bereich (Profil-Raster) */
 const ROT = "#FF2A2A";
-export const Kamera17Titelbild: React.FC<{folge: number; untertitel: string}> = ({folge, untertitel}) => (
+export const Kamera17Titelbild: React.FC<{folge: number; untertitel: string; bild?: string}> = ({folge, untertitel, bild}) => (
   <AbsoluteFill style={{background: "#000"}}>
     <Schriften />
     <AbsoluteFill style={{filter: "grayscale(1) contrast(1.3) brightness(0.95)"}}>
-      <Img src={staticFile("kamera17/folge1/bilder/blick.jpg")} style={{width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.35)", transformOrigin: "50% 30%"}} />
+      <Img src={staticFile(bild ?? "kamera17/folge1/bilder/blick.jpg")} style={{width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.35)", transformOrigin: "50% 30%"}} />
     </AbsoluteFill>
     <AbsoluteFill style={{background: "repeating-linear-gradient(rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 1px, transparent 2px, transparent 4px)"}} />
     <AbsoluteFill style={{background: "linear-gradient(rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.85) 70%, rgba(0,0,0,0.95) 100%)"}} />

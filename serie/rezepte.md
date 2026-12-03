@@ -21,7 +21,7 @@ Regeln für neue Rezepte:
 | # | Datum | Rezept | Zeit | Status |
 |---|---|---|---|---|
 | 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | Video fertig |
-| 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | vorgeschlagen |
+| 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Reispapier-Dumplings, knusprig (15 Min)

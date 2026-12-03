@@ -20,10 +20,10 @@ Regeln für neue Rezepte:
 
 | # | Datum | Rezept | Zeit | Status |
 |---|---|---|---|---|
-| 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | vorgeschlagen |
+| 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | Video fertig |
+| 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | vorgeschlagen |
 
 ## Ideen-Vorrat (noch nicht verwendet)
-- Çılbır – türkische Joghurt-Eier mit Chilibutter (10 Min)
 - Reispapier-Dumplings, knusprig (15 Min)
 - Smashed-Gurken-Salat nach chinesischer Art (5 Min)
 - Halloumi-Fries mit Granatapfel & Honig (12 Min)
@@ -60,3 +60,33 @@ Scharf, süß, cremig. Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Diese Nudeln machen süchtig 🔥🍜 10 Minuten, 6 Zutaten. Speichern & nachkochen 🔖“
 **Hashtags:** #rezept #schnellerezepte #gochujang #koreanischesessen #nudeln #foodtok #loeffelweise
+
+---
+
+## Rezept 2 – Çılbır, türkische Joghurt-Eier mit Chilibutter (10 Min)
+**Zutaten:** 2 Eier · 200 g griechischer Joghurt · 1 Knoblauchzehe · 2 EL Butter · 1 TL Pul Biber (oder Paprikapulver) · etwas Dill
+
+**Voiceover:**
+```
+Das beste Frühstück, das du noch nie gegessen hast. Türkische Joghurt-Eier. Zehn Minuten.
+
+Joghurt mit einer geriebenen Knoblauchzehe und einer Prise Salz verrühren. Auf den Teller streichen.
+
+Zwei Eier in leicht siedendem Wasser pochieren. Drei Minuten.
+
+Jetzt das Geheimnis: Butter schmelzen, einen Teelöffel Chiliflocken rein, bis sie rot schäumt.
+
+Eier auf den Joghurt, heiße Chilibutter drüber, etwas Dill.
+
+Warm, kalt, cremig, scharf. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A plate of Turkish çılbır: two soft poached eggs on a bed of creamy white garlic yogurt, drizzled with glossy bright red chili butter, sprinkled with fresh dill, a piece of crusty bread on the side, the runny yolk just breaking, close-up.
+2. Ingredients neatly arranged: two brown eggs, a small bowl of thick white Greek yogurt, one garlic clove, a piece of butter, a small bowl of red Turkish chili flakes and a small bunch of fresh dill.
+3. Thick creamy white garlic yogurt being spread with the back of a spoon in a swirl on a light ceramic plate.
+4. Two eggs poaching in a small pot of gently simmering water, the egg whites wrapping neatly around the yolks, light steam.
+5. Melted butter foaming bright red with Turkish chili flakes in a small black pan, glossy and sizzling.
+
+**Caption:** „Das beste Frühstück, das du noch nie gegessen hast 🍳🔥 Türkische Joghurt-Eier in 10 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #cilbir #türkischeküche #frühstück #eier #foodtok #loeffelweise

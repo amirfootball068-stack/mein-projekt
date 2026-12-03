@@ -9,6 +9,8 @@ STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitc
 ```
 
 Regeln für neue Rezepte:
+- **BESONDERE Rezepte, keine Standards:** internationale Geheimtipps (Korea, Japan, Türkei, Mexiko, Levante …), virale Trends, überraschende Kombis – Gerichte, bei denen man denkt „Was ist DAS? Will ich probieren!“. Nicht: Bananen-Pancakes, Overnight Oats, Rührei, Tomatenpasta, Tassenkuchen usw.
+- Zutaten trotzdem gut erhältlich (Supermarkt oder Asia-/Türkischer Markt)
 - max. 15 Minuten Arbeit, max. 6 Zutaten, Zutaten aus jedem Supermarkt
 - abwechseln: süß / herzhaft / Frühstück / Snack / Abendessen
 - Mengen und Garzeiten realistisch (lieber konservativ angeben)
@@ -18,42 +20,43 @@ Regeln für neue Rezepte:
 
 | # | Datum | Rezept | Zeit | Status |
 |---|---|---|---|---|
-| 1 | 03.12.2026 | Bananen-Pancakes mit 3 Zutaten | 10 Min | vorgeschlagen |
+| 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | vorgeschlagen |
 
 ## Ideen-Vorrat (noch nicht verwendet)
-- Tortilla-Pizza aus der Pfanne (10 Min)
-- Cremige Tomaten-Pasta aus einem Topf (15 Min)
-- Overnight Oats (2 Min abends)
-- Knusprige Ofen-Kartoffelspalten (5 Min Arbeit)
-- 2-Minuten-Tassenkuchen aus der Mikrowelle
-- Rührei-Wrap zum Mitnehmen (5 Min)
+- Çılbır – türkische Joghurt-Eier mit Chilibutter (10 Min)
+- Reispapier-Dumplings, knusprig (15 Min)
+- Smashed-Gurken-Salat nach chinesischer Art (5 Min)
+- Halloumi-Fries mit Granatapfel & Honig (12 Min)
+- Japanisches Tamago-Sando (10 Min)
+- Gefrorene Joghurt-Bark mit Beeren (5 Min + Gefrierfach)
+- Elote-Maissalat (mexikanisch, 10 Min)
 
 ---
 
-## Rezept 1 – Bananen-Pancakes mit 3 Zutaten (10 Min)
-**Zutaten:** 1 reife Banane · 2 Eier · 4 EL Haferflocken
+## Rezept 1 – Gochujang-Butter-Nudeln (10 Min)
+**Zutaten:** 1 Portion Ramen-Nudeln (ohne Würzpulver) · 1 EL Butter · 2 Knoblauchzehen · 1 EL Gochujang · 1 TL Honig · 1 Frühlingszwiebel
 
 **Voiceover:**
 ```
-Pancakes mit nur drei Zutaten. Kein Mehl. Kein Zucker. Zehn Minuten.
+Diese Nudeln machen süchtig. Zehn Minuten. Sechs Zutaten.
 
-Du brauchst: eine reife Banane, zwei Eier und vier Esslöffel Haferflocken.
+Ramen-Nudeln drei Minuten kochen. Etwas Nudelwasser aufheben.
 
-Banane mit der Gabel zerdrücken.
+Butter in die Pfanne. Zwei Knoblauchzehen dazu, eine Minute anbraten.
 
-Eier und Haferflocken dazu und gut verrühren.
+Jetzt das Geheimnis: ein Esslöffel Gochujang und ein Teelöffel Honig. Mit etwas Nudelwasser glatt rühren.
 
-Kleine Pancakes in die Pfanne geben. Mittlere Hitze, eine bis zwei Minuten pro Seite.
+Nudeln rein, durchschwenken, bis alles glänzt. Frühlingszwiebeln drüber.
 
-Fertig. Süß, fluffig und gesund. Speicher dir das Rezept, morgen kommt das nächste.
+Scharf, süß, cremig. Speicher dir das Rezept, morgen kommt das nächste.
 ```
 
 **Bilder:**
-1. A stack of small fluffy golden banana pancakes on a white plate, topped with banana slices and a drizzle of honey, close-up.
-2. One ripe banana, two brown eggs and a small bowl of rolled oats neatly arranged on the countertop.
-3. A ripe banana being mashed with a fork in a white ceramic bowl, a hand holding the fork.
-4. A thick pale yellow pancake batter with visible oats in a white bowl, a whisk resting in it.
-5. Four small round pancakes cooking in a black non-stick frying pan, golden edges, tiny bubbles on top.
+1. A bowl of glossy red-orange gochujang butter noodles topped with sliced green spring onions and sesame seeds, chopsticks lifting a few noodles, close-up.
+2. Ingredients neatly arranged: a block of dried ramen noodles, a small piece of butter, two garlic cloves, a small bowl of red gochujang paste, a small jar of honey and one spring onion.
+3. Melted butter sizzling in a black frying pan with finely chopped garlic turning lightly golden.
+4. A glossy deep red gochujang and honey sauce being stirred with a wooden spoon in a black frying pan.
+5. Cooked ramen noodles being tossed in the red glossy sauce in a black frying pan, every noodle shiny and coated, steam rising.
 
-**Caption:** „Pancakes mit nur 3 Zutaten 🍌 Kein Mehl, kein Zucker, 10 Minuten. Speichern & morgen nachmachen 🔖“
-**Hashtags:** #rezept #schnellerezepte #einfacherezepte #pancakes #gesundessen #frühstück #loeffelweise #foodtok
+**Caption:** „Diese Nudeln machen süchtig 🔥🍜 10 Minuten, 6 Zutaten. Speichern & nachkochen 🔖“
+**Hashtags:** #rezept #schnellerezepte #gochujang #koreanischesessen #nudeln #foodtok #loeffelweise

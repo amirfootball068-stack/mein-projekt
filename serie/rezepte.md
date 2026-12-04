@@ -22,11 +22,11 @@ Regeln für neue Rezepte:
 |---|---|---|---|---|
 | 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | Video fertig |
 | 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
+| 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | vorgeschlagen |
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Reispapier-Dumplings, knusprig (15 Min)
 - Smashed-Gurken-Salat nach chinesischer Art (5 Min)
-- Halloumi-Fries mit Granatapfel & Honig (12 Min)
 - Japanisches Tamago-Sando (10 Min)
 - Gefrorene Joghurt-Bark mit Beeren (5 Min + Gefrierfach)
 - Elote-Maissalat (mexikanisch, 10 Min)
@@ -90,3 +90,33 @@ Warm, kalt, cremig, scharf. Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Das beste Frühstück, das du noch nie gegessen hast 🍳🔥 Türkische Joghurt-Eier in 10 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #cilbir #türkischeküche #frühstück #eier #foodtok #loeffelweise
+
+---
+
+## Rezept 3 – Halloumi-Fries mit Granatapfel & Honig (12 Min)
+**Zutaten:** 250 g Halloumi · 2 EL Speisestärke · Öl zum Braten · 2 EL Honig · 3 EL Granatapfelkerne · ein paar Minzblätter
+
+**Voiceover:**
+```
+Pommes aus Käse. Außen knusprig, innen weich. Zwölf Minuten.
+
+Halloumi in dicke Stäbchen schneiden.
+
+In Speisestärke wenden. Das macht sie extra knusprig.
+
+Fingerbreit Öl in die Pfanne. Die Fries rundum goldbraun braten, zwei bis drei Minuten.
+
+Jetzt der Trick: Honig drüber, Granatapfelkerne und frische Minze.
+
+Salzig, süß, knusprig. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Golden crispy halloumi fries stacked on a light ceramic plate, drizzled with glossy honey, sprinkled with ruby red pomegranate seeds and fresh mint leaves, close-up.
+2. Ingredients neatly arranged: a block of halloumi cheese, a small bowl of cornstarch, a small bottle of oil, a jar of honey, a bowl of pomegranate seeds and a few fresh mint leaves.
+3. A block of halloumi cut into thick fry-shaped sticks on a wooden cutting board, a knife beside it.
+4. Halloumi sticks being tossed in white cornstarch in a shallow bowl, lightly coated.
+5. Halloumi sticks frying in shallow oil in a black frying pan, turning golden brown and crispy, small bubbles around them.
+
+**Caption:** „Pommes aus Käse 🧀🔥 Außen knusprig, innen weich – mit Honig & Granatapfel. 12 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #halloumi #snack #fingerfood #foodtok #loeffelweise

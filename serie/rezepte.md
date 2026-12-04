@@ -22,7 +22,7 @@ Regeln für neue Rezepte:
 |---|---|---|---|---|
 | 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | Video fertig |
 | 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
-| 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | vorgeschlagen |
+| 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | Video fertig |
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Reispapier-Dumplings, knusprig (15 Min)

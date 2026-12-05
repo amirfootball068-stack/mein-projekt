@@ -15,6 +15,7 @@ Regeln für neue Rezepte:
 - abwechseln: süß / herzhaft / Frühstück / Snack / Abendessen
 - Mengen und Garzeiten realistisch (lieber konservativ angeben)
 - kein Rezept doppelt – Liste unten prüfen und neues Rezept eintragen
+- **SONNTAG = BOWL-SONNTAG 🥣:** sonntags statt des normalen Rezepts eine besondere Bowl (Açaí, Pitaya, Mango-Kokos, Schoko-Erdnuss, Matcha, …), jede Woche eine andere Basis/Farbe. Basis möglichst mit Supermarkt-Zutaten (TK-Früchte), Açaí nur gelegentlich. Titel im Video mit „BOWL-SONNTAG“.
 
 ## Rezepte
 
@@ -24,6 +25,13 @@ Regeln für neue Rezepte:
 | 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
 | 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | Video fertig |
 | 4 | 05.12.2026 | Churro-Toast mit Schokodip | 10 Min | Video fertig |
+
+## Bowl-Sonntag-Ideen
+- Pitaya-Bowl (pink, TK-Drachenfrucht)
+- Mango-Kokos-Bowl
+- Schoko-Erdnuss-Bowl (Banane + Kakao)
+- Matcha-Bowl (grün)
+- Açaí-Bowl mit Erdbeeren & Granola
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Reispapier-Dumplings, knusprig (15 Min)

@@ -25,9 +25,11 @@ Regeln für neue Rezepte:
 | 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
 | 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | Video fertig |
 | 4 | 05.12.2026 | Churro-Toast mit Schokodip | 10 Min | Video fertig |
+| 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | vorgeschlagen |
+
+**Hinweis für den automatischen Vorschlag am 06.12.2026:** Der Bowl-Sonntag ist schon erledigt (Rezept 5) → stattdessen ein normales besonderes Rezept für Montag vorschlagen.
 
 ## Bowl-Sonntag-Ideen
-- Pitaya-Bowl (pink, TK-Drachenfrucht)
 - Mango-Kokos-Bowl
 - Schoko-Erdnuss-Bowl (Banane + Kakao)
 - Matcha-Bowl (grün)
@@ -161,3 +163,33 @@ Knusprig, warm, zimtig. Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Churros aus Toastbrot 🍫✨ Klingt komisch, schmeckt unglaublich. 10 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #churros #dessert #toast #süßesrezept #foodtok #loeffelweise
+
+---
+
+## Rezept 5 – BOWL-SONNTAG: Pitaya-Bowl (10 Min)
+**Zutaten:** 150 g TK-Pitaya (pink; Alternative: TK-Himbeeren) · 1 gefrorene Banane · 50 ml Kokosmilch · 1 Kiwi · 2 EL Granola · 1 EL Kokoschips
+
+**Voiceover:**
+```
+Bowl-Sonntag. Diese Farbe ist echt. Kein Filter, keine Lebensmittelfarbe.
+
+Gefrorene Pitaya, eine gefrorene Banane und ein Schuss Kokosmilch in den Mixer.
+
+Nur wenig Flüssigkeit. So wird sie dick wie Eis.
+
+In die Schale streichen.
+
+Jetzt der Look: Kiwischeiben, Granola und Kokoschips in Reihen drauflegen.
+
+Pink, cremig, eiskalt. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A round white ceramic bowl filled with thick vibrant hot-pink pitaya smoothie bowl base with a smooth creamy surface, topped in neat parallel rows with green kiwi slices, golden granola and white coconut chips, a spoon resting on the side, close-up.
+2. Ingredients neatly arranged: a small bowl of frozen bright pink pitaya cubes, a frozen peeled banana in slices, a small glass of coconut milk, one whole kiwi, a small bowl of granola and a small bowl of white coconut chips.
+3. Top view into an open blender jar filled with frozen bright pink pitaya cubes, frozen banana slices and a splash of coconut milk, before blending.
+4. Thick vibrant hot-pink pitaya smoothie being spread smooth with the back of a spoon in a round white ceramic bowl, texture thick like soft-serve ice cream.
+5. A hand placing green kiwi slices in a neat row on top of a smooth hot-pink pitaya smoothie bowl, next to rows of golden granola and white coconut chips.
+
+**Caption:** „Bowl-Sonntag 🥣💗 Diese Farbe ist echt – Pitaya-Bowl in 10 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #bowlsonntag #pitayabowl #smoothiebowl #frühstück #gesundessen #rezept #foodtok #loeffelweise

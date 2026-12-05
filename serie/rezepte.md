@@ -23,7 +23,7 @@ Regeln für neue Rezepte:
 | 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | Video fertig |
 | 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
 | 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | Video fertig |
-| 4 | 05.12.2026 | Dubai-Schokolade-Erdbeerbecher | 12 Min + 10 Min kühlen | vorgeschlagen |
+| 4 | 05.12.2026 | Churro-Toast mit Schokodip | 10 Min | vorgeschlagen |
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Reispapier-Dumplings, knusprig (15 Min)
@@ -31,6 +31,8 @@ Regeln für neue Rezepte:
 - Japanisches Tamago-Sando (10 Min)
 - Gefrorene Joghurt-Bark mit Beeren (5 Min + Gefrierfach)
 - Elote-Maissalat (mexikanisch, 10 Min)
+
+(Verworfen: Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen.)
 
 ---
 
@@ -124,30 +126,30 @@ Salzig, süß, knusprig. Speicher dir das Rezept, morgen kommt das nächste.
 
 ---
 
-## Rezept 4 – Dubai-Schokolade-Erdbeerbecher (12 Min + 10 Min kühlen)
-**Zutaten:** 50 g Kadayif (Engelshaar-Teig, türkischer Supermarkt) · 1 EL Butter · 3 EL Pistaziencreme · 250 g Erdbeeren · 150 g Zartbitterschokolade
+## Rezept 4 – Churro-Toast mit Schokodip (10 Min)
+**Zutaten:** 4 Scheiben Toastbrot · 2 EL Butter · 3 EL Zucker · 1 TL Zimt · 50 g Zartbitterschokolade
 
 **Voiceover:**
 ```
-Die Dubai-Schokolade, für die alle Schlange stehen. Nur im Becher. Fünf Zutaten.
+Churros aus Toastbrot. Klingt komisch, schmeckt unglaublich. Zehn Minuten.
 
-Kadayif in Butter goldbraun rösten. Vier bis fünf Minuten, ständig rühren.
+Toast in dicke Streifen schneiden.
 
-Mit drei Esslöffeln Pistaziencreme mischen. Das ist die knusprige grüne Füllung.
+Butter in der Pfanne schmelzen. Die Streifen rundum goldbraun braten, drei bis vier Minuten.
 
-Erdbeeren in einen Becher, die Pistazienmasse drauf.
+Zucker und Zimt mischen und die heißen Streifen darin wälzen.
 
-Jetzt das Finale: geschmolzene Schokolade drüber. Zehn Minuten kühlen.
+Jetzt der Dip: Schokolade schmelzen und eintunken.
 
-Knackige Schokolade, knusprige Füllung, frische Erdbeeren. Speicher dir das Rezept, morgen kommt das nächste.
+Knusprig, warm, zimtig. Speicher dir das Rezept, morgen kommt das nächste.
 ```
 
 **Bilder:**
-1. A glass cup layered with fresh strawberries, a vivid green crunchy pistachio kadayif layer and a glossy cracked dark chocolate top, a spoon breaking through showing all layers, close-up.
-2. Ingredients neatly arranged: a bundle of thin golden kadayif pastry strands, a piece of butter, a small jar of green pistachio cream, a bowl of fresh strawberries and a bar of dark chocolate.
-3. Thin kadayif pastry strands toasting golden brown in melted butter in a black frying pan, stirred with a wooden spoon.
-4. Toasted golden kadayif being mixed with bright green pistachio cream in a white bowl, crunchy texture visible.
-5. Melted dark chocolate being poured over strawberries and green pistachio filling in a glass cup, glossy chocolate flowing.
+1. Golden crispy cinnamon sugar toast sticks shaped like churros piled on a light ceramic plate, one stick dipped into a small bowl of glossy melted dark chocolate, sugar crystals sparkling, close-up.
+2. Ingredients neatly arranged: four slices of white toast bread, a piece of butter, a small bowl of white sugar, a small bowl of ground cinnamon and a bar of dark chocolate.
+3. Slices of white toast bread cut into thick sticks on a wooden cutting board, a knife beside them.
+4. Toast sticks frying golden brown in melted butter in a black frying pan, crispy edges.
+5. Hot golden toast sticks being rolled in a shallow bowl of cinnamon sugar, fully coated and sparkling.
 
-**Caption:** „Dubai-Schokolade im Becher 🍓🍫 Der virale Trend in 12 Minuten – ohne Schlange stehen. Speichern & nachmachen 🔖“
-**Hashtags:** #rezept #dubaischokolade #dubaichocolate #erdbeeren #dessert #schnellerezepte #foodtok #loeffelweise
+**Caption:** „Churros aus Toastbrot 🍫✨ Klingt komisch, schmeckt unglaublich. 10 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #churros #dessert #toast #süßesrezept #foodtok #loeffelweise

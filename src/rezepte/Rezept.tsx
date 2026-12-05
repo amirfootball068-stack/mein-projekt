@@ -33,6 +33,7 @@ export type RezeptDaten = {
   schritte: Schritt[];
   finaleAb: string; // Wort, ab dem das Finale kommt
   orange?: string;
+  label?: string; // z. B. "🥣 BOWL-SONNTAG"
 };
 
 const CREME = "#FFF8EE";
@@ -105,7 +106,7 @@ export const Rezept: React.FC<{daten: RezeptDaten}> = ({daten: d}) => {
 
   const hookO = 1 - ein(t, zutatenAb - 0.25, 0.25);
   const zutatenO = t >= zutatenAb && t < schrittAb[0] ? ein(t, zutatenAb, 0.2) * (1 - ein(t, schrittAb[0] - 0.2, 0.2)) : 0;
-  const zutatenTakt = Math.max(0.12, Math.min(0.35, (schrittAb[0] - zutatenAb - 0.6) / d.zutaten.length));
+  const zutatenTakt = Math.max(0.08, Math.min(0.35, (schrittAb[0] - zutatenAb - 0.5) / d.zutaten.length));
   const finaleO = t >= finaleAb ? ein(t, finaleAb + 0.4, 0.4) : 0;
 
   return (
@@ -121,7 +122,7 @@ export const Rezept: React.FC<{daten: RezeptDaten}> = ({daten: d}) => {
 
       {/* Marke oben */}
       <div style={{position: "absolute", top: 120, left: 0, right: 0, textAlign: "center", fontFamily: SCHRIFT, fontWeight: 600, fontSize: 34, letterSpacing: 8, color: CREME, opacity: 0.9}}>
-        LOEFFELWEISE · REZEPT #{d.nummer}
+        {d.label ? <span style={{display: "inline-block", padding: "8px 24px", borderRadius: 999, background: ORANGE, color: "#FFFFFF", fontWeight: 700, letterSpacing: 6}}>{d.label}</span> : <>LOEFFELWEISE · REZEPT #{d.nummer}</>}
       </div>
 
       {/* Hook: Titel + Zeit/Zutaten */}

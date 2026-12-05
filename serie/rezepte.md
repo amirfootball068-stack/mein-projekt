@@ -25,7 +25,7 @@ Regeln für neue Rezepte:
 | 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
 | 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | Video fertig |
 | 4 | 05.12.2026 | Churro-Toast mit Schokodip | 10 Min | Video fertig |
-| 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | vorgeschlagen |
+| 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | Video fertig |
 
 **Hinweis für den automatischen Vorschlag am 06.12.2026:** Der Bowl-Sonntag ist schon erledigt (Rezept 5) → stattdessen ein normales besonderes Rezept für Montag vorschlagen.
 

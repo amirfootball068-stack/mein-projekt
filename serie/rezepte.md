@@ -23,6 +23,7 @@ Regeln für neue Rezepte:
 | 1 | 03.12.2026 | Gochujang-Butter-Nudeln | 10 Min | Video fertig |
 | 2 | 03.12.2026 | Çılbır – türkische Joghurt-Eier mit Chilibutter | 10 Min | Video fertig |
 | 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | Video fertig |
+| 4 | 05.12.2026 | Dubai-Schokolade-Erdbeerbecher | 12 Min + 10 Min kühlen | vorgeschlagen |
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Reispapier-Dumplings, knusprig (15 Min)
@@ -120,3 +121,33 @@ Salzig, süß, knusprig. Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Pommes aus Käse 🧀🔥 Außen knusprig, innen weich – mit Honig & Granatapfel. 12 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #halloumi #snack #fingerfood #foodtok #loeffelweise
+
+---
+
+## Rezept 4 – Dubai-Schokolade-Erdbeerbecher (12 Min + 10 Min kühlen)
+**Zutaten:** 50 g Kadayif (Engelshaar-Teig, türkischer Supermarkt) · 1 EL Butter · 3 EL Pistaziencreme · 250 g Erdbeeren · 150 g Zartbitterschokolade
+
+**Voiceover:**
+```
+Die Dubai-Schokolade, für die alle Schlange stehen. Nur im Becher. Fünf Zutaten.
+
+Kadayif in Butter goldbraun rösten. Vier bis fünf Minuten, ständig rühren.
+
+Mit drei Esslöffeln Pistaziencreme mischen. Das ist die knusprige grüne Füllung.
+
+Erdbeeren in einen Becher, die Pistazienmasse drauf.
+
+Jetzt das Finale: geschmolzene Schokolade drüber. Zehn Minuten kühlen.
+
+Knackige Schokolade, knusprige Füllung, frische Erdbeeren. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A glass cup layered with fresh strawberries, a vivid green crunchy pistachio kadayif layer and a glossy cracked dark chocolate top, a spoon breaking through showing all layers, close-up.
+2. Ingredients neatly arranged: a bundle of thin golden kadayif pastry strands, a piece of butter, a small jar of green pistachio cream, a bowl of fresh strawberries and a bar of dark chocolate.
+3. Thin kadayif pastry strands toasting golden brown in melted butter in a black frying pan, stirred with a wooden spoon.
+4. Toasted golden kadayif being mixed with bright green pistachio cream in a white bowl, crunchy texture visible.
+5. Melted dark chocolate being poured over strawberries and green pistachio filling in a glass cup, glossy chocolate flowing.
+
+**Caption:** „Dubai-Schokolade im Becher 🍓🍫 Der virale Trend in 12 Minuten – ohne Schlange stehen. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #dubaischokolade #dubaichocolate #erdbeeren #dessert #schnellerezepte #foodtok #loeffelweise

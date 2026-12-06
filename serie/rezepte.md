@@ -26,8 +26,7 @@ Regeln für neue Rezepte:
 | 3 | 04.12.2026 | Halloumi-Fries mit Granatapfel & Honig | 12 Min | Video fertig |
 | 4 | 05.12.2026 | Churro-Toast mit Schokodip | 10 Min | Video fertig |
 | 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | Video fertig |
-
-**Hinweis für den automatischen Vorschlag am 06.12.2026:** Der Bowl-Sonntag ist schon erledigt (Rezept 5) → stattdessen ein normales besonderes Rezept für Montag vorschlagen.
+| 6 | 07.12.2026 (Mo) | Knusprige Reispapier-Dumplings | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -36,7 +35,6 @@ Regeln für neue Rezepte:
 - Açaí-Bowl mit Erdbeeren & Granola
 
 ## Ideen-Vorrat (noch nicht verwendet)
-- Reispapier-Dumplings, knusprig (15 Min)
 - Smashed-Gurken-Salat nach chinesischer Art (5 Min)
 - Japanisches Tamago-Sando (10 Min)
 - Gefrorene Joghurt-Bark mit Beeren (5 Min + Gefrierfach)
@@ -193,3 +191,31 @@ Pink, cremig, eiskalt. Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Bowl-Sonntag 🥣💗 Diese Farbe ist echt – Pitaya-Bowl in 10 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #bowlsonntag #pitayabowl #smoothiebowl #frühstück #gesundessen #rezept #foodtok #loeffelweise
+
+---
+
+## Rezept 6 – Knusprige Reispapier-Dumplings (15 Min)
+**Zutaten:** 6 Blätter Reispapier · 200 g Hackfleisch (oder zerdrückter Tofu) · 2 Frühlingszwiebeln · 2 EL Sojasauce · 1 TL Sesamöl · 2 EL Öl zum Braten
+
+**Voiceover:**
+```
+Dumplings ohne Teig. Nur Reispapier. Unten knusprig, oben weich.
+
+Hackfleisch mit Frühlingszwiebeln, einem Esslöffel Sojasauce und Sesamöl mischen.
+
+Reispapier kurz in Wasser tauchen. Einen Löffel Füllung drauf und zu flachen Päckchen falten.
+
+Jetzt der Trick: mit der Naht nach unten in heißes Öl. Je Seite vier Minuten, bis sie goldbraun und knusprig sind.
+
+In Sojasauce dippen. Knusprig, saftig, süchtig. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Six golden crispy square rice paper dumplings, flat folded parcels with blistered crunchy translucent wrappers and visible savory minced meat filling inside, on a light ceramic plate with a small bowl of soy sauce and sliced spring onions, one dumpling cut open, close-up.
+2. Ingredients neatly arranged: a stack of round dry rice paper sheets, a bowl of raw minced meat, two spring onions, a small bowl of soy sauce, a small bottle of sesame oil and a small bottle of cooking oil.
+3. A bowl of minced meat being mixed with chopped spring onions and soy sauce using chopsticks.
+4. A softened translucent rice paper sheet on a wooden board with a spoonful of minced meat filling in the center, being folded into a flat square parcel.
+5. Square rice paper dumplings frying seam side down in a black frying pan with shallow oil, turning golden and blistered.
+
+**Caption:** „Dumplings ohne Teig 🥟🔥 Nur Reispapier – unten knusprig, oben weich. 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #dumplings #reispapier #asiatischkochen #abendessen #foodtok #loeffelweise

@@ -27,6 +27,7 @@ Regeln für neue Rezepte:
 | 4 | 05.12.2026 | Churro-Toast mit Schokodip | 10 Min | Video fertig |
 | 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | Video fertig |
 | 6 | 07.12.2026 (Mo) | Knusprige Reispapier-Dumplings | 15 Min | vorgeschlagen |
+| 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -36,7 +37,6 @@ Regeln für neue Rezepte:
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Smashed-Gurken-Salat nach chinesischer Art (5 Min)
-- Japanisches Tamago-Sando (10 Min)
 - Gefrorene Joghurt-Bark mit Beeren (5 Min + Gefrierfach)
 - Elote-Maissalat (mexikanisch, 10 Min)
 
@@ -219,3 +219,31 @@ In Sojasauce dippen. Knusprig, saftig, süchtig. Speicher dir das Rezept, morgen
 
 **Caption:** „Dumplings ohne Teig 🥟🔥 Nur Reispapier – unten knusprig, oben weich. 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #dumplings #reispapier #asiatischkochen #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 7 – Japanisches Tamago-Sando (12 Min)
+**Zutaten:** 3 Eier · 2 Scheiben weiches Toastbrot (ohne Rinde) · 2 EL Mayonnaise · 1 Prise Zucker · Salz & Pfeffer
+
+**Voiceover:**
+```
+Das Eiersandwich aus japanischen Supermärkten. Und in der Mitte: ein ganzes, weiches Ei.
+
+Zwei Eier zehn Minuten kochen, ein Ei nur sechseinhalb Minuten. Kurz in kaltes Wasser.
+
+Die zwei harten Eier mit der Gabel zerdrücken. Mayo, eine Prise Zucker, Salz und Pfeffer dazu.
+
+Jetzt der Trick: die Creme auf das Toast streichen und das weiche Ei mittig hineinlegen.
+
+Zuklappen, Rinde ab, genau durch die Mitte schneiden. Cremig, weich, perfekt. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A Japanese tamago sando cut exactly in half on a light ceramic plate: soft fluffy crustless white bread, thick creamy pale-yellow mashed egg salad filling, and in the center of each half a whole soft-boiled egg cut in half with a glossy jammy orange yolk, the two halves stacked to show the cross-section, close-up.
+2. Ingredients neatly arranged: three brown eggs, two slices of soft crustless white toast bread, a small bowl of mayonnaise, a small dish of sugar and a small dish of salt and black pepper.
+3. Two peeled hard-boiled eggs being mashed with a fork in a white bowl together with mayonnaise, creamy pale-yellow texture.
+4. A slice of soft white bread spread thickly with creamy egg salad, a whole peeled soft-boiled egg placed in the middle.
+5. A knife cutting a crustless egg sandwich exactly through the middle on a wooden board, revealing the whole soft-boiled egg with jammy orange yolk inside.
+
+**Caption:** „Das Eiersandwich aus Japan 🥚🇯🇵 Mit einem ganzen weichen Ei in der Mitte. 12 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #tamagosando #japanischesessen #sandwich #frühstück #foodtok #loeffelweise

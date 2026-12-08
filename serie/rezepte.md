@@ -8,6 +8,8 @@ Pro Rezept: 1 Voiceover (ca. 80 Wörter) + 5 Bilder (Gemini) – Rest (Texte, Ti
 STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.
 ```
 
+**AB 08.12.2026: ZWEI VIDEOS PRO TAG** (Mittag ca. 12 Uhr + Abend ca. 18 Uhr) → jeden Tag 2 neue Rezepte, unterschiedlicher Typ/Küche.
+
 Regeln für neue Rezepte:
 - **BESONDERE Rezepte, keine Standards:** internationale Geheimtipps (Korea, Japan, Türkei, Mexiko, Levante …), virale Trends, überraschende Kombis – Gerichte, bei denen man denkt „Was ist DAS? Will ich probieren!“. Nicht: Bananen-Pancakes, Overnight Oats, Rührei, Tomatenpasta, Tassenkuchen usw.
 - Zutaten trotzdem gut erhältlich (Supermarkt oder Asia-/Türkischer Markt)
@@ -16,7 +18,7 @@ Regeln für neue Rezepte:
 - abwechseln: Frühstück / Snack / Mittag / Abendessen (herzhaft)
 - Mengen und Garzeiten realistisch (lieber konservativ angeben)
 - kein Rezept doppelt – Liste unten prüfen und neues Rezept eintragen
-- **SONNTAG = BOWL-SONNTAG 🥣:** sonntags statt des normalen Rezepts eine besondere Bowl (Açaí, Pitaya, Mango-Kokos, Schoko-Erdnuss, Matcha, …), jede Woche eine andere Basis/Farbe. Basis möglichst mit Supermarkt-Zutaten (TK-Früchte), Açaí nur gelegentlich. Titel im Video mit „BOWL-SONNTAG“.
+- **SONNTAG = BOWL-SONNTAG 🥣:** sonntags ist eines der zwei Rezepte eine besondere Bowl (Açaí, Pitaya, Mango-Kokos, Schoko-Erdnuss, Matcha, …), jede Woche eine andere Basis/Farbe. Basis möglichst mit Supermarkt-Zutaten (TK-Früchte), Açaí nur gelegentlich. Titel im Video mit „BOWL-SONNTAG“.
 
 ## Rezepte
 
@@ -30,6 +32,7 @@ Regeln für neue Rezepte:
 | 6 | 07.12.2026 (Mo) | Knusprige Reispapier-Dumplings | 15 Min | Video fertig |
 | 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | Video fertig |
 | 8 | 09.12.2026 (Mi) | Tortilla-Lahmacun | 15 Min | Video fertig |
+| 9 | 09.12.2026 (Mi) | Okonomiyaki – japanischer Kohl-Pfannkuchen | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -276,3 +279,31 @@ Petersilie drauf, einrollen, fertig. Würzig, knusprig, wie vom Imbiss. Speicher
 
 **Caption:** „Lahmacun in 15 Minuten 🌯🔥 Der Trick: eine Tortilla. Knusprig wie vom Imbiss. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #lahmacun #türkischessen #tortilla #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 9 – Okonomiyaki, japanischer Kohl-Pfannkuchen (15 Min)
+**Zutaten:** 200 g Weißkohl · 2 Eier · 4 EL Mehl · 2 Frühlingszwiebeln · 2 EL Mayonnaise · 2 EL Okonomiyaki-Sauce (oder BBQ-Sauce)
+
+**Voiceover:**
+```
+Das isst man in Japan an jeder Straßenecke. Und es ist fast nur Kohl.
+
+Zweihundert Gramm Weißkohl ganz fein schneiden. Mit zwei Eiern, vier Esslöffeln Mehl und Frühlingszwiebeln mischen.
+
+Die Masse in eine heiße Pfanne mit Öl geben und zu einem dicken Pfannkuchen drücken.
+
+Fünf Minuten braten, wenden, nochmal fünf Minuten.
+
+Jetzt das Beste: Sauce drauf und Mayo in dünnen Linien. Knusprig, saftig, herzhaft. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A round thick Japanese okonomiyaki cabbage pancake on a light ceramic plate, golden brown crispy edges, glossy dark brown okonomiyaki sauce on top, thin white mayonnaise lines drizzled in a criss-cross zigzag pattern, sprinkled with sliced green spring onions, one wedge cut out showing the fluffy inside full of finely shredded cabbage, close-up.
+2. Ingredients neatly arranged: a quarter of a white cabbage, two brown eggs, a small bowl of flour, two spring onions, a small bowl of mayonnaise and a small bowl of dark brown sauce.
+3. A large bowl of very finely shredded white cabbage being mixed with two cracked eggs, flour and sliced spring onions using chopsticks, thick batter coating the cabbage.
+4. The cabbage batter pressed into a thick round pancake in a black frying pan with a little oil, edges starting to turn golden, a spatula next to it.
+5. Glossy dark brown sauce being brushed onto a golden round cabbage pancake in a black frying pan, thin lines of mayonnaise being drizzled on top in a zigzag pattern.
+
+**Caption:** „Japans Lieblings-Streetfood aus fast nur Kohl 🇯🇵🥬 Okonomiyaki in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #okonomiyaki #japanischesessen #streetfood #abendessen #foodtok #loeffelweise

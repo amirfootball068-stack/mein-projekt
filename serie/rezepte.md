@@ -12,7 +12,8 @@ Regeln für neue Rezepte:
 - **BESONDERE Rezepte, keine Standards:** internationale Geheimtipps (Korea, Japan, Türkei, Mexiko, Levante …), virale Trends, überraschende Kombis – Gerichte, bei denen man denkt „Was ist DAS? Will ich probieren!“. Nicht: Bananen-Pancakes, Overnight Oats, Rührei, Tomatenpasta, Tassenkuchen usw.
 - Zutaten trotzdem gut erhältlich (Supermarkt oder Asia-/Türkischer Markt)
 - max. 15 Minuten Arbeit, max. 6 Zutaten, Zutaten aus jedem Supermarkt
-- abwechseln: süß / herzhaft / Frühstück / Snack / Abendessen
+- **NUR ESSEN, NICHTS SÜSSES:** keine Desserts, keine Schokolade, keine süßen Snacks (Wunsch der Person, 08.12.2026)
+- abwechseln: Frühstück / Snack / Mittag / Abendessen (herzhaft)
 - Mengen und Garzeiten realistisch (lieber konservativ angeben)
 - kein Rezept doppelt – Liste unten prüfen und neues Rezept eintragen
 - **SONNTAG = BOWL-SONNTAG 🥣:** sonntags statt des normalen Rezepts eine besondere Bowl (Açaí, Pitaya, Mango-Kokos, Schoko-Erdnuss, Matcha, …), jede Woche eine andere Basis/Farbe. Basis möglichst mit Supermarkt-Zutaten (TK-Früchte), Açaí nur gelegentlich. Titel im Video mit „BOWL-SONNTAG“.
@@ -28,7 +29,7 @@ Regeln für neue Rezepte:
 | 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | Video fertig |
 | 6 | 07.12.2026 (Mo) | Knusprige Reispapier-Dumplings | 15 Min | Video fertig |
 | 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | Video fertig |
-| 8 | 09.12.2026 (Mi) | Gefrorene Joghurt-Bark mit Beeren & Schoko | 5 Min + Gefrierfach | vorgeschlagen |
+| 8 | 09.12.2026 (Mi) | Tortilla-Lahmacun | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -40,7 +41,7 @@ Regeln für neue Rezepte:
 - Smashed-Gurken-Salat nach chinesischer Art (5 Min)
 - Elote-Maissalat (mexikanisch, 10 Min)
 
-(Verworfen: Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen.)
+(Verworfen: Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen. Joghurt-Bark – süß, langweilig.)
 
 ---
 
@@ -250,32 +251,28 @@ Zuklappen, Rinde ab, genau durch die Mitte schneiden. Cremig, weich, perfekt. Sp
 
 ---
 
-## Rezept 8 – Gefrorene Joghurt-Bark mit Beeren & Schoko (5 Min + Gefrierfach)
-**Zutaten:** 300 g griechischer Joghurt · 2 EL Honig · 1 Handvoll Himbeeren · 1 Handvoll Blaubeeren · 30 g Zartbitterschokolade · 1 EL gehackte Pistazien
+## Rezept 8 – Tortilla-Lahmacun (15 Min)
+**Zutaten:** 2 Weizentortillas · 150 g Hackfleisch · 1 kleine Zwiebel · 1 EL Tomatenmark · 1 TL Pul Biber (oder Paprikapulver) · etwas Petersilie
 
 **Voiceover:**
 ```
-Gesunde Schokolade, die man brechen kann. Fünf Minuten Arbeit.
+Lahmacun in fünfzehn Minuten. Der Trick: eine Tortilla.
 
-Dreihundert Gramm griechischen Joghurt mit zwei Esslöffeln Honig glatt rühren.
+Eine kleine Zwiebel ganz fein hacken. Mit hundertfünfzig Gramm Hackfleisch, einem Esslöffel Tomatenmark und Pul Biber verkneten.
 
-Ein Blech mit Backpapier auslegen. Den Joghurt darauf streichen, etwa einen Zentimeter dick.
+Die Masse hauchdünn auf zwei Tortillas streichen, bis ganz an den Rand.
 
-Himbeeren und Blaubeeren draufdrücken. Geschmolzene Schokolade in dünnen Linien drüber, Pistazien darüber streuen.
+Bei zweihundert Grad zehn Minuten in den Ofen, bis der Rand knusprig ist.
 
-Zwei Stunden ins Gefrierfach. Dann einfach in Stücke brechen.
-
-Knackig, cremig, fruchtig. Speicher dir das Rezept, morgen kommt das nächste.
+Petersilie drauf, einrollen, fertig. Würzig, knusprig, wie vom Imbiss. Speicher dir das Rezept, morgen kommt das nächste.
 ```
 
 **Bilder:**
-1. Frozen yogurt bark broken into rough irregular shards on a sheet of white baking paper: a thick creamy white frozen greek yogurt layer about 1 cm thick, studded with whole red raspberries and blueberries, thin drizzled lines of dark chocolate across the top and a sprinkle of chopped green pistachios, frosty surface, one shard lifted slightly, close-up.
-2. Ingredients neatly arranged: a bowl of thick white greek yogurt, a small jar of honey, a small bowl of fresh raspberries, a small bowl of fresh blueberries, a few squares of dark chocolate and a small bowl of chopped green pistachios.
-3. Thick white greek yogurt being spread evenly with a spatula on a baking tray lined with white baking paper, smooth creamy layer about 1 cm thick.
-4. Raspberries and blueberries pressed into the smooth white yogurt layer on the baking paper, melted dark chocolate being drizzled from a spoon in thin lines over it.
-5. The frozen yogurt slab with berries, chocolate lines and pistachios being broken into rough shards on the baking paper, crisp frozen edges.
+1. Two round thin wheat tortilla lahmacun on a light ceramic plate: crispy golden-brown edges, covered right to the edge with a very thin layer of baked red spiced minced meat with tiny pieces of onion, topped with fresh green parsley leaves, one of them rolled up tightly next to it showing the red filling in the cross-section, close-up.
+2. Ingredients neatly arranged: two round wheat tortillas, a bowl of raw minced meat, one small onion, a small bowl of red tomato paste, a small dish of red chili flakes and a bunch of fresh flat-leaf parsley.
+3. A bowl of raw minced meat being mixed with very finely chopped onion, red tomato paste and red chili flakes using a spoon, reddish paste-like texture.
+4. A thin layer of red spiced minced meat paste being spread with the back of a spoon onto a round wheat tortilla on a baking tray lined with baking paper, reaching all the way to the edge.
+5. Two freshly baked tortilla lahmacun on a baking tray with baking paper, crispy golden edges, thin browned red minced meat topping, fresh parsley leaves being sprinkled on top.
 
-Jeden Bild-Prompt in Gemini so kopieren: Prompt + Leerzeichen + STIL-BLOCK.
-
-**Caption:** „Gesunde Schokolade zum Brechen 🍫🍓 Nur Joghurt, Beeren & ein bisschen Schoko. 5 Minuten Arbeit. Speichern & nachmachen 🔖“
-**Hashtags:** #rezept #schnellerezepte #joghurtbark #gesundnaschen #snackidee #dessert #foodtok #loeffelweise
+**Caption:** „Lahmacun in 15 Minuten 🌯🔥 Der Trick: eine Tortilla. Knusprig wie vom Imbiss. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #lahmacun #türkischessen #tortilla #abendessen #foodtok #loeffelweise

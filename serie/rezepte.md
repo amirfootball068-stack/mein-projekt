@@ -28,6 +28,7 @@ Regeln für neue Rezepte:
 | 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | Video fertig |
 | 6 | 07.12.2026 (Mo) | Knusprige Reispapier-Dumplings | 15 Min | vorgeschlagen |
 | 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | vorgeschlagen |
+| 8 | 09.12.2026 (Mi) | Gefrorene Joghurt-Bark mit Beeren & Schoko | 5 Min + Gefrierfach | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -37,7 +38,6 @@ Regeln für neue Rezepte:
 
 ## Ideen-Vorrat (noch nicht verwendet)
 - Smashed-Gurken-Salat nach chinesischer Art (5 Min)
-- Gefrorene Joghurt-Bark mit Beeren (5 Min + Gefrierfach)
 - Elote-Maissalat (mexikanisch, 10 Min)
 
 (Verworfen: Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen.)
@@ -247,3 +247,35 @@ Zuklappen, Rinde ab, genau durch die Mitte schneiden. Cremig, weich, perfekt. Sp
 
 **Caption:** „Das Eiersandwich aus Japan 🥚🇯🇵 Mit einem ganzen weichen Ei in der Mitte. 12 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #tamagosando #japanischesessen #sandwich #frühstück #foodtok #loeffelweise
+
+---
+
+## Rezept 8 – Gefrorene Joghurt-Bark mit Beeren & Schoko (5 Min + Gefrierfach)
+**Zutaten:** 300 g griechischer Joghurt · 2 EL Honig · 1 Handvoll Himbeeren · 1 Handvoll Blaubeeren · 30 g Zartbitterschokolade · 1 EL gehackte Pistazien
+
+**Voiceover:**
+```
+Gesunde Schokolade, die man brechen kann. Fünf Minuten Arbeit.
+
+Dreihundert Gramm griechischen Joghurt mit zwei Esslöffeln Honig glatt rühren.
+
+Ein Blech mit Backpapier auslegen. Den Joghurt darauf streichen, etwa einen Zentimeter dick.
+
+Himbeeren und Blaubeeren draufdrücken. Geschmolzene Schokolade in dünnen Linien drüber, Pistazien darüber streuen.
+
+Zwei Stunden ins Gefrierfach. Dann einfach in Stücke brechen.
+
+Knackig, cremig, fruchtig. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Frozen yogurt bark broken into rough irregular shards on a sheet of white baking paper: a thick creamy white frozen greek yogurt layer about 1 cm thick, studded with whole red raspberries and blueberries, thin drizzled lines of dark chocolate across the top and a sprinkle of chopped green pistachios, frosty surface, one shard lifted slightly, close-up.
+2. Ingredients neatly arranged: a bowl of thick white greek yogurt, a small jar of honey, a small bowl of fresh raspberries, a small bowl of fresh blueberries, a few squares of dark chocolate and a small bowl of chopped green pistachios.
+3. Thick white greek yogurt being spread evenly with a spatula on a baking tray lined with white baking paper, smooth creamy layer about 1 cm thick.
+4. Raspberries and blueberries pressed into the smooth white yogurt layer on the baking paper, melted dark chocolate being drizzled from a spoon in thin lines over it.
+5. The frozen yogurt slab with berries, chocolate lines and pistachios being broken into rough shards on the baking paper, crisp frozen edges.
+
+Jeden Bild-Prompt in Gemini so kopieren: Prompt + Leerzeichen + STIL-BLOCK.
+
+**Caption:** „Gesunde Schokolade zum Brechen 🍫🍓 Nur Joghurt, Beeren & ein bisschen Schoko. 5 Minuten Arbeit. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #joghurtbark #gesundnaschen #snackidee #dessert #foodtok #loeffelweise

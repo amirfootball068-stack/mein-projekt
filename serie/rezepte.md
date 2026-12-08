@@ -29,7 +29,7 @@ Regeln für neue Rezepte:
 | 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | Video fertig |
 | 6 | 07.12.2026 (Mo) | Knusprige Reispapier-Dumplings | 15 Min | Video fertig |
 | 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | Video fertig |
-| 8 | 09.12.2026 (Mi) | Tortilla-Lahmacun | 15 Min | vorgeschlagen |
+| 8 | 09.12.2026 (Mi) | Tortilla-Lahmacun | 15 Min | Video fertig |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl

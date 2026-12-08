@@ -27,7 +27,7 @@ Regeln für neue Rezepte:
 | 4 | 05.12.2026 | Churro-Toast mit Schokodip | 10 Min | Video fertig |
 | 5 | 06.12.2026 (So) | BOWL-SONNTAG: Pitaya-Bowl | 10 Min | Video fertig |
 | 6 | 07.12.2026 (Mo) | Knusprige Reispapier-Dumplings | 15 Min | Video fertig |
-| 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | vorgeschlagen |
+| 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | Video fertig |
 | 8 | 09.12.2026 (Mi) | Gefrorene Joghurt-Bark mit Beeren & Schoko | 5 Min + Gefrierfach | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen

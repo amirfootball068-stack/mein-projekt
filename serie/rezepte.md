@@ -33,6 +33,8 @@ Regeln für neue Rezepte:
 | 7 | 08.12.2026 (Di) | Japanisches Tamago-Sando | 12 Min | Video fertig |
 | 8 | 09.12.2026 (Mi) | Tortilla-Lahmacun | 15 Min | Video fertig |
 | 9 | 09.12.2026 (Mi) | Okonomiyaki – japanischer Kohl-Pfannkuchen | 15 Min | Video fertig |
+| 10 | 10.12.2026 (Do) 12 Uhr | Korean Corn Cheese | 10 Min | vorgeschlagen |
+| 11 | 10.12.2026 (Do) 18 Uhr | Pad Kra Pao – thailändisches Basilikum-Hähnchen | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -307,3 +309,61 @@ Jetzt das Beste: Sauce drauf und Mayo in dünnen Linien. Knusprig, saftig, herzh
 
 **Caption:** „Japans Lieblings-Streetfood aus fast nur Kohl 🇯🇵🥬 Okonomiyaki in 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #okonomiyaki #japanischesessen #streetfood #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 10 – Korean Corn Cheese (10 Min)
+**Zutaten:** 1 Dose Mais (285 g) · 1 EL Butter · 2 EL Mayonnaise · 1 TL Zucker · 100 g geriebener Mozzarella · 1 Frühlingszwiebel
+
+**Voiceover:**
+```
+Koreas Kult-Snack: Corn Cheese. Mais, Käse, zehn Minuten.
+
+Butter in einer kleinen Pfanne schmelzen. Eine Dose Mais dazu, zwei Minuten anbraten.
+
+Zwei Esslöffel Mayo und einen Teelöffel Zucker unterrühren.
+
+Jetzt der Moment: hundert Gramm Mozzarella drüber, Deckel drauf, drei Minuten, bis alles schmilzt.
+
+Frühlingszwiebeln drüber und direkt aus der Pfanne löffeln. Cremig, käsig, mit endlos langen Fäden. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Korean corn cheese in a small black cast iron pan: bright yellow sweet corn kernels completely covered by a thick layer of melted bubbling mozzarella with golden brown spots, sprinkled with sliced green spring onions, a spoon lifting a portion with long stretchy cheese pulls, close-up.
+2. Ingredients neatly arranged: an open can of sweet corn kernels, a small piece of butter, a small bowl of mayonnaise, a small dish of sugar, a bowl of grated mozzarella and one spring onion.
+3. Drained yellow corn kernels sizzling with melted butter in a small black cast iron pan.
+4. Creamy corn mixed with mayonnaise in a small black cast iron pan, a thick layer of grated white mozzarella being sprinkled over the top.
+5. Fully melted bubbling mozzarella over corn in a small black cast iron pan, a spoon pulling up long stretchy cheese strings, sliced spring onions on top.
+
+**Caption:** „Koreas Kult-Snack 🌽🧀 Corn Cheese in 10 Minuten – achte auf die Käsefäden. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #corncheese #koreanischesessen #käse #snack #foodtok #loeffelweise
+
+---
+
+## Rezept 11 – Pad Kra Pao, thailändisches Basilikum-Hähnchen (15 Min)
+**Zutaten:** 250 g Hähnchenbrust · 3 Knoblauchzehen · 1 rote Chili · 2 EL Austernsauce · 1 Handvoll Thai-Basilikum (oder normales Basilikum) · 1 Ei · dazu Reis
+
+**Voiceover:**
+```
+Das bestellen Thailänder, wenn sie nicht wissen, was sie essen sollen: Pad Kra Pao.
+
+Hähnchenbrust ganz klein hacken. Knoblauch und Chili fein schneiden.
+
+Etwas Öl in die heiße Pfanne, Knoblauch und Chili dreißig Sekunden anbraten.
+
+Hähnchen dazu, drei Minuten braten. Zwei Esslöffel Austernsauce rein.
+
+Jetzt der Trick: eine Handvoll Basilikum erst ganz am Ende unterheben.
+
+Mit Reis und einem knusprigen Spiegelei servieren. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Thai pad kra pao on a light ceramic plate: a dome of white jasmine rice, next to it glossy dark brown stir-fried finely chopped chicken with wilted green basil leaves and thin red chili slices, topped with a crispy fried egg with lacy golden brown edges and a runny bright orange yolk, close-up.
+2. Ingredients neatly arranged: raw chicken breast on a small board, three garlic cloves, one red chili, a small bowl of dark oyster sauce, a bunch of fresh basil and one brown egg.
+3. Raw chicken breast being finely chopped with a large knife on a wooden board, next to it finely chopped garlic and sliced red chili.
+4. Finely chopped chicken stir-frying in a black wok with garlic, red chili and glossy dark brown oyster sauce, fresh green basil leaves being added on top.
+5. An egg frying in hot oil in a small black pan, crispy bubbly golden brown lacy edges and a bright orange runny yolk.
+
+**Caption:** „Das Lieblingsessen von Thailand 🇹🇭🌶️ Pad Kra Pao in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #padkrapao #thailändischessen #hähnchen #abendessen #foodtok #loeffelweise

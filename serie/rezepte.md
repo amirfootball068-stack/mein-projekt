@@ -34,7 +34,7 @@ Regeln für neue Rezepte:
 | 8 | 09.12.2026 (Mi) | Tortilla-Lahmacun | 15 Min | Video fertig |
 | 9 | 09.12.2026 (Mi) | Okonomiyaki – japanischer Kohl-Pfannkuchen | 15 Min | Video fertig |
 | 10 | 10.12.2026 (Do) 12 Uhr | Korean Corn Cheese | 10 Min | Video fertig |
-| 11 | 10.12.2026 (Do) 18 Uhr | Pad Kra Pao – thailändisches Basilikum-Hähnchen | 15 Min | vorgeschlagen |
+| 11 | 10.12.2026 (Do) 18 Uhr | Pad Kra Pao – thailändisches Basilikum-Hähnchen | 15 Min | Video fertig |
 | 12 | 11.12.2026 (Fr) 12 Uhr | Smashed-Gurken-Salat (chinesisch, TikTok-Trend) | 5 Min | vorgeschlagen |
 | 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | vorgeschlagen |
 

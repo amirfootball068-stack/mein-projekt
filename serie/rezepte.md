@@ -35,6 +35,8 @@ Regeln für neue Rezepte:
 | 9 | 09.12.2026 (Mi) | Okonomiyaki – japanischer Kohl-Pfannkuchen | 15 Min | Video fertig |
 | 10 | 10.12.2026 (Do) 12 Uhr | Korean Corn Cheese | 10 Min | Video fertig |
 | 11 | 10.12.2026 (Do) 18 Uhr | Pad Kra Pao – thailändisches Basilikum-Hähnchen | 15 Min | vorgeschlagen |
+| 12 | 11.12.2026 (Fr) 12 Uhr | Smashed-Gurken-Salat (chinesisch, TikTok-Trend) | 5 Min | vorgeschlagen |
+| 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -43,7 +45,6 @@ Regeln für neue Rezepte:
 - Açaí-Bowl mit Erdbeeren & Granola
 
 ## Ideen-Vorrat (noch nicht verwendet)
-- Smashed-Gurken-Salat nach chinesischer Art (5 Min)
 - Elote-Maissalat (mexikanisch, 10 Min)
 
 (Verworfen: Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen. Joghurt-Bark – süß, langweilig.)
@@ -367,3 +368,63 @@ Mit Reis und einem knusprigen Spiegelei servieren. Speicher dir das Rezept, morg
 
 **Caption:** „Das Lieblingsessen von Thailand 🇹🇭🌶️ Pad Kra Pao in 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #padkrapao #thailändischessen #hähnchen #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 12 – Smashed-Gurken-Salat (5 Min)
+**Zutaten:** 1 Salatgurke · 2 Knoblauchzehen · 2 EL Sojasauce · 1 EL Reisessig · 1 TL Sesamöl · 1 TL Chiliflocken
+
+**Voiceover:**
+```
+Dieser Gurkensalat ist gerade überall auf TikTok. Und er dauert fünf Minuten.
+
+Eine Gurke aufs Brett legen und mit dem Messer flach draufschlagen, bis sie aufplatzt.
+
+In mundgerechte Stücke schneiden und in ein Glas geben.
+
+Zwei Knoblauchzehen dazu, zwei Esslöffel Sojasauce, ein Esslöffel Reisessig und ein Teelöffel Sesamöl.
+
+Jetzt der Trick: Chiliflocken rein, Deckel drauf und kräftig schütteln.
+
+Knackig, scharf, frisch. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A glass container full of smashed cucumber salad: rough irregular cracked green cucumber chunks glistening with dark soy dressing, red chili flakes, minced garlic and a shine of sesame oil, a pair of chopsticks lifting one cucumber chunk, close-up.
+2. Ingredients neatly arranged: one whole green cucumber, two garlic cloves, a small bowl of dark soy sauce, a small bowl of rice vinegar, a small bottle of sesame oil and a small dish of red chili flakes.
+3. A green cucumber on a wooden board being smashed flat with the side of a large chef's knife, the cucumber cracked open with juicy splits.
+4. Rough smashed cucumber chunks in a glass container, dark soy sauce being poured over them with minced garlic on top.
+5. A closed glass container with smashed cucumber chunks, soy dressing and red chili flakes being shaken by two hands, motion, dressing coating everything.
+
+**Caption:** „Der Gurkensalat, den gerade alle machen 🥒🌶️ Nur 5 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #gurkensalat #smashedcucumber #chinesischessen #snack #foodtok #loeffelweise
+
+---
+
+## Rezept 13 – Lachs-Reis-Bowl mit Nori (15 Min)
+**Zutaten:** 1 Lachsfilet · 1 Schüssel gekochter Reis (gern vom Vortag) · 1 EL Sojasauce · 1 EL Mayonnaise · 1 TL Sriracha · 4 Nori-Blätter (Snack-Nori)
+
+**Voiceover:**
+```
+Die Reis-Bowl, die TikTok verrückt gemacht hat. Mit Reis vom Vortag.
+
+Ein Lachsfilet mit etwas Öl vier Minuten pro Seite braten.
+
+Den Lachs mit der Gabel direkt auf den warmen Reis zerpflücken.
+
+Ein Esslöffel Sojasauce drüber, dann Mayo und Sriracha in dünnen Linien.
+
+Alles einmal kurz vermischen.
+
+Jetzt der Trick: mit Noriblättern wie kleine Tacos greifen und essen. Cremig, salzig, scharf. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A white bowl of rice topped with flaked pink cooked salmon, thin crossing lines of white mayonnaise and red sriracha sauce on top, a few dark soy sauce drops, next to the bowl a small stack of square dark green nori sheets, one nori sheet folded like a small taco holding rice and salmon, close-up.
+2. Ingredients neatly arranged: one raw salmon fillet on a small board, a bowl of cooked white rice, a small bowl of soy sauce, a small bowl of mayonnaise, a bottle of red sriracha sauce and a small stack of square nori sheets.
+3. A salmon fillet frying skin side down in a black pan with a little oil, golden crispy edge, pink flesh turning light.
+4. Cooked salmon being flaked with a fork on top of a white bowl of rice, soft pink flakes.
+5. Thin lines of white mayonnaise and red sriracha being drizzled in a criss-cross pattern over flaked salmon on rice in a white bowl.
+
+**Caption:** „Die Reis-Bowl, die TikTok verrückt gemacht hat 🍣🔥 Mit Nori wie kleine Tacos. 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #lachsbowl #salmonricebowl #reisbowl #abendessen #foodtok #loeffelweise

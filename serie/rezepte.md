@@ -35,7 +35,7 @@ Regeln für neue Rezepte:
 | 9 | 09.12.2026 (Mi) | Okonomiyaki – japanischer Kohl-Pfannkuchen | 15 Min | Video fertig |
 | 10 | 10.12.2026 (Do) 12 Uhr | Korean Corn Cheese | 10 Min | Video fertig |
 | 11 | 10.12.2026 (Do) 18 Uhr | Pad Kra Pao – thailändisches Basilikum-Hähnchen | 15 Min | Video fertig |
-| 12 | 11.12.2026 (Fr) 12 Uhr | Smashed-Gurken-Salat (chinesisch, TikTok-Trend) | 5 Min | vorgeschlagen |
+| 12 | 11.12.2026 (Fr) 12 Uhr | Smash-Burger-Tacos | 12 Min | vorgeschlagen |
 | 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | vorgeschlagen |
 | 14 | 12.12.2026 (Sa) 12 Uhr | Chilaquiles – mexikanisches Chips-Frühstück | 10 Min | vorgeschlagen |
 | 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | vorgeschlagen |
@@ -49,7 +49,7 @@ Regeln für neue Rezepte:
 ## Ideen-Vorrat (noch nicht verwendet)
 - Elote-Maissalat (mexikanisch, 10 Min)
 
-(Verworfen: Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen. Joghurt-Bark – süß, langweilig.)
+(Verworfen: Smashed-Gurken-Salat – sieht langweilig aus. Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen. Joghurt-Bark – süß, langweilig.)
 
 ---
 
@@ -373,33 +373,33 @@ Mit Reis und einem knusprigen Spiegelei servieren. Speicher dir das Rezept, morg
 
 ---
 
-## Rezept 12 – Smashed-Gurken-Salat (5 Min)
-**Zutaten:** 1 Salatgurke · 2 Knoblauchzehen · 2 EL Sojasauce · 1 EL Reisessig · 1 TL Sesamöl · 1 TL Chiliflocken
+## Rezept 12 – Smash-Burger-Tacos (12 Min)
+**Zutaten:** 2 Weizentortillas (klein) · 200 g Rinderhack · 2 Scheiben Cheddar · 1 Gewürzgurke · 2 EL Mayonnaise · 1 EL Ketchup
 
 **Voiceover:**
 ```
-Dieser Gurkensalat ist gerade überall auf TikTok. Und er dauert fünf Minuten.
+Burger oder Taco? Beides. Der virale Smash-Burger-Taco.
 
-Eine Gurke aufs Brett legen und mit dem Messer flach draufschlagen, bis sie aufplatzt.
+Zweihundert Gramm Rinderhack in zwei Kugeln teilen.
 
-In mundgerechte Stücke schneiden und in ein Glas geben.
+Jede Kugel auf eine kleine Tortilla legen und hauchdünn plattdrücken, bis ganz an den Rand.
 
-Zwei Knoblauchzehen dazu, zwei Esslöffel Sojasauce, ein Esslöffel Reisessig und ein Teelöffel Sesamöl.
+Jetzt der Trick: mit der Fleischseite nach unten in die heiße Pfanne. Drei Minuten, bis es knusprig ist.
 
-Jetzt der Trick: Chiliflocken rein, Deckel drauf und kräftig schütteln.
+Umdrehen, eine Scheibe Cheddar drauf, noch eine Minute.
 
-Knackig, scharf, frisch. Speicher dir das Rezept, morgen kommt das nächste.
+Mayo mit Ketchup verrühren, drüber, Gurke drauf, zuklappen. Speicher dir das Rezept, morgen kommt das nächste.
 ```
 
 **Bilder:**
-1. A glass container full of smashed cucumber salad: rough irregular cracked green cucumber chunks glistening with dark soy dressing, red chili flakes, minced garlic and a shine of sesame oil, a pair of chopsticks lifting one cucumber chunk, close-up.
-2. Ingredients neatly arranged: one whole green cucumber, two garlic cloves, a small bowl of dark soy sauce, a small bowl of rice vinegar, a small bottle of sesame oil and a small dish of red chili flakes.
-3. A green cucumber on a wooden board being smashed flat with the side of a large chef's knife, the cucumber cracked open with juicy splits.
-4. Rough smashed cucumber chunks in a glass container, dark soy sauce being poured over them with minced garlic on top.
-5. A closed glass container with smashed cucumber chunks, soy dressing and red chili flakes being shaken by two hands, motion, dressing coating everything.
+1. Two folded smash burger tacos on a light ceramic plate: small golden crispy wheat tortillas with a thin crispy browned beef patty pressed onto the inside, melted orange cheddar cheese dripping out, pink burger sauce drizzled over, thin pickle slices, one taco held open to show the cheesy inside, close-up.
+2. Ingredients neatly arranged: two small round wheat tortillas, a bowl of raw ground beef, two slices of orange cheddar, one pickle, a small bowl of mayonnaise and a small bowl of ketchup.
+3. A ball of raw ground beef being pressed paper-thin with a spatula onto a small round wheat tortilla, reaching to the edges.
+4. Two tortillas with the meat side down sizzling in a hot black cast iron pan, crispy brown edges of beef visible around the tortillas.
+5. Flipped tortillas in a black pan with crispy browned beef on top, slices of orange cheddar melting over the meat.
 
-**Caption:** „Der Gurkensalat, den gerade alle machen 🥒🌶️ Nur 5 Minuten. Speichern & nachmachen 🔖“
-**Hashtags:** #rezept #schnellerezepte #gurkensalat #smashedcucumber #chinesischessen #snack #foodtok #loeffelweise
+**Caption:** „Burger oder Taco? Beides 🍔🌮 Smash-Burger-Tacos in 12 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #smashburger #smashburgertacos #burger #tacos #foodtok #loeffelweise
 
 ---
 

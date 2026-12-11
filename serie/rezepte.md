@@ -36,7 +36,7 @@ Regeln für neue Rezepte:
 | 10 | 10.12.2026 (Do) 12 Uhr | Korean Corn Cheese | 10 Min | Video fertig |
 | 11 | 10.12.2026 (Do) 18 Uhr | Pad Kra Pao – thailändisches Basilikum-Hähnchen | 15 Min | Video fertig |
 | 12 | 11.12.2026 (Fr) 12 Uhr | Smash-Burger-Tacos | 12 Min | Video fertig |
-| 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | vorgeschlagen |
+| 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | Video fertig |
 | 14 | 12.12.2026 (Sa) 12 Uhr | Chilaquiles – mexikanisches Chips-Frühstück | 10 Min | vorgeschlagen |
 | 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | vorgeschlagen |
 

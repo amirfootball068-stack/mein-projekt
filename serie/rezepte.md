@@ -37,6 +37,8 @@ Regeln für neue Rezepte:
 | 11 | 10.12.2026 (Do) 18 Uhr | Pad Kra Pao – thailändisches Basilikum-Hähnchen | 15 Min | Video fertig |
 | 12 | 11.12.2026 (Fr) 12 Uhr | Smashed-Gurken-Salat (chinesisch, TikTok-Trend) | 5 Min | vorgeschlagen |
 | 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | vorgeschlagen |
+| 14 | 12.12.2026 (Sa) 12 Uhr | Chilaquiles – mexikanisches Chips-Frühstück | 10 Min | vorgeschlagen |
+| 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -428,3 +430,63 @@ Jetzt der Trick: mit Noriblättern wie kleine Tacos greifen und essen. Cremig, s
 
 **Caption:** „Die Reis-Bowl, die TikTok verrückt gemacht hat 🍣🔥 Mit Nori wie kleine Tacos. 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #lachsbowl #salmonricebowl #reisbowl #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 14 – Chilaquiles, mexikanisches Chips-Frühstück (10 Min)
+**Zutaten:** 2 Handvoll Tortilla-Chips (gesalzen) · 200 ml Salsa (aus dem Glas) · 1 Ei · 40 g Feta · ½ rote Zwiebel · etwas Koriander (oder Petersilie)
+
+**Voiceover:**
+```
+Das ist Mexikos Lieblingsfrühstück: Chilaquiles. Gemacht aus Tortilla-Chips.
+
+Zweihundert Milliliter Salsa in einer Pfanne heiß machen.
+
+Zwei Handvoll Tortilla-Chips rein und eine Minute durchschwenken. Außen weich, innen noch knusprig.
+
+Daneben ein Spiegelei braten.
+
+Jetzt alles auf den Teller: Chips, das Ei obendrauf, Feta drüberbröseln, rote Zwiebeln und Koriander.
+
+Würzig, knusprig, cremig. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Mexican chilaquiles on a light ceramic plate: triangular tortilla chips coated in glossy red tomato salsa, topped with a fried egg with a runny bright orange yolk, crumbled white feta cheese, thin slices of red onion and fresh green coriander leaves, close-up.
+2. Ingredients neatly arranged: a bowl of triangular tortilla chips, a small glass jar of red tomato salsa, one brown egg, a small block of white feta cheese, half a red onion and a small bunch of fresh coriander.
+3. Red tomato salsa bubbling in a black frying pan, a handful of triangular tortilla chips being tossed into it.
+4. Tortilla chips coated in red salsa in a black frying pan, next to them an egg frying in a small black pan with a runny orange yolk.
+5. A fried egg being placed on top of salsa-coated tortilla chips on a plate, crumbled feta being sprinkled over it.
+
+**Caption:** „Mexikos Lieblingsfrühstück aus Tortilla-Chips 🇲🇽🍳 Chilaquiles in 10 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #chilaquiles #mexikanischessen #frühstück #brunch #foodtok #loeffelweise
+
+---
+
+## Rezept 15 – Gambas al Ajillo, spanische Knoblauch-Garnelen (10 Min)
+**Zutaten:** 200 g rohe Garnelen (geschält, auch TK) · 4 Knoblauchzehen · 100 ml Olivenöl · 1 rote Chili · etwas Petersilie · Baguette zum Tunken
+
+**Voiceover:**
+```
+Das bestellt in Spanien jeder. Und zu Hause dauert es zehn Minuten.
+
+Hundert Milliliter Olivenöl in eine kleine Pfanne. Vier Knoblauchzehen in Scheiben und eine Chili dazu.
+
+Ganz sanft erhitzen, bis der Knoblauch goldgelb ist.
+
+Jetzt zweihundert Gramm Garnelen rein. Zwei Minuten pro Seite, bis sie rosa sind.
+
+Petersilie drüber, mit Salz würzen.
+
+Und das Beste: das Knoblauchöl mit Baguette auftunken. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Spanish gambas al ajillo in a small round terracotta dish: pink juicy shrimp sizzling in golden olive oil with thin golden garlic slices, red chili slices and chopped green parsley, a piece of crusty baguette being dipped into the garlic oil, close-up.
+2. Ingredients neatly arranged: a bowl of raw peeled grey shrimp, four garlic cloves, a small bottle of golden olive oil, one red chili, a small bunch of flat-leaf parsley and a crusty baguette.
+3. Thin garlic slices and red chili slices gently frying in a generous amount of golden olive oil in a small black pan, garlic turning light golden.
+4. Raw shrimp being added to the hot garlic oil in a small black pan, some already turning pink, bubbling oil.
+5. Pink cooked shrimp in garlic oil in a small black pan, chopped green parsley being sprinkled over them, a piece of baguette next to the pan.
+
+**Caption:** „Das bestellt in Spanien jeder 🇪🇸🦐 Gambas al Ajillo in 10 Minuten – und das Knoblauchöl mit Brot auftunken. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #gambas #garnelen #spanischessen #tapas #abendessen #foodtok #loeffelweise

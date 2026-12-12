@@ -38,7 +38,7 @@ Regeln für neue Rezepte:
 | 12 | 11.12.2026 (Fr) 12 Uhr | Smash-Burger-Tacos | 12 Min | Video fertig |
 | 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | Video fertig |
 | 14 | 12.12.2026 (Sa) 12 Uhr | Chilaquiles – mexikanisches Chips-Frühstück | 10 Min | Video fertig |
-| 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | vorgeschlagen |
+| 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | Video fertig |
 | 16 | 13.12.2026 (So) 12 Uhr | BOWL-SONNTAG: Döner-Bowl (herzhaft) | 15 Min | vorgeschlagen |
 | 17 | 13.12.2026 (So) 18 Uhr | Cacio e Pepe – römische Käse-Pfeffer-Pasta | 12 Min | vorgeschlagen |
 

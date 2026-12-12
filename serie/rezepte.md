@@ -39,6 +39,8 @@ Regeln für neue Rezepte:
 | 13 | 11.12.2026 (Fr) 18 Uhr | Lachs-Reis-Bowl mit Nori | 15 Min | Video fertig |
 | 14 | 12.12.2026 (Sa) 12 Uhr | Chilaquiles – mexikanisches Chips-Frühstück | 10 Min | vorgeschlagen |
 | 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | vorgeschlagen |
+| 16 | 13.12.2026 (So) 12 Uhr | BOWL-SONNTAG: Döner-Bowl (herzhaft) | 15 Min | vorgeschlagen |
+| 17 | 13.12.2026 (So) 18 Uhr | Cacio e Pepe – römische Käse-Pfeffer-Pasta | 12 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -490,3 +492,64 @@ Und das Beste: das Knoblauchöl mit Baguette auftunken. Speicher dir das Rezept,
 
 **Caption:** „Das bestellt in Spanien jeder 🇪🇸🦐 Gambas al Ajillo in 10 Minuten – und das Knoblauchöl mit Brot auftunken. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #gambas #garnelen #spanischessen #tapas #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 16 – BOWL-SONNTAG: Döner-Bowl (15 Min)
+(Herzhafte Bowl, weil nur noch Essen-Rezepte gewünscht sind.)
+**Zutaten:** 250 g Hähnchenbrust · 1 EL Gyros-/Dönergewürz · 1 Schüssel gekochter Reis · 100 g Rotkohl (fein geschnitten) · 1 Tomate · 3 EL Knoblauchsauce
+
+**Voiceover:**
+```
+Bowl-Sonntag. Heute ohne Obst: die Döner-Bowl. Alles vom Döner, nur ohne Brot.
+
+Zweihundertfünfzig Gramm Hähnchenbrust in dünne Streifen schneiden. Mit einem Esslöffel Gyrosgewürz und etwas Öl mischen.
+
+In der heißen Pfanne fünf Minuten scharf anbraten, bis die Ränder knusprig sind.
+
+Reis in die Schale. Daneben Rotkohl und Tomate.
+
+Jetzt das Wichtigste: das Fleisch drauf und Knoblauchsauce drüber.
+
+Wie vom Dönerladen, in fünfzehn Minuten. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A doner kebab bowl in a wide white bowl: a base of white rice, on top crispy golden-brown seasoned chicken strips with charred edges, next to it a section of finely shredded purple red cabbage and a section of diced red tomatoes, generous white garlic yogurt sauce drizzled over the chicken, a sprinkle of red chili flakes, close-up.
+2. Ingredients neatly arranged: raw chicken breast on a small board, a small bowl of reddish gyros spice mix, a bowl of cooked white rice, a small pile of shredded red cabbage, one red tomato and a small bowl of white garlic sauce.
+3. Raw chicken breast cut into thin strips in a bowl being mixed with reddish gyros spices and a little oil.
+4. Seasoned chicken strips searing in a black cast iron pan, golden brown crispy charred edges.
+5. White garlic sauce being drizzled over crispy chicken strips on a rice bowl with shredded red cabbage and diced tomato.
+
+**Caption:** „Bowl-Sonntag 🥣 Die Döner-Bowl – alles vom Döner, nur ohne Brot. 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #bowlsonntag #dönerbowl #döner #mealprep #foodtok #loeffelweise
+
+---
+
+## Rezept 17 – Cacio e Pepe, römische Käse-Pfeffer-Pasta (12 Min)
+**Zutaten:** 200 g Spaghetti · 60 g Pecorino (fein gerieben) · 1 TL schwarzer Pfeffer (grob gemahlen) · 1 EL Butter · Salz
+
+**Voiceover:**
+```
+Nur drei Zutaten. Und trotzdem die cremigste Pasta aus Rom: Cacio e Pepe.
+
+Zweihundert Gramm Spaghetti in wenig Salzwasser kochen. Eine Tasse Nudelwasser aufheben.
+
+Einen Teelöffel Pfeffer in einer Pfanne kurz anrösten.
+
+Sechzig Gramm Pecorino mit etwas Nudelwasser zu einer Paste verrühren.
+
+Jetzt der Trick: Pfanne vom Herd, Nudeln rein, Käsepaste und Butter dazu und schnell schwenken, bis es cremig ist.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. A twirled nest of spaghetti cacio e pepe on a light ceramic plate: glossy creamy pale cheese sauce coating every strand, lots of coarse black pepper flecks, a little extra finely grated pecorino on top, a fork twirling some spaghetti, close-up.
+2. Ingredients neatly arranged: a bundle of dry spaghetti, a wedge of pecorino cheese with a small pile of finely grated cheese, a small dish of coarse black peppercorns, a small piece of butter and a small dish of salt.
+3. Coarse black pepper toasting in a black frying pan, next to it a small bowl of grated pecorino being stirred with a little pasta water into a smooth thick paste.
+4. Cooked spaghetti being lifted with tongs from a pot into a black frying pan with toasted black pepper.
+5. Spaghetti being tossed in a black frying pan with creamy pale cheese sauce and black pepper, glossy and silky.
+
+**Caption:** „Nur 3 Zutaten – die cremigste Pasta aus Rom 🇮🇹🧀 Cacio e Pepe in 12 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #cacioepepe #pasta #italienischessen #abendessen #foodtok #loeffelweise

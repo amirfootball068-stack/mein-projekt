@@ -1,0 +1,351 @@
+{
+ "datei": "rezepte/r17/stimme.mp3",
+ "dauer": 28.186063,
+ "woerter": [
+  {
+   "wort": "Nur",
+   "von": 0.0,
+   "bis": 0.18
+  },
+  {
+   "wort": "drei",
+   "von": 0.18,
+   "bis": 0.48
+  },
+  {
+   "wort": "Zutaten",
+   "von": 0.48,
+   "bis": 1.2
+  },
+  {
+   "wort": "und",
+   "von": 1.2,
+   "bis": 1.62
+  },
+  {
+   "wort": "trotzdem",
+   "von": 1.62,
+   "bis": 2.08
+  },
+  {
+   "wort": "die",
+   "von": 2.08,
+   "bis": 2.42
+  },
+  {
+   "wort": "cremigste",
+   "von": 2.42,
+   "bis": 3.12
+  },
+  {
+   "wort": "Pasta",
+   "von": 3.12,
+   "bis": 3.58
+  },
+  {
+   "wort": "aus",
+   "von": 3.58,
+   "bis": 3.78
+  },
+  {
+   "wort": "Rom.",
+   "von": 3.78,
+   "bis": 4.04
+  },
+  {
+   "wort": "Cacio",
+   "von": 4.24,
+   "bis": 4.86
+  },
+  {
+   "wort": "e",
+   "von": 4.86,
+   "bis": 5.06
+  },
+  {
+   "wort": "Pepe.",
+   "von": 5.06,
+   "bis": 5.48
+  },
+  {
+   "wort": "200",
+   "von": 5.66,
+   "bis": 6.32
+  },
+  {
+   "wort": "Gramm",
+   "von": 6.32,
+   "bis": 6.72
+  },
+  {
+   "wort": "Spaghetti",
+   "von": 6.72,
+   "bis": 7.1
+  },
+  {
+   "wort": "in",
+   "von": 7.1,
+   "bis": 7.4
+  },
+  {
+   "wort": "wenig",
+   "von": 7.4,
+   "bis": 7.76
+  },
+  {
+   "wort": "Salzwasser",
+   "von": 7.76,
+   "bis": 8.36
+  },
+  {
+   "wort": "kochen.",
+   "von": 8.36,
+   "bis": 8.74
+  },
+  {
+   "wort": "Eine",
+   "von": 8.84,
+   "bis": 9.24
+  },
+  {
+   "wort": "Tasse",
+   "von": 9.24,
+   "bis": 9.64
+  },
+  {
+   "wort": "Nudelwasser",
+   "von": 9.64,
+   "bis": 10.04
+  },
+  {
+   "wort": "aufheben.",
+   "von": 10.04,
+   "bis": 10.68
+  },
+  {
+   "wort": "Einen",
+   "von": 10.84,
+   "bis": 11.32
+  },
+  {
+   "wort": "Teelöffel",
+   "von": 11.32,
+   "bis": 11.76
+  },
+  {
+   "wort": "Pfeffer",
+   "von": 11.76,
+   "bis": 12.12
+  },
+  {
+   "wort": "in",
+   "von": 12.12,
+   "bis": 12.28
+  },
+  {
+   "wort": "einer",
+   "von": 12.28,
+   "bis": 12.44
+  },
+  {
+   "wort": "Pfanne",
+   "von": 12.44,
+   "bis": 12.84
+  },
+  {
+   "wort": "kurz",
+   "von": 12.84,
+   "bis": 13.02
+  },
+  {
+   "wort": "anrösten.",
+   "von": 13.02,
+   "bis": 13.74
+  },
+  {
+   "wort": "60",
+   "von": 13.94,
+   "bis": 14.46
+  },
+  {
+   "wort": "Gramm",
+   "von": 14.46,
+   "bis": 14.88
+  },
+  {
+   "wort": "Pecorino",
+   "von": 14.88,
+   "bis": 15.38
+  },
+  {
+   "wort": "mit",
+   "von": 15.38,
+   "bis": 15.58
+  },
+  {
+   "wort": "etwas",
+   "von": 15.58,
+   "bis": 15.9
+  },
+  {
+   "wort": "Nudelwasser",
+   "von": 15.9,
+   "bis": 16.52
+  },
+  {
+   "wort": "zu",
+   "von": 16.52,
+   "bis": 16.76
+  },
+  {
+   "wort": "einer",
+   "von": 16.76,
+   "bis": 16.92
+  },
+  {
+   "wort": "Paste",
+   "von": 16.92,
+   "bis": 17.3
+  },
+  {
+   "wort": "verrühren.",
+   "von": 17.3,
+   "bis": 17.78
+  },
+  {
+   "wort": "Jetzt",
+   "von": 17.96,
+   "bis": 18.52
+  },
+  {
+   "wort": "der",
+   "von": 18.52,
+   "bis": 18.7
+  },
+  {
+   "wort": "Trick.",
+   "von": 18.7,
+   "bis": 18.96
+  },
+  {
+   "wort": "Pfanne",
+   "von": 19.14,
+   "bis": 19.66
+  },
+  {
+   "wort": "vom",
+   "von": 19.66,
+   "bis": 19.78
+  },
+  {
+   "wort": "Herd,",
+   "von": 19.78,
+   "bis": 20.22
+  },
+  {
+   "wort": "Nudeln",
+   "von": 20.26,
+   "bis": 20.82
+  },
+  {
+   "wort": "rein,",
+   "von": 20.82,
+   "bis": 21.0
+  },
+  {
+   "wort": "Käsepaste",
+   "von": 21.3,
+   "bis": 22.08
+  },
+  {
+   "wort": "und",
+   "von": 22.08,
+   "bis": 22.22
+  },
+  {
+   "wort": "Butter",
+   "von": 22.22,
+   "bis": 22.48
+  },
+  {
+   "wort": "dazu",
+   "von": 22.48,
+   "bis": 22.76
+  },
+  {
+   "wort": "und",
+   "von": 22.76,
+   "bis": 23.1
+  },
+  {
+   "wort": "schnell",
+   "von": 23.1,
+   "bis": 23.44
+  },
+  {
+   "wort": "schwenken,",
+   "von": 23.44,
+   "bis": 23.96
+  },
+  {
+   "wort": "bis",
+   "von": 23.98,
+   "bis": 24.24
+  },
+  {
+   "wort": "es",
+   "von": 24.24,
+   "bis": 24.44
+  },
+  {
+   "wort": "cremig",
+   "von": 24.44,
+   "bis": 24.86
+  },
+  {
+   "wort": "ist.",
+   "von": 24.86,
+   "bis": 25.0
+  },
+  {
+   "wort": "Speichere",
+   "von": 25.22,
+   "bis": 25.84
+  },
+  {
+   "wort": "dir",
+   "von": 25.84,
+   "bis": 25.98
+  },
+  {
+   "wort": "das",
+   "von": 25.98,
+   "bis": 26.1
+  },
+  {
+   "wort": "Rezept.",
+   "von": 26.1,
+   "bis": 26.48
+  },
+  {
+   "wort": "Morgen",
+   "von": 26.6,
+   "bis": 27.08
+  },
+  {
+   "wort": "kommt",
+   "von": 27.08,
+   "bis": 27.32
+  },
+  {
+   "wort": "das",
+   "von": 27.32,
+   "bis": 27.5
+  },
+  {
+   "wort": "nächste.",
+   "von": 27.5,
+   "bis": 27.72
+  }
+ ]
+}

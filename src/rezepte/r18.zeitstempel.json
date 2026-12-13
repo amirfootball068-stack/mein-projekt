@@ -1,0 +1,356 @@
+{
+ "datei": "rezepte/r18/stimme.mp3",
+ "dauer": 27.6375,
+ "woerter": [
+  {
+   "wort": "Das",
+   "von": 0.0,
+   "bis": 0.2
+  },
+  {
+   "wort": "frühstückt",
+   "von": 0.2,
+   "bis": 0.7
+  },
+  {
+   "wort": "man",
+   "von": 0.7,
+   "bis": 0.8
+  },
+  {
+   "wort": "im",
+   "von": 0.8,
+   "bis": 0.98
+  },
+  {
+   "wort": "Libanon.",
+   "von": 0.98,
+   "bis": 1.46
+  },
+  {
+   "wort": "Und",
+   "von": 1.52,
+   "bis": 2.0
+  },
+  {
+   "wort": "hier",
+   "von": 2.0,
+   "bis": 2.24
+  },
+  {
+   "wort": "kennt",
+   "von": 2.24,
+   "bis": 2.52
+  },
+  {
+   "wort": "es",
+   "von": 2.52,
+   "bis": 2.66
+  },
+  {
+   "wort": "fast",
+   "von": 2.66,
+   "bis": 2.84
+  },
+  {
+   "wort": "keiner.",
+   "von": 2.84,
+   "bis": 3.36
+  },
+  {
+   "wort": "Manakish.",
+   "von": 3.76,
+   "bis": 4.32
+  },
+  {
+   "wort": "Zwei",
+   "von": 4.7,
+   "bis": 5.26
+  },
+  {
+   "wort": "Esslöffel",
+   "von": 5.26,
+   "bis": 5.72
+  },
+  {
+   "wort": "Za'atar",
+   "von": 5.72,
+   "bis": 6.24
+  },
+  {
+   "wort": "mit",
+   "von": 6.24,
+   "bis": 6.42
+  },
+  {
+   "wort": "drei",
+   "von": 6.42,
+   "bis": 6.7
+  },
+  {
+   "wort": "Esslöffeln",
+   "von": 6.7,
+   "bis": 7.36
+  },
+  {
+   "wort": "Olivenöl",
+   "von": 7.36,
+   "bis": 7.9
+  },
+  {
+   "wort": "zu",
+   "von": 7.9,
+   "bis": 8.08
+  },
+  {
+   "wort": "einer",
+   "von": 8.08,
+   "bis": 8.24
+  },
+  {
+   "wort": "grünen",
+   "von": 8.24,
+   "bis": 8.7
+  },
+  {
+   "wort": "Paste",
+   "von": 8.7,
+   "bis": 8.98
+  },
+  {
+   "wort": "verrühren.",
+   "von": 8.98,
+   "bis": 9.52
+  },
+  {
+   "wort": "Die",
+   "von": 9.66,
+   "bis": 10.08
+  },
+  {
+   "wort": "Paste",
+   "von": 10.08,
+   "bis": 10.38
+  },
+  {
+   "wort": "dick",
+   "von": 10.38,
+   "bis": 10.74
+  },
+  {
+   "wort": "auf",
+   "von": 10.74,
+   "bis": 10.94
+  },
+  {
+   "wort": "zwei",
+   "von": 10.94,
+   "bis": 11.2
+  },
+  {
+   "wort": "Pita-Brote",
+   "von": 11.2,
+   "bis": 11.96
+  },
+  {
+   "wort": "streichen",
+   "von": 11.96,
+   "bis": 12.4
+  },
+  {
+   "wort": "bis",
+   "von": 12.4,
+   "bis": 12.68
+  },
+  {
+   "wort": "an",
+   "von": 12.68,
+   "bis": 12.88
+  },
+  {
+   "wort": "den",
+   "von": 12.88,
+   "bis": 13.04
+  },
+  {
+   "wort": "Rand.",
+   "von": 13.04,
+   "bis": 13.28
+  },
+  {
+   "wort": "Feta",
+   "von": 13.54,
+   "bis": 14.06
+  },
+  {
+   "wort": "drüber",
+   "von": 14.06,
+   "bis": 14.44
+  },
+  {
+   "wort": "bröseln",
+   "von": 14.44,
+   "bis": 14.88
+  },
+  {
+   "wort": "und",
+   "von": 14.88,
+   "bis": 15.04
+  },
+  {
+   "wort": "bei",
+   "von": 15.04,
+   "bis": 15.2
+  },
+  {
+   "wort": "200",
+   "von": 15.2,
+   "bis": 15.66
+  },
+  {
+   "wort": "Grad",
+   "von": 15.66,
+   "bis": 16.08
+  },
+  {
+   "wort": "acht",
+   "von": 16.08,
+   "bis": 16.46
+  },
+  {
+   "wort": "Minuten",
+   "von": 16.46,
+   "bis": 16.76
+  },
+  {
+   "wort": "in",
+   "von": 16.76,
+   "bis": 17.08
+  },
+  {
+   "wort": "den",
+   "von": 17.08,
+   "bis": 17.2
+  },
+  {
+   "wort": "Ofen.",
+   "von": 17.2,
+   "bis": 17.58
+  },
+  {
+   "wort": "Jetzt",
+   "von": 17.62,
+   "bis": 18.18
+  },
+  {
+   "wort": "der",
+   "von": 18.18,
+   "bis": 18.36
+  },
+  {
+   "wort": "Trick.",
+   "von": 18.36,
+   "bis": 18.62
+  },
+  {
+   "wort": "Frische",
+   "von": 18.8,
+   "bis": 19.36
+  },
+  {
+   "wort": "Tomate",
+   "von": 19.36,
+   "bis": 19.88
+  },
+  {
+   "wort": "und",
+   "von": 19.88,
+   "bis": 20.02
+  },
+  {
+   "wort": "Minze",
+   "von": 20.02,
+   "bis": 20.46
+  },
+  {
+   "wort": "erst",
+   "von": 20.46,
+   "bis": 20.74
+  },
+  {
+   "wort": "ganz",
+   "von": 20.74,
+   "bis": 21.06
+  },
+  {
+   "wort": "zum",
+   "von": 21.06,
+   "bis": 21.34
+  },
+  {
+   "wort": "Schluss",
+   "von": 21.34,
+   "bis": 21.62
+  },
+  {
+   "wort": "drauf.",
+   "von": 21.62,
+   "bis": 21.78
+  },
+  {
+   "wort": "Knusprig,",
+   "von": 22.68,
+   "bis": 23.24
+  },
+  {
+   "wort": "würzig,",
+   "von": 23.24,
+   "bis": 23.8
+  },
+  {
+   "wort": "frisch.",
+   "von": 23.98,
+   "bis": 24.52
+  },
+  {
+   "wort": "Speichere",
+   "von": 24.7,
+   "bis": 25.26
+  },
+  {
+   "wort": "dir",
+   "von": 25.26,
+   "bis": 25.42
+  },
+  {
+   "wort": "das",
+   "von": 25.42,
+   "bis": 25.54
+  },
+  {
+   "wort": "Rezept.",
+   "von": 25.54,
+   "bis": 25.9
+  },
+  {
+   "wort": "Morgen",
+   "von": 26.04,
+   "bis": 26.48
+  },
+  {
+   "wort": "kommt",
+   "von": 26.48,
+   "bis": 26.78
+  },
+  {
+   "wort": "das",
+   "von": 26.78,
+   "bis": 26.94
+  },
+  {
+   "wort": "nächste.",
+   "von": 26.94,
+   "bis": 27.14
+  }
+ ]
+}

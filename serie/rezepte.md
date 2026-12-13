@@ -41,7 +41,7 @@ Regeln für neue Rezepte:
 | 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | Video fertig |
 | 16 | 13.12.2026 (So) 12 Uhr | BOWL-SONNTAG: Döner-Bowl (herzhaft) | 15 Min | Video fertig |
 | 17 | 13.12.2026 (So) 18 Uhr | Cacio e Pepe – römische Käse-Pfeffer-Pasta | 12 Min | Video fertig |
-| 18 | 14.12.2026 (Mo) 12 Uhr | Manakish – libanesisches Za'atar-Fladenbrot | 12 Min | vorgeschlagen |
+| 18 | 14.12.2026 (Mo) 12 Uhr | Manakish – libanesisches Za'atar-Fladenbrot | 12 Min | Video fertig |
 | 19 | 14.12.2026 (Mo) 18 Uhr | Chana Masala – indisches Kichererbsen-Curry | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen

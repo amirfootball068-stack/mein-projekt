@@ -41,6 +41,8 @@ Regeln für neue Rezepte:
 | 15 | 12.12.2026 (Sa) 18 Uhr | Gambas al Ajillo – spanische Knoblauch-Garnelen | 10 Min | Video fertig |
 | 16 | 13.12.2026 (So) 12 Uhr | BOWL-SONNTAG: Döner-Bowl (herzhaft) | 15 Min | vorgeschlagen |
 | 17 | 13.12.2026 (So) 18 Uhr | Cacio e Pepe – römische Käse-Pfeffer-Pasta | 12 Min | vorgeschlagen |
+| 18 | 14.12.2026 (Mo) 12 Uhr | Manakish – libanesisches Za'atar-Fladenbrot | 12 Min | vorgeschlagen |
+| 19 | 14.12.2026 (Mo) 18 Uhr | Chana Masala – indisches Kichererbsen-Curry | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -553,3 +555,63 @@ Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Nur 3 Zutaten – die cremigste Pasta aus Rom 🇮🇹🧀 Cacio e Pepe in 12 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #cacioepepe #pasta #italienischessen #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 18 – Manakish, libanesisches Za'atar-Fladenbrot (12 Min)
+**Zutaten:** 2 Pita-Fladenbrote · 2 EL Za'atar (Gewürzmischung) · 3 EL Olivenöl · 50 g Feta · 1 Tomate · ein paar Blätter frische Minze
+
+**Voiceover:**
+```
+Das frühstückt man im Libanon. Und hier kennt es fast keiner: Manakish.
+
+Zwei Esslöffel Za'atar mit drei Esslöffeln Olivenöl zu einer grünen Paste verrühren.
+
+Die Paste dick auf zwei Pita-Brote streichen, bis an den Rand.
+
+Feta drüberbröseln und bei zweihundert Grad acht Minuten in den Ofen.
+
+Jetzt der Trick: frische Tomate und Minze erst ganz zum Schluss drauf.
+
+Knusprig, würzig, frisch. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Two round Lebanese manakish flatbreads on a light ceramic plate: golden crispy pita covered edge to edge with a dark green za'atar and olive oil paste speckled with sesame seeds, crumbled white feta baked golden on top, fresh diced red tomato and fresh mint leaves scattered over, one flatbread cut into wedges, close-up.
+2. Ingredients neatly arranged: two round pita flatbreads, a small bowl of dark green za'atar spice mix with sesame seeds, a small bottle of golden olive oil, a small block of white feta, one red tomato and a few fresh mint leaves.
+3. Za'atar spice mix being stirred with olive oil in a small bowl into a glossy dark green paste with sesame seeds.
+4. The green za'atar paste being spread with the back of a spoon onto a round pita flatbread on a baking tray with baking paper, crumbled feta next to it.
+5. Two baked manakish flatbreads on a baking tray with crispy golden edges and golden feta, fresh diced tomato and mint leaves being sprinkled on top.
+
+**Caption:** „Das frühstückt man im Libanon 🇱🇧🫓 Manakish in 12 Minuten – hier kennt es fast keiner. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #manakish #zaatar #libanesischessen #frühstück #foodtok #loeffelweise
+
+---
+
+## Rezept 19 – Chana Masala, indisches Kichererbsen-Curry (15 Min)
+**Zutaten:** 1 Dose Kichererbsen (400 g) · 200 ml passierte Tomaten · 1 Zwiebel · 2 Knoblauchzehen · 2 TL Garam Masala · 1 Handvoll Babyspinat
+
+**Voiceover:**
+```
+Ein Curry aus Indien, ganz ohne Fleisch. Und es ist in fünfzehn Minuten fertig.
+
+Eine Zwiebel und zwei Knoblauchzehen fein hacken und in etwas Öl fünf Minuten goldbraun braten.
+
+Zwei Teelöffel Garam Masala dazu, dreißig Sekunden mitrösten. Dann riecht die ganze Küche nach Indien.
+
+Passierte Tomaten und eine Dose Kichererbsen rein, fünf Minuten köcheln.
+
+Jetzt der Trick: eine Handvoll Spinat ganz am Ende unterheben.
+
+Mit Reis oder Fladenbrot. Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder:**
+1. Indian chana masala in a dark ceramic bowl: chickpeas in a thick glossy deep orange-red tomato curry sauce, wilted green baby spinach leaves stirred through, a swirl of olive oil on top, next to it a small bowl of white basmati rice and a piece of flatbread, close-up.
+2. Ingredients neatly arranged: an open can of chickpeas, a small glass of red passata, one onion, two garlic cloves, a small dish of brown garam masala spice and a handful of fresh baby spinach.
+3. Finely chopped onion and garlic frying golden brown in a black pan, a spoonful of brown garam masala spice being sprinkled in.
+4. Red passata and chickpeas simmering in a black pan, thick bubbling orange-red sauce.
+5. Fresh green baby spinach leaves being stirred into a chickpea curry in a black pan, leaves just wilting.
+
+**Caption:** „Indisches Curry ohne Fleisch 🇮🇳🔥 Chana Masala in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #chanamasala #curry #indischessen #vegetarisch #abendessen #foodtok #loeffelweise

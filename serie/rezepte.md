@@ -43,6 +43,8 @@ Regeln für neue Rezepte:
 | 17 | 13.12.2026 (So) 18 Uhr | Cacio e Pepe – römische Käse-Pfeffer-Pasta | 12 Min | Video fertig |
 | 18 | 14.12.2026 (Mo) 12 Uhr | Manakish – libanesisches Za'atar-Fladenbrot | 12 Min | Video fertig |
 | 19 | 14.12.2026 (Mo) 18 Uhr | Chana Masala – indisches Kichererbsen-Curry | 15 Min | vorgeschlagen |
+| 20 | 15.12.2026 (Di) 12 Uhr | Yaki Onigiri – knusprige japanische Reis-Dreiecke | 15 Min | vorgeschlagen |
+| 21 | 15.12.2026 (Di) 18 Uhr | Lomo Saltado – peruanische Steak-Pommes-Pfanne | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -615,3 +617,67 @@ Mit Reis oder Fladenbrot. Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Indisches Curry ohne Fleisch 🇮🇳🔥 Chana Masala in 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #chanamasala #curry #indischessen #vegetarisch #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 20 – Yaki Onigiri, knusprige japanische Reis-Dreiecke (15 Min)
+**Zutaten:** 300 g gekochter Sushireis · 2 EL Sojasauce · 1 TL Butter · 1 EL neutrales Öl · 1 TL Sesam · 1 Frühlingszwiebel
+
+**Voiceover:**
+```
+Die knusprigsten Reisbällchen Japans: Yaki Onigiri.
+
+Dreihundert Gramm gekochten Sushireis mit nassen Händen zu vier Dreiecken formen. Richtig fest drücken.
+
+In etwas Öl von beiden Seiten goldbraun braten, je vier Minuten.
+
+Zwei Esslöffel Sojasauce mit einem Teelöffel Butter verrühren und die Dreiecke damit bestreichen.
+
+Jetzt der Trick: noch einmal kurz in die Pfanne, bis die Sojasauce karamellisiert.
+
+Sesam und Frühlingszwiebel drüber. Außen knusprig, innen weich.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Four Japanese yaki onigiri rice triangles on a small matte grey ceramic plate, each triangle with a glossy deep golden-brown crispy soy-glazed crust, slightly charred edges, sprinkled with white sesame seeds and thin green spring onion rings, one triangle broken open showing soft white sushi rice inside, small dish of soy sauce beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a bowl of cooked white sushi rice, a small bottle of soy sauce, a small piece of butter on parchment, a small glass of neutral cooking oil, a tiny bowl of white sesame seeds, one fresh spring onion. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `A hand pressing cooked white sushi rice into a neat triangle shape, three finished white rice triangles already lying on a wooden board, small bowl of water beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Four white rice triangles frying in a black cast-iron pan on a gas stove, the visible sides golden brown and crispy, a little oil shimmering. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A hand brushing a glossy soy-butter glaze with a small pastry brush onto golden rice triangles in a black cast-iron pan, small bowl of soy-butter sauce beside, the glaze caramelizing and shiny. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Außen knusprig, innen weich 🍙🇯🇵 Yaki Onigiri – Japans genialster Reis-Snack in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #yakionigiri #onigiri #japanischessen #reis #foodtok #loeffelweise
+
+---
+
+## Rezept 21 – Lomo Saltado, peruanische Steak-Pommes-Pfanne (15 Min)
+**Zutaten:** 300 g TK-Pommes · 250 g Rinderhüftsteak · 1 rote Zwiebel · 2 Tomaten · 2 EL Sojasauce · 1 EL Essig
+
+**Voiceover:**
+```
+Pommes in der Pfanne? In Peru ist das ein Nationalgericht: Lomo Saltado.
+
+Dreihundert Gramm TK-Pommes in den Ofen oder Airfryer.
+
+Zweihundertfünfzig Gramm Rindersteak in Streifen schneiden und in einer sehr heißen Pfanne zwei Minuten scharf anbraten.
+
+Eine rote Zwiebel in Spalten und zwei Tomaten in Achteln dazu. Nur eine Minute.
+
+Zwei Esslöffel Sojasauce und einen Esslöffel Essig drüber.
+
+Jetzt der Trick: Die knusprigen Pommes erst ganz am Ende unterheben.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Peruvian lomo saltado in a black cast-iron pan: juicy seared beef strips with dark soy glaze, red onion wedges, tomato wedges slightly softened, crispy golden french fries mixed in on top, glossy sauce, sprinkled with chopped parsley. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a pile of frozen french fries on parchment, a raw beef rump steak on a wooden board, one red onion, two ripe red tomatoes, a small bottle of soy sauce, a small glass bottle of vinegar. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Raw beef steak cut into thin strips on a wooden board with a knife, beside a black cast-iron pan on a gas stove with a few strips searing and smoking slightly. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Black cast-iron pan on a gas stove with browned beef strips, red onion wedges and tomato wedges just added, a hand pouring soy sauce from a small bottle over it, steam rising. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A hand with tongs folding crispy golden french fries into a black cast-iron pan with glossy beef strips, red onion and tomato wedges, a tray of fries beside the pan. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Pommes IN der Pfanne?! 🇵🇪🥩🍟 Lomo Saltado – Perus Nationalgericht in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #lomosaltado #perufood #steak #abendessen #foodtok #loeffelweise

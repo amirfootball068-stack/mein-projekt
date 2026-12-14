@@ -1,0 +1,366 @@
+{
+ "datei": "rezepte/r20/stimme.mp3",
+ "dauer": 32.679125,
+ "woerter": [
+  {
+   "wort": "Die",
+   "von": 0.0,
+   "bis": 0.06
+  },
+  {
+   "wort": "knusprigsten",
+   "von": 0.06,
+   "bis": 0.9
+  },
+  {
+   "wort": "Reisbällchen",
+   "von": 0.9,
+   "bis": 1.68
+  },
+  {
+   "wort": "Japans.",
+   "von": 1.68,
+   "bis": 2.22
+  },
+  {
+   "wort": "Yaki",
+   "von": 2.38,
+   "bis": 3.02
+  },
+  {
+   "wort": "Onigiri.",
+   "von": 3.02,
+   "bis": 3.52
+  },
+  {
+   "wort": "300",
+   "von": 3.8,
+   "bis": 4.52
+  },
+  {
+   "wort": "Gramm",
+   "von": 4.52,
+   "bis": 4.98
+  },
+  {
+   "wort": "gekochten",
+   "von": 4.98,
+   "bis": 5.42
+  },
+  {
+   "wort": "Sushi-Reis",
+   "von": 5.42,
+   "bis": 6.16
+  },
+  {
+   "wort": "mit",
+   "von": 6.16,
+   "bis": 6.3
+  },
+  {
+   "wort": "nassen",
+   "von": 6.3,
+   "bis": 6.7
+  },
+  {
+   "wort": "Händen",
+   "von": 6.7,
+   "bis": 7.18
+  },
+  {
+   "wort": "zu",
+   "von": 7.18,
+   "bis": 7.3
+  },
+  {
+   "wort": "vier",
+   "von": 7.3,
+   "bis": 7.58
+  },
+  {
+   "wort": "Dreiecken",
+   "von": 7.58,
+   "bis": 8.12
+  },
+  {
+   "wort": "formen.",
+   "von": 8.12,
+   "bis": 8.62
+  },
+  {
+   "wort": "Richtig",
+   "von": 8.7,
+   "bis": 9.38
+  },
+  {
+   "wort": "festdrücken.",
+   "von": 9.38,
+   "bis": 10.1
+  },
+  {
+   "wort": "In",
+   "von": 10.26,
+   "bis": 10.7
+  },
+  {
+   "wort": "etwas",
+   "von": 10.7,
+   "bis": 10.88
+  },
+  {
+   "wort": "Öl",
+   "von": 10.88,
+   "bis": 11.34
+  },
+  {
+   "wort": "von",
+   "von": 11.34,
+   "bis": 11.46
+  },
+  {
+   "wort": "beiden",
+   "von": 11.46,
+   "bis": 11.84
+  },
+  {
+   "wort": "Seiten",
+   "von": 11.84,
+   "bis": 12.14
+  },
+  {
+   "wort": "goldbraun",
+   "von": 12.14,
+   "bis": 12.94
+  },
+  {
+   "wort": "braten.",
+   "von": 12.94,
+   "bis": 13.34
+  },
+  {
+   "wort": "Je",
+   "von": 13.46,
+   "bis": 13.74
+  },
+  {
+   "wort": "vier",
+   "von": 13.74,
+   "bis": 14.1
+  },
+  {
+   "wort": "Minuten.",
+   "von": 14.1,
+   "bis": 14.44
+  },
+  {
+   "wort": "Zwei",
+   "von": 14.96,
+   "bis": 15.34
+  },
+  {
+   "wort": "Esslöffel",
+   "von": 15.34,
+   "bis": 15.8
+  },
+  {
+   "wort": "Sojasoße",
+   "von": 15.8,
+   "bis": 16.48
+  },
+  {
+   "wort": "mit",
+   "von": 16.48,
+   "bis": 16.66
+  },
+  {
+   "wort": "einem",
+   "von": 16.66,
+   "bis": 17.02
+  },
+  {
+   "wort": "Teelöffel",
+   "von": 17.02,
+   "bis": 17.62
+  },
+  {
+   "wort": "Butter",
+   "von": 17.62,
+   "bis": 17.82
+  },
+  {
+   "wort": "verrühren",
+   "von": 17.82,
+   "bis": 18.34
+  },
+  {
+   "wort": "und",
+   "von": 18.34,
+   "bis": 18.66
+  },
+  {
+   "wort": "die",
+   "von": 18.66,
+   "bis": 18.86
+  },
+  {
+   "wort": "Dreiecke",
+   "von": 18.86,
+   "bis": 19.4
+  },
+  {
+   "wort": "damit",
+   "von": 19.4,
+   "bis": 19.62
+  },
+  {
+   "wort": "bestreichen.",
+   "von": 19.62,
+   "bis": 20.18
+  },
+  {
+   "wort": "Jetzt",
+   "von": 20.46,
+   "bis": 20.98
+  },
+  {
+   "wort": "der",
+   "von": 20.98,
+   "bis": 21.16
+  },
+  {
+   "wort": "Trick.",
+   "von": 21.16,
+   "bis": 21.42
+  },
+  {
+   "wort": "Noch",
+   "von": 21.64,
+   "bis": 21.96
+  },
+  {
+   "wort": "einmal",
+   "von": 21.96,
+   "bis": 22.22
+  },
+  {
+   "wort": "kurz",
+   "von": 22.22,
+   "bis": 22.66
+  },
+  {
+   "wort": "in",
+   "von": 22.66,
+   "bis": 22.88
+  },
+  {
+   "wort": "die",
+   "von": 22.88,
+   "bis": 22.96
+  },
+  {
+   "wort": "Pfanne,",
+   "von": 22.96,
+   "bis": 23.32
+  },
+  {
+   "wort": "bis",
+   "von": 23.36,
+   "bis": 23.64
+  },
+  {
+   "wort": "die",
+   "von": 23.64,
+   "bis": 23.78
+  },
+  {
+   "wort": "Sojasoße",
+   "von": 23.78,
+   "bis": 24.42
+  },
+  {
+   "wort": "karamellisiert.",
+   "von": 24.42,
+   "bis": 25.16
+  },
+  {
+   "wort": "Sesam",
+   "von": 25.42,
+   "bis": 26.14
+  },
+  {
+   "wort": "und",
+   "von": 26.14,
+   "bis": 26.26
+  },
+  {
+   "wort": "Frühlingszwiebel",
+   "von": 26.26,
+   "bis": 27.06
+  },
+  {
+   "wort": "drüber.",
+   "von": 27.06,
+   "bis": 27.36
+  },
+  {
+   "wort": "Außen",
+   "von": 27.52,
+   "bis": 28.1
+  },
+  {
+   "wort": "knusprig,",
+   "von": 28.1,
+   "bis": 28.74
+  },
+  {
+   "wort": "innen",
+   "von": 28.76,
+   "bis": 29.2
+  },
+  {
+   "wort": "weich.",
+   "von": 29.2,
+   "bis": 29.64
+  },
+  {
+   "wort": "Speicher",
+   "von": 30.0,
+   "bis": 30.26
+  },
+  {
+   "wort": "dir",
+   "von": 30.26,
+   "bis": 30.42
+  },
+  {
+   "wort": "das",
+   "von": 30.42,
+   "bis": 30.58
+  },
+  {
+   "wort": "Rezept.",
+   "von": 30.58,
+   "bis": 30.96
+  },
+  {
+   "wort": "Morgen",
+   "von": 31.06,
+   "bis": 31.46
+  },
+  {
+   "wort": "kommt",
+   "von": 31.46,
+   "bis": 31.76
+  },
+  {
+   "wort": "das",
+   "von": 31.76,
+   "bis": 31.94
+  },
+  {
+   "wort": "nächste.",
+   "von": 31.94,
+   "bis": 32.2
+  }
+ ]
+}

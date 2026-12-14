@@ -42,7 +42,7 @@ Regeln für neue Rezepte:
 | 16 | 13.12.2026 (So) 12 Uhr | BOWL-SONNTAG: Döner-Bowl (herzhaft) | 15 Min | Video fertig |
 | 17 | 13.12.2026 (So) 18 Uhr | Cacio e Pepe – römische Käse-Pfeffer-Pasta | 12 Min | Video fertig |
 | 18 | 14.12.2026 (Mo) 12 Uhr | Manakish – libanesisches Za'atar-Fladenbrot | 12 Min | Video fertig |
-| 19 | 14.12.2026 (Mo) 18 Uhr | Chana Masala – indisches Kichererbsen-Curry | 15 Min | vorgeschlagen |
+| 19 | 14.12.2026 (Mo) 18 Uhr | Chana Masala – indisches Kichererbsen-Curry | 15 Min | Video fertig |
 | 20 | 15.12.2026 (Di) 12 Uhr | Yaki Onigiri – knusprige japanische Reis-Dreiecke | 15 Min | vorgeschlagen |
 | 21 | 15.12.2026 (Di) 18 Uhr | Lomo Saltado – peruanische Steak-Pommes-Pfanne | 15 Min | vorgeschlagen |
 

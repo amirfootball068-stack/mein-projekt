@@ -29,6 +29,7 @@ import {R15} from "./rezepte/r15";
 import {R16} from "./rezepte/r16";
 import {R17} from "./rezepte/r17";
 import {R18} from "./rezepte/r18";
+import {R19} from "./rezepte/r19";
 
 const FPS = 30;
 const hochkant = {width: 1080, height: 1920, fps: FPS};
@@ -59,6 +60,7 @@ export const Root: React.FC = () => (
     <Composition id="Rezept16" component={Rezept} durationInFrames={Math.ceil(rezeptDauer(R16) * 30)} {...hochkant} defaultProps={{daten: R16}} />
     <Composition id="Rezept17" component={Rezept} durationInFrames={Math.ceil(rezeptDauer(R17) * 30)} {...hochkant} defaultProps={{daten: R17}} />
     <Composition id="Rezept18" component={Rezept} durationInFrames={Math.ceil(rezeptDauer(R18) * 30)} {...hochkant} defaultProps={{daten: R18}} />
+    <Composition id="Rezept19" component={Rezept} durationInFrames={Math.ceil(rezeptDauer(R19) * 30)} {...hochkant} defaultProps={{daten: R19}} />
     <Composition id="Kamera17Folge2" component={Kamera17Folge2} durationInFrames={Math.ceil(K17F2_DAUER * 30)} {...hochkant} />
     <Composition id="Kamera17Titelbild2" component={Kamera17Titelbild} durationInFrames={1} {...hochkant} defaultProps={{folge: 2, untertitel: "Die Aufnahme", bild: "kamera17/folge2/bilder/b12.jpg"}} />
     <Composition id="Kamera17Folge1" component={Kamera17Folge1} durationInFrames={Math.ceil(K17F1_DAUER * 30)} {...hochkant} />

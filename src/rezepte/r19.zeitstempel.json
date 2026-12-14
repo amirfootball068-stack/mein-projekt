@@ -1,0 +1,386 @@
+{
+ "datei": "rezepte/r19/stimme.mp3",
+ "dauer": 30.928938,
+ "woerter": [
+  {
+   "wort": "Ein",
+   "von": 0.0,
+   "bis": 0.08
+  },
+  {
+   "wort": "Curry",
+   "von": 0.08,
+   "bis": 0.4
+  },
+  {
+   "wort": "aus",
+   "von": 0.4,
+   "bis": 0.7
+  },
+  {
+   "wort": "Indien.",
+   "von": 0.7,
+   "bis": 1.22
+  },
+  {
+   "wort": "Ganz",
+   "von": 1.3,
+   "bis": 1.7
+  },
+  {
+   "wort": "ohne",
+   "von": 1.7,
+   "bis": 1.96
+  },
+  {
+   "wort": "Fleisch.",
+   "von": 1.96,
+   "bis": 2.34
+  },
+  {
+   "wort": "Und",
+   "von": 2.58,
+   "bis": 2.94
+  },
+  {
+   "wort": "es",
+   "von": 2.94,
+   "bis": 3.16
+  },
+  {
+   "wort": "ist",
+   "von": 3.16,
+   "bis": 3.38
+  },
+  {
+   "wort": "in",
+   "von": 3.38,
+   "bis": 3.52
+  },
+  {
+   "wort": "15",
+   "von": 3.52,
+   "bis": 3.92
+  },
+  {
+   "wort": "Minuten",
+   "von": 3.92,
+   "bis": 4.26
+  },
+  {
+   "wort": "fertig.",
+   "von": 4.26,
+   "bis": 4.66
+  },
+  {
+   "wort": "Eine",
+   "von": 5.08,
+   "bis": 5.52
+  },
+  {
+   "wort": "Zwiebel",
+   "von": 5.52,
+   "bis": 5.96
+  },
+  {
+   "wort": "und",
+   "von": 5.96,
+   "bis": 6.16
+  },
+  {
+   "wort": "zwei",
+   "von": 6.16,
+   "bis": 6.4
+  },
+  {
+   "wort": "Knoblauchzehen",
+   "von": 6.4,
+   "bis": 7.18
+  },
+  {
+   "wort": "fein",
+   "von": 7.18,
+   "bis": 7.58
+  },
+  {
+   "wort": "hacken",
+   "von": 7.58,
+   "bis": 7.96
+  },
+  {
+   "wort": "und",
+   "von": 7.96,
+   "bis": 8.2
+  },
+  {
+   "wort": "in",
+   "von": 8.2,
+   "bis": 8.32
+  },
+  {
+   "wort": "etwas",
+   "von": 8.32,
+   "bis": 8.54
+  },
+  {
+   "wort": "Öl",
+   "von": 8.54,
+   "bis": 8.96
+  },
+  {
+   "wort": "5",
+   "von": 8.96,
+   "bis": 9.18
+  },
+  {
+   "wort": "Minuten",
+   "von": 9.18,
+   "bis": 9.56
+  },
+  {
+   "wort": "goldbraun",
+   "von": 9.56,
+   "bis": 10.4
+  },
+  {
+   "wort": "braten.",
+   "von": 10.4,
+   "bis": 10.76
+  },
+  {
+   "wort": "Zwei",
+   "von": 11.04,
+   "bis": 11.58
+  },
+  {
+   "wort": "Teelöffel",
+   "von": 11.58,
+   "bis": 12.04
+  },
+  {
+   "wort": "Garam",
+   "von": 12.04,
+   "bis": 12.32
+  },
+  {
+   "wort": "Masala",
+   "von": 12.32,
+   "bis": 12.64
+  },
+  {
+   "wort": "dazu,",
+   "von": 12.64,
+   "bis": 13.0
+  },
+  {
+   "wort": "30",
+   "von": 13.18,
+   "bis": 13.66
+  },
+  {
+   "wort": "Sekunden",
+   "von": 13.66,
+   "bis": 14.24
+  },
+  {
+   "wort": "mitrösten.",
+   "von": 14.24,
+   "bis": 14.76
+  },
+  {
+   "wort": "Dann",
+   "von": 14.92,
+   "bis": 15.4
+  },
+  {
+   "wort": "riecht",
+   "von": 15.4,
+   "bis": 15.72
+  },
+  {
+   "wort": "die",
+   "von": 15.72,
+   "bis": 15.86
+  },
+  {
+   "wort": "ganze",
+   "von": 15.86,
+   "bis": 16.18
+  },
+  {
+   "wort": "Küche",
+   "von": 16.18,
+   "bis": 16.78
+  },
+  {
+   "wort": "nach",
+   "von": 16.78,
+   "bis": 16.92
+  },
+  {
+   "wort": "Indien.",
+   "von": 16.92,
+   "bis": 17.42
+  },
+  {
+   "wort": "Passierte",
+   "von": 17.68,
+   "bis": 18.28
+  },
+  {
+   "wort": "Tomaten",
+   "von": 18.28,
+   "bis": 18.82
+  },
+  {
+   "wort": "und",
+   "von": 18.82,
+   "bis": 19.02
+  },
+  {
+   "wort": "eine",
+   "von": 19.02,
+   "bis": 19.28
+  },
+  {
+   "wort": "Dose",
+   "von": 19.28,
+   "bis": 19.66
+  },
+  {
+   "wort": "Kichererbsen",
+   "von": 19.66,
+   "bis": 20.32
+  },
+  {
+   "wort": "rein,",
+   "von": 20.32,
+   "bis": 20.46
+  },
+  {
+   "wort": "5",
+   "von": 20.66,
+   "bis": 20.94
+  },
+  {
+   "wort": "Minuten",
+   "von": 20.94,
+   "bis": 21.34
+  },
+  {
+   "wort": "köcheln.",
+   "von": 21.34,
+   "bis": 21.92
+  },
+  {
+   "wort": "Jetzt",
+   "von": 22.06,
+   "bis": 22.54
+  },
+  {
+   "wort": "der",
+   "von": 22.54,
+   "bis": 22.7
+  },
+  {
+   "wort": "Trick.",
+   "von": 22.7,
+   "bis": 22.94
+  },
+  {
+   "wort": "Eine",
+   "von": 23.08,
+   "bis": 23.48
+  },
+  {
+   "wort": "Handvoll",
+   "von": 23.48,
+   "bis": 23.96
+  },
+  {
+   "wort": "Spinat",
+   "von": 23.96,
+   "bis": 24.42
+  },
+  {
+   "wort": "ganz",
+   "von": 24.42,
+   "bis": 24.7
+  },
+  {
+   "wort": "am",
+   "von": 24.7,
+   "bis": 25.0
+  },
+  {
+   "wort": "Ende",
+   "von": 25.0,
+   "bis": 25.32
+  },
+  {
+   "wort": "unterheben.",
+   "von": 25.32,
+   "bis": 26.0
+  },
+  {
+   "wort": "Mit",
+   "von": 26.0,
+   "bis": 26.48
+  },
+  {
+   "wort": "Reis",
+   "von": 26.48,
+   "bis": 26.9
+  },
+  {
+   "wort": "oder",
+   "von": 26.9,
+   "bis": 27.12
+  },
+  {
+   "wort": "Fladenbrot.",
+   "von": 27.12,
+   "bis": 27.86
+  },
+  {
+   "wort": "Speichere",
+   "von": 28.04,
+   "bis": 28.56
+  },
+  {
+   "wort": "dir",
+   "von": 28.56,
+   "bis": 28.68
+  },
+  {
+   "wort": "das",
+   "von": 28.68,
+   "bis": 28.82
+  },
+  {
+   "wort": "Rezept.",
+   "von": 28.82,
+   "bis": 29.24
+  },
+  {
+   "wort": "Morgen",
+   "von": 29.32,
+   "bis": 29.74
+  },
+  {
+   "wort": "kommt",
+   "von": 29.74,
+   "bis": 30.06
+  },
+  {
+   "wort": "das",
+   "von": 30.06,
+   "bis": 30.24
+  },
+  {
+   "wort": "nächste.",
+   "von": 30.24,
+   "bis": 30.5
+  }
+ ]
+}

@@ -45,6 +45,8 @@ Regeln für neue Rezepte:
 | 19 | 14.12.2026 (Mo) 18 Uhr | Chana Masala – indisches Kichererbsen-Curry | 15 Min | Video fertig |
 | 20 | 15.12.2026 (Di) 12 Uhr | Yaki Onigiri – knusprige japanische Reis-Dreiecke | 15 Min | Video fertig |
 | 21 | 15.12.2026 (Di) 18 Uhr | Lomo Saltado – peruanische Steak-Pommes-Pfanne | 15 Min | vorgeschlagen |
+| 22 | 16.12.2026 (Mi) 12 Uhr | Kimchi-Käse-Toastie mit Käsekruste | 10 Min | vorgeschlagen |
+| 23 | 16.12.2026 (Mi) 18 Uhr | Kefta-Tajine – marokkanische Hackbällchen mit Ei | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -681,3 +683,67 @@ Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Pommes IN der Pfanne?! 🇵🇪🥩🍟 Lomo Saltado – Perus Nationalgericht in 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #lomosaltado #perufood #steak #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 22 – Kimchi-Käse-Toastie mit Käsekruste (10 Min)
+**Zutaten:** 4 Scheiben Toastbrot · 100 g Kimchi · 2 Scheiben Cheddar · 50 g geriebener Mozzarella · 1 EL Butter · 1 Frühlingszwiebel
+
+**Voiceover:**
+```
+Der Toast, der gerade ganz Korea süchtig macht: Kimchi-Käse-Toastie.
+
+Hundert Gramm Kimchi klein schneiden und gut ausdrücken.
+
+Toastbrot außen mit Butter bestreichen. Innen Cheddar, Kimchi und Frühlingszwiebel drauf, zweite Scheibe obendrauf.
+
+In der Pfanne bei mittlerer Hitze drei Minuten pro Seite braten.
+
+Jetzt der Trick: Geriebenen Mozzarella rund um den Toast in die Pfanne streuen. Er schmilzt zu einer knusprigen Käsekruste.
+
+Scharf, knusprig, cremig.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `A Korean kimchi cheese toastie sandwich cut diagonally in half on a small wooden board, golden buttery toasted white bread, the cut side showing melted orange cheddar with red kimchi pieces and green spring onion inside, a long cheese pull between the two halves, a thin lacy golden crispy cheese crust skirt around the edges of the bread. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: four slices of white toast bread, a small glass jar of red kimchi, two slices of orange cheddar cheese, a small bowl of grated mozzarella, a piece of butter on parchment, one fresh spring onion. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `A slice of white toast bread on a wooden board topped with a slice of orange cheddar, chopped red kimchi and thin green spring onion rings, a hand placing a second buttered toast slice on top, small bowl of kimchi beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `A golden-brown buttered toast sandwich frying in a black cast-iron pan on a gas stove, a hand pressing it down with a spatula, butter sizzling. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A hand sprinkling grated mozzarella around a toasted sandwich in a black cast-iron pan, the cheese melting and bubbling into a crispy golden lace crust around the bread edges. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Dieser Toast macht ganz Korea süchtig 🇰🇷🧀🔥 Kimchi-Käse-Toastie mit Käsekruste in 10 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #kimchi #toastie #grilledcheese #koreanfood #foodtok #loeffelweise
+
+---
+
+## Rezept 23 – Kefta-Tajine, marokkanische Hackbällchen mit Ei (15 Min)
+**Zutaten:** 300 g Rinder- oder Lammhack · 1 TL Kreuzkümmel · 1 TL Paprikapulver · 400 g stückige Tomaten · 2 Eier · 1 Bund Petersilie
+
+**Voiceover:**
+```
+So isst man in Marokko zu Abend: Kefta-Tajine.
+
+Dreihundert Gramm Hack mit Kreuzkümmel, Paprika, Salz und etwas Petersilie verkneten und zu kleinen Bällchen rollen.
+
+In der Pfanne rundum vier Minuten anbraten.
+
+Eine Dose stückige Tomaten dazu, mit den gleichen Gewürzen abschmecken und fünf Minuten köcheln.
+
+Jetzt der Trick: Zwei Mulden machen, zwei Eier hineinschlagen und mit Deckel vier Minuten stocken lassen. Das Eigelb bleibt flüssig.
+
+Petersilie drüber, Brot zum Dippen dazu.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Moroccan kefta tagine in a black cast-iron pan: small browned spiced meatballs nestled in thick bright red tomato sauce, two eggs baked in the center with set whites and glossy runny orange yolks, sprinkled with chopped fresh parsley and a pinch of cumin, a piece of flatbread beside the pan. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: raw minced beef on parchment, a small bowl of ground cumin, a small bowl of red paprika powder, an open can of chopped tomatoes, two brown eggs, a bunch of fresh flat-leaf parsley. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Hands rolling small raw spiced meatballs on a wooden board, about twelve finished meatballs in a row, a bowl of seasoned minced meat with chopped parsley beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Small browned meatballs simmering in thick red tomato sauce in a black cast-iron pan on a gas stove, light steam rising, a wooden spoon resting at the side. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A hand cracking an egg into a small hollow in red tomato sauce between meatballs in a black cast-iron pan, one egg already in the sauce, the pan lid lying beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „So isst man in Marokko zu Abend 🇲🇦🍳 Kefta-Tajine mit flüssigem Eigelb in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #kefta #tajine #marokkanischessen #abendessen #foodtok #loeffelweise

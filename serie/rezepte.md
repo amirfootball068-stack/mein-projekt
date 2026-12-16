@@ -47,6 +47,8 @@ Regeln für neue Rezepte:
 | 21 | 15.12.2026 (Di) 18 Uhr | Lomo Saltado – peruanische Steak-Pommes-Pfanne | 15 Min | vorgeschlagen |
 | 22 | 16.12.2026 (Mi) 12 Uhr | Kimchi-Käse-Toastie mit Käsekruste | 10 Min | Video fertig |
 | 23 | 16.12.2026 (Mi) 18 Uhr | Kefta-Tajine – marokkanische Hackbällchen mit Ei | 15 Min | Video fertig |
+| 24 | 17.12.2026 (Do) 12 Uhr | Knusprige Gnocchi mit Pesto Rosso & Burrata | 12 Min | vorgeschlagen |
+| 25 | 17.12.2026 (Do) 18 Uhr | Mie Goreng – indonesische gebratene Nudeln mit Hähnchen | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -747,3 +749,67 @@ Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „So isst man in Marokko zu Abend 🇲🇦🍳 Kefta-Tajine mit flüssigem Eigelb in 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #kefta #tajine #marokkanischessen #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 24 – Knusprige Gnocchi mit Pesto Rosso & Burrata (12 Min)
+**Zutaten:** 500 g Gnocchi (Kühlregal) · 2 EL Olivenöl · 200 g Kirschtomaten · 3 EL Pesto Rosso · 1 Burrata · ein paar Blätter Basilikum
+
+**Voiceover:**
+```
+Gnocchi nie wieder kochen. Brat sie, und sie werden außen knusprig wie Pommes.
+
+Fünfhundert Gramm Gnocchi direkt aus der Packung in eine heiße Pfanne mit Olivenöl. Acht Minuten braten, ab und zu schwenken.
+
+Zweihundert Gramm Kirschtomaten halbieren und zwei Minuten mitbraten.
+
+Drei Esslöffel Pesto Rosso unterrühren.
+
+Jetzt der Trick: Eine ganze Burrata in die Mitte legen und erst am Tisch aufreißen.
+
+Basilikum drüber.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Crispy golden pan-fried gnocchi in a black cast-iron pan, coated in red sun-dried tomato pesto, with blistered halved cherry tomatoes, a whole burrata in the center torn open with creamy white stracciatella spilling over the red gnocchi, fresh green basil leaves, a drizzle of olive oil. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a pile of raw potato gnocchi on parchment, a small glass bottle of olive oil, a bowl of red cherry tomatoes, a small open jar of red pesto rosso, one whole white burrata ball in a small bowl, a sprig of fresh basil. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Raw potato gnocchi frying in olive oil in a black cast-iron pan on a gas stove, some turned showing golden-brown crispy sides, a wooden spatula in the pan. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Golden crispy gnocchi and halved cherry tomatoes in a black cast-iron pan on a gas stove, a spoon stirring in red pesto rosso, the gnocchi turning red and glossy, the pesto jar beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `Hands placing a whole white burrata ball into the center of red pesto gnocchi with cherry tomatoes in a black cast-iron pan, fresh basil leaves beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Gnocchi nie wieder kochen 🇮🇹🔥 Knusprig gebraten mit Pesto Rosso & Burrata – in 12 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #gnocchi #burrata #pasta #italienischessen #foodtok #loeffelweise
+
+---
+
+## Rezept 25 – Mie Goreng, indonesische gebratene Nudeln mit Hähnchen (15 Min)
+**Zutaten:** 200 g Mie-Nudeln · 200 g Hähnchenbrust · 2 Knoblauchzehen · 2 Pak Choi · 3 EL Kecap Manis (süße Sojasoße) · 1 EL Sojasoße
+
+**Voiceover:**
+```
+Das isst ganz Indonesien von morgens bis abends: Mie Goreng.
+
+Zweihundert Gramm Mie-Nudeln drei Minuten kochen und abgießen.
+
+Zweihundert Gramm Hähnchen in Streifen schneiden und mit zwei Knoblauchzehen in einer heißen Pfanne vier Minuten anbraten.
+
+Zwei Pak Choi halbieren und eine Minute mitbraten.
+
+Nudeln dazu, drei Esslöffel Kecap Manis und einen Esslöffel Sojasoße drüber.
+
+Jetzt der Trick: Alles auf höchster Hitze zwei Minuten braten, bis die Nudeln leicht karamellisieren.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Indonesian mie goreng in a black wok: glossy dark brown caramelized stir-fried egg noodles coated in sweet soy sauce, tender golden chicken strips, bright green halved pak choi, a sprinkle of crispy fried shallots and sliced red chili on top, chopsticks lifting a twirl of noodles. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a block of dried yellow egg noodles, raw chicken breast on parchment, two garlic cloves, two fresh baby pak choi, a small bottle of thick dark kecap manis sweet soy sauce, a small bottle of soy sauce. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Chicken breast strips and sliced garlic searing in a black wok on a gas stove, golden edges, a wooden spatula, light smoke rising. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `A black wok on a gas stove with golden chicken strips and halved bright green pak choi, a hand adding cooked yellow noodles with tongs, steam rising. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A hand pouring thick dark kecap manis from a small bottle over yellow noodles, chicken and pak choi in a black wok on a gas stove, the noodles turning glossy dark brown. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Das isst ganz Indonesien 🇮🇩🍜 Mie Goreng mit Hähnchen in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #miegoreng #nudeln #indonesischessen #abendessen #foodtok #loeffelweise

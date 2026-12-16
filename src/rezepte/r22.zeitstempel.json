@@ -1,0 +1,376 @@
+{
+ "datei": "rezepte/r22/stimme.mp3",
+ "dauer": 31.63425,
+ "woerter": [
+  {
+   "wort": "Der",
+   "von": 0.0,
+   "bis": 0.14
+  },
+  {
+   "wort": "Toast,",
+   "von": 0.14,
+   "bis": 0.56
+  },
+  {
+   "wort": "der",
+   "von": 0.58,
+   "bis": 0.7
+  },
+  {
+   "wort": "gerade",
+   "von": 0.7,
+   "bis": 0.98
+  },
+  {
+   "wort": "ganz",
+   "von": 0.98,
+   "bis": 1.34
+  },
+  {
+   "wort": "Korea",
+   "von": 1.34,
+   "bis": 1.84
+  },
+  {
+   "wort": "süchtig",
+   "von": 1.84,
+   "bis": 2.44
+  },
+  {
+   "wort": "macht.",
+   "von": 2.44,
+   "bis": 2.64
+  },
+  {
+   "wort": "Kimchi",
+   "von": 2.96,
+   "bis": 3.46
+  },
+  {
+   "wort": "Käse",
+   "von": 3.46,
+   "bis": 4.08
+  },
+  {
+   "wort": "Toastie.",
+   "von": 4.08,
+   "bis": 4.52
+  },
+  {
+   "wort": "100",
+   "von": 4.66,
+   "bis": 5.28
+  },
+  {
+   "wort": "Gramm",
+   "von": 5.28,
+   "bis": 5.64
+  },
+  {
+   "wort": "Kimchi",
+   "von": 5.64,
+   "bis": 5.92
+  },
+  {
+   "wort": "kleinschneiden",
+   "von": 5.92,
+   "bis": 6.8
+  },
+  {
+   "wort": "und",
+   "von": 6.8,
+   "bis": 7.06
+  },
+  {
+   "wort": "gut",
+   "von": 7.06,
+   "bis": 7.34
+  },
+  {
+   "wort": "ausdrücken.",
+   "von": 7.34,
+   "bis": 7.96
+  },
+  {
+   "wort": "Toastbrot",
+   "von": 8.26,
+   "bis": 8.9
+  },
+  {
+   "wort": "außen",
+   "von": 8.9,
+   "bis": 9.28
+  },
+  {
+   "wort": "mit",
+   "von": 9.28,
+   "bis": 9.42
+  },
+  {
+   "wort": "Butter",
+   "von": 9.42,
+   "bis": 9.74
+  },
+  {
+   "wort": "bestreichen.",
+   "von": 9.74,
+   "bis": 10.18
+  },
+  {
+   "wort": "Innen",
+   "von": 10.44,
+   "bis": 10.8
+  },
+  {
+   "wort": "Cheddar,",
+   "von": 10.8,
+   "bis": 11.28
+  },
+  {
+   "wort": "Kimchi",
+   "von": 11.46,
+   "bis": 11.8
+  },
+  {
+   "wort": "und",
+   "von": 11.8,
+   "bis": 12.12
+  },
+  {
+   "wort": "Frühlingszwiebel",
+   "von": 12.12,
+   "bis": 12.94
+  },
+  {
+   "wort": "drauf,",
+   "von": 12.94,
+   "bis": 13.1
+  },
+  {
+   "wort": "zweite",
+   "von": 13.36,
+   "bis": 13.82
+  },
+  {
+   "wort": "Scheibe",
+   "von": 13.82,
+   "bis": 14.28
+  },
+  {
+   "wort": "oben",
+   "von": 14.28,
+   "bis": 14.56
+  },
+  {
+   "wort": "drauf.",
+   "von": 14.56,
+   "bis": 14.76
+  },
+  {
+   "wort": "In",
+   "von": 15.08,
+   "bis": 15.4
+  },
+  {
+   "wort": "der",
+   "von": 15.4,
+   "bis": 15.5
+  },
+  {
+   "wort": "Pfanne",
+   "von": 15.5,
+   "bis": 15.84
+  },
+  {
+   "wort": "bei",
+   "von": 15.84,
+   "bis": 15.96
+  },
+  {
+   "wort": "mittlerer",
+   "von": 15.96,
+   "bis": 16.44
+  },
+  {
+   "wort": "Hitze",
+   "von": 16.44,
+   "bis": 16.78
+  },
+  {
+   "wort": "drei",
+   "von": 16.78,
+   "bis": 17.0
+  },
+  {
+   "wort": "Minuten",
+   "von": 17.0,
+   "bis": 17.32
+  },
+  {
+   "wort": "pro",
+   "von": 17.32,
+   "bis": 17.68
+  },
+  {
+   "wort": "Seite",
+   "von": 17.68,
+   "bis": 17.96
+  },
+  {
+   "wort": "braten.",
+   "von": 17.96,
+   "bis": 18.42
+  },
+  {
+   "wort": "Jetzt",
+   "von": 18.6,
+   "bis": 19.22
+  },
+  {
+   "wort": "der",
+   "von": 19.22,
+   "bis": 19.5
+  },
+  {
+   "wort": "Trick.",
+   "von": 19.5,
+   "bis": 19.78
+  },
+  {
+   "wort": "Geriebenen",
+   "von": 20.08,
+   "bis": 20.72
+  },
+  {
+   "wort": "Mozzarella",
+   "von": 20.72,
+   "bis": 21.1
+  },
+  {
+   "wort": "rund",
+   "von": 21.1,
+   "bis": 21.52
+  },
+  {
+   "wort": "um",
+   "von": 21.52,
+   "bis": 21.8
+  },
+  {
+   "wort": "den",
+   "von": 21.8,
+   "bis": 21.94
+  },
+  {
+   "wort": "Toast",
+   "von": 21.94,
+   "bis": 22.32
+  },
+  {
+   "wort": "in",
+   "von": 22.32,
+   "bis": 22.4
+  },
+  {
+   "wort": "die",
+   "von": 22.4,
+   "bis": 22.48
+  },
+  {
+   "wort": "Pfanne",
+   "von": 22.48,
+   "bis": 22.76
+  },
+  {
+   "wort": "streuen.",
+   "von": 22.76,
+   "bis": 23.16
+  },
+  {
+   "wort": "Er",
+   "von": 23.3,
+   "bis": 23.58
+  },
+  {
+   "wort": "schmilzt",
+   "von": 23.58,
+   "bis": 23.98
+  },
+  {
+   "wort": "zu",
+   "von": 23.98,
+   "bis": 24.14
+  },
+  {
+   "wort": "einer",
+   "von": 24.14,
+   "bis": 24.32
+  },
+  {
+   "wort": "knusprigen",
+   "von": 24.32,
+   "bis": 25.16
+  },
+  {
+   "wort": "Käsekruste.",
+   "von": 25.16,
+   "bis": 25.98
+  },
+  {
+   "wort": "Scharf,",
+   "von": 26.2,
+   "bis": 26.84
+  },
+  {
+   "wort": "knusprig,",
+   "von": 26.84,
+   "bis": 27.78
+  },
+  {
+   "wort": "cremig.",
+   "von": 27.78,
+   "bis": 28.46
+  },
+  {
+   "wort": "Speichere",
+   "von": 28.54,
+   "bis": 29.18
+  },
+  {
+   "wort": "dir",
+   "von": 29.18,
+   "bis": 29.34
+  },
+  {
+   "wort": "das",
+   "von": 29.34,
+   "bis": 29.46
+  },
+  {
+   "wort": "Rezept.",
+   "von": 29.46,
+   "bis": 29.8
+  },
+  {
+   "wort": "Morgen",
+   "von": 30.0,
+   "bis": 30.44
+  },
+  {
+   "wort": "kommt",
+   "von": 30.44,
+   "bis": 30.76
+  },
+  {
+   "wort": "das",
+   "von": 30.76,
+   "bis": 30.92
+  },
+  {
+   "wort": "Nächste.",
+   "von": 30.92,
+   "bis": 31.32
+  }
+ ]
+}

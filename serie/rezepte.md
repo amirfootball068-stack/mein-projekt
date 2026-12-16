@@ -46,7 +46,7 @@ Regeln für neue Rezepte:
 | 20 | 15.12.2026 (Di) 12 Uhr | Yaki Onigiri – knusprige japanische Reis-Dreiecke | 15 Min | Video fertig |
 | 21 | 15.12.2026 (Di) 18 Uhr | Lomo Saltado – peruanische Steak-Pommes-Pfanne | 15 Min | vorgeschlagen |
 | 22 | 16.12.2026 (Mi) 12 Uhr | Kimchi-Käse-Toastie mit Käsekruste | 10 Min | Video fertig |
-| 23 | 16.12.2026 (Mi) 18 Uhr | Kefta-Tajine – marokkanische Hackbällchen mit Ei | 15 Min | vorgeschlagen |
+| 23 | 16.12.2026 (Mi) 18 Uhr | Kefta-Tajine – marokkanische Hackbällchen mit Ei | 15 Min | Video fertig |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl

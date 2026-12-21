@@ -1,0 +1,391 @@
+{
+ "datei": "rezepte/r25/stimme.mp3",
+ "dauer": 32.026063,
+ "woerter": [
+  {
+   "wort": "Das",
+   "von": 0.0,
+   "bis": 0.18
+  },
+  {
+   "wort": "ist",
+   "von": 0.18,
+   "bis": 0.5
+  },
+  {
+   "wort": "ganz",
+   "von": 0.5,
+   "bis": 0.84
+  },
+  {
+   "wort": "Indonesien,",
+   "von": 0.84,
+   "bis": 1.68
+  },
+  {
+   "wort": "von",
+   "von": 1.7,
+   "bis": 1.9
+  },
+  {
+   "wort": "morgens",
+   "von": 1.9,
+   "bis": 2.44
+  },
+  {
+   "wort": "bis",
+   "von": 2.44,
+   "bis": 2.62
+  },
+  {
+   "wort": "abends.",
+   "von": 2.62,
+   "bis": 3.14
+  },
+  {
+   "wort": "Mie",
+   "von": 3.28,
+   "bis": 3.74
+  },
+  {
+   "wort": "Goreng.",
+   "von": 3.74,
+   "bis": 4.12
+  },
+  {
+   "wort": "200",
+   "von": 4.4,
+   "bis": 5.02
+  },
+  {
+   "wort": "Gramm",
+   "von": 5.02,
+   "bis": 5.5
+  },
+  {
+   "wort": "Mie-Nudeln,",
+   "von": 5.5,
+   "bis": 6.06
+  },
+  {
+   "wort": "3",
+   "von": 6.1,
+   "bis": 6.26
+  },
+  {
+   "wort": "Minuten",
+   "von": 6.26,
+   "bis": 6.58
+  },
+  {
+   "wort": "kochen",
+   "von": 6.58,
+   "bis": 7.08
+  },
+  {
+   "wort": "und",
+   "von": 7.08,
+   "bis": 7.38
+  },
+  {
+   "wort": "abgießen.",
+   "von": 7.38,
+   "bis": 7.96
+  },
+  {
+   "wort": "200",
+   "von": 8.1,
+   "bis": 8.7
+  },
+  {
+   "wort": "Gramm",
+   "von": 8.7,
+   "bis": 9.1
+  },
+  {
+   "wort": "Hähnchen",
+   "von": 9.1,
+   "bis": 9.56
+  },
+  {
+   "wort": "in",
+   "von": 9.56,
+   "bis": 9.7
+  },
+  {
+   "wort": "Streifen",
+   "von": 9.7,
+   "bis": 10.14
+  },
+  {
+   "wort": "schneiden",
+   "von": 10.14,
+   "bis": 10.56
+  },
+  {
+   "wort": "und",
+   "von": 10.56,
+   "bis": 10.8
+  },
+  {
+   "wort": "mit",
+   "von": 10.8,
+   "bis": 10.96
+  },
+  {
+   "wort": "2",
+   "von": 10.96,
+   "bis": 11.18
+  },
+  {
+   "wort": "Knoblauchzehen",
+   "von": 11.18,
+   "bis": 11.98
+  },
+  {
+   "wort": "in",
+   "von": 11.98,
+   "bis": 12.18
+  },
+  {
+   "wort": "einer",
+   "von": 12.18,
+   "bis": 12.3
+  },
+  {
+   "wort": "heißen",
+   "von": 12.3,
+   "bis": 12.76
+  },
+  {
+   "wort": "Pfanne",
+   "von": 12.76,
+   "bis": 13.08
+  },
+  {
+   "wort": "4",
+   "von": 13.08,
+   "bis": 13.3
+  },
+  {
+   "wort": "Minuten",
+   "von": 13.3,
+   "bis": 13.64
+  },
+  {
+   "wort": "anbraten.",
+   "von": 13.64,
+   "bis": 14.32
+  },
+  {
+   "wort": "2",
+   "von": 14.56,
+   "bis": 14.98
+  },
+  {
+   "wort": "Pak",
+   "von": 14.98,
+   "bis": 15.26
+  },
+  {
+   "wort": "Choi",
+   "von": 15.26,
+   "bis": 15.52
+  },
+  {
+   "wort": "halbieren",
+   "von": 15.52,
+   "bis": 16.02
+  },
+  {
+   "wort": "und",
+   "von": 16.02,
+   "bis": 16.4
+  },
+  {
+   "wort": "1",
+   "von": 16.4,
+   "bis": 16.6
+  },
+  {
+   "wort": "Minute",
+   "von": 16.6,
+   "bis": 17.02
+  },
+  {
+   "wort": "mitbraten.",
+   "von": 17.02,
+   "bis": 17.64
+  },
+  {
+   "wort": "Nudeln",
+   "von": 17.84,
+   "bis": 18.44
+  },
+  {
+   "wort": "dazu,",
+   "von": 18.44,
+   "bis": 18.66
+  },
+  {
+   "wort": "3",
+   "von": 18.94,
+   "bis": 19.24
+  },
+  {
+   "wort": "Esslöffel",
+   "von": 19.24,
+   "bis": 19.84
+  },
+  {
+   "wort": "Kecap",
+   "von": 19.84,
+   "bis": 20.1
+  },
+  {
+   "wort": "Manis",
+   "von": 20.1,
+   "bis": 20.5
+  },
+  {
+   "wort": "und",
+   "von": 20.5,
+   "bis": 20.78
+  },
+  {
+   "wort": "1",
+   "von": 20.78,
+   "bis": 21.02
+  },
+  {
+   "wort": "Esslöffel",
+   "von": 21.02,
+   "bis": 21.78
+  },
+  {
+   "wort": "Sojasauce",
+   "von": 21.78,
+   "bis": 22.36
+  },
+  {
+   "wort": "drüber.",
+   "von": 22.36,
+   "bis": 22.66
+  },
+  {
+   "wort": "Jetzt",
+   "von": 22.86,
+   "bis": 23.36
+  },
+  {
+   "wort": "der",
+   "von": 23.36,
+   "bis": 23.56
+  },
+  {
+   "wort": "Trick.",
+   "von": 23.56,
+   "bis": 23.82
+  },
+  {
+   "wort": "Alles",
+   "von": 24.02,
+   "bis": 24.46
+  },
+  {
+   "wort": "auf",
+   "von": 24.46,
+   "bis": 24.68
+  },
+  {
+   "wort": "höchster",
+   "von": 24.68,
+   "bis": 25.2
+  },
+  {
+   "wort": "Hitze",
+   "von": 25.2,
+   "bis": 25.56
+  },
+  {
+   "wort": "2",
+   "von": 25.56,
+   "bis": 25.82
+  },
+  {
+   "wort": "Minuten",
+   "von": 25.82,
+   "bis": 26.2
+  },
+  {
+   "wort": "braten,",
+   "von": 26.2,
+   "bis": 26.72
+  },
+  {
+   "wort": "bis",
+   "von": 26.76,
+   "bis": 27.04
+  },
+  {
+   "wort": "die",
+   "von": 27.04,
+   "bis": 27.24
+  },
+  {
+   "wort": "Nudeln",
+   "von": 27.24,
+   "bis": 27.62
+  },
+  {
+   "wort": "leicht",
+   "von": 27.62,
+   "bis": 27.88
+  },
+  {
+   "wort": "karamellisieren.",
+   "von": 27.88,
+   "bis": 28.76
+  },
+  {
+   "wort": "Speichere",
+   "von": 28.76,
+   "bis": 29.56
+  },
+  {
+   "wort": "dir",
+   "von": 29.56,
+   "bis": 29.7
+  },
+  {
+   "wort": "das",
+   "von": 29.7,
+   "bis": 29.82
+  },
+  {
+   "wort": "Rezept.",
+   "von": 29.82,
+   "bis": 30.24
+  },
+  {
+   "wort": "Morgen",
+   "von": 30.32,
+   "bis": 30.74
+  },
+  {
+   "wort": "kommt",
+   "von": 30.74,
+   "bis": 31.1
+  },
+  {
+   "wort": "das",
+   "von": 31.1,
+   "bis": 31.28
+  },
+  {
+   "wort": "nächste.",
+   "von": 31.28,
+   "bis": 31.52
+  }
+ ]
+}

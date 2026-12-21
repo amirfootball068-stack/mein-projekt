@@ -49,6 +49,9 @@ Regeln für neue Rezepte:
 | 23 | 16.12.2026 (Mi) 18 Uhr | Kefta-Tajine – marokkanische Hackbällchen mit Ei | 15 Min | Video fertig |
 | 24 | 21.12.2026 (Mo) 12 Uhr | Knusprige Gnocchi mit Pesto Rosso & Burrata | 12 Min | vorgeschlagen |
 | 25 | 21.12.2026 (Mo) 18 Uhr | Mie Goreng – indonesische gebratene Nudeln mit Hähnchen | 15 Min | vorgeschlagen |
+| 26 | 21.12.2026 (Mo) extra | Paneer Tikka aus der Pfanne | 15 Min | vorgeschlagen |
+| 27 | 21.12.2026 (Mo) extra | Elote-Maissalat – mexikanischer Röstmais | 10 Min | vorgeschlagen |
+| 28 | 21.12.2026 (Mo) extra | Mapo Tofu – scharfer Sichuan-Tofu | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -57,7 +60,6 @@ Regeln für neue Rezepte:
 - Açaí-Bowl mit Erdbeeren & Granola
 
 ## Ideen-Vorrat (noch nicht verwendet)
-- Elote-Maissalat (mexikanisch, 10 Min)
 
 (Verworfen: Smashed-Gurken-Salat – sieht langweilig aus. Dubai-Schokolade – zu bekannt, Zutaten schwer zu bekommen. Joghurt-Bark – süß, langweilig.)
 
@@ -813,3 +815,99 @@ Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Das isst ganz Indonesien 🇮🇩🍜 Mie Goreng mit Hähnchen in 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #miegoreng #nudeln #indonesischessen #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 26 – Paneer Tikka aus der Pfanne (15 Min)
+**Zutaten:** 250 g Paneer · 150 g Naturjoghurt · 2 EL Tikka-Masala-Paste · 1 rote Paprika · 1 rote Zwiebel · 1 Limette
+
+**Voiceover:**
+```
+Indischer Grillkäse, der nicht schmilzt: Paneer Tikka.
+
+Zweihundertfünfzig Gramm Paneer in Würfel schneiden.
+
+Hundertfünfzig Gramm Joghurt mit zwei Esslöffeln Tikka-Masala-Paste verrühren und den Paneer darin wenden.
+
+Paprika und rote Zwiebel in große Stücke schneiden und abwechselnd mit dem Käse auf Spieße stecken.
+
+Jetzt der Trick: In einer richtig heißen Pfanne ohne viel Öl braten, bis die Ränder schwarz werden. Je Seite zwei Minuten.
+
+Limette drüber.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Four Indian paneer tikka skewers on a black cast-iron grill pan, cubes of paneer cheese coated in bright orange-red yogurt tikka marinade with charred blackened edges, alternating with chunks of red bell pepper and red onion, lime wedges and a small bowl of yogurt dip beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a block of white paneer cheese on a wooden board, a small bowl of plain yogurt, a small jar of orange-red tikka masala paste, one red bell pepper, one red onion, one lime. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `A bowl of white paneer cubes being stirred into orange-red tikka yogurt marinade with a spoon, a cut red bell pepper and red onion pieces beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Hands threading orange marinated paneer cubes, red bell pepper and red onion chunks onto wooden skewers, two finished skewers lying on a board. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `Paneer tikka skewers searing in a smoking hot black cast-iron grill pan on a gas stove, the paneer edges charred black, a hand turning one skewer. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Indischer Grillkäse, der nicht schmilzt 🇮🇳🔥 Paneer Tikka aus der Pfanne in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #paneer #paneertikka #indischessen #vegetarisch #foodtok #loeffelweise
+
+---
+
+## Rezept 27 – Elote-Maissalat, mexikanischer Röstmais (10 Min)
+**Zutaten:** 1 Dose Mais (300 g) · 2 EL Mayonnaise · 50 g Feta · 1 Limette · 1 TL Chiliflocken · ½ Bund Koriander
+
+**Voiceover:**
+```
+Mexikos Straßenmais, aber als Salat aus der Dose: Elote.
+
+Eine Dose Mais gut abtropfen lassen.
+
+Jetzt der Trick: Ohne Öl in eine sehr heiße Pfanne und fünf Minuten nicht umrühren. So bekommt der Mais schwarze Röststellen.
+
+In eine Schüssel geben. Zwei Esslöffel Mayo, den Saft einer Limette und einen Teelöffel Chiliflocken unterrühren.
+
+Fünfzig Gramm Feta drüberbröseln und Koriander drauf.
+
+Rauchig, cremig, scharf.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Mexican elote corn salad in a shallow white bowl: golden sweet corn kernels with dark charred spots, creamy lime mayo coating, crumbled white feta on top, red chili flakes, fresh green coriander leaves, a lime wedge on the side. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: an open can of yellow sweet corn, a small bowl of mayonnaise, a block of white feta on parchment, one lime, a tiny bowl of red chili flakes, a bunch of fresh coriander. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Yellow corn kernels roasting in a dry black cast-iron pan on a gas stove, many kernels with dark blackened charred spots, light smoke rising. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `A white bowl of charred corn kernels, a hand squeezing a lime over it, a spoonful of mayonnaise and red chili flakes being stirred in. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A hand crumbling white feta cheese over a bowl of creamy charred corn salad, chopped coriander beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Mexikos Straßenmais als Salat – aus der Dose 🇲🇽🌽 Elote in 10 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #elote #mais #mexikanischessen #salat #foodtok #loeffelweise
+
+---
+
+## Rezept 28 – Mapo Tofu, scharfer Sichuan-Tofu (15 Min)
+**Zutaten:** 400 g Seidentofu · 150 g Rinderhack · 2 EL Chili-Bohnenpaste (Doubanjiang, Asia-Markt) · 2 Knoblauchzehen · 200 ml Wasser · 2 Frühlingszwiebeln
+
+**Voiceover:**
+```
+Das schärfste Gericht aus Sichuan, und du brauchst nur fünfzehn Minuten: Mapo Tofu.
+
+Hundertfünfzig Gramm Hack in einer heißen Pfanne krümelig braten.
+
+Zwei Knoblauchzehen und zwei Esslöffel Chili-Bohnenpaste dazu, eine Minute rösten, bis das Öl rot wird.
+
+Zweihundert Milliliter Wasser dazu.
+
+Jetzt der Trick: Den weichen Seidentofu in Würfeln vorsichtig reinschieben und nur schwenken, nicht rühren. Fünf Minuten köcheln.
+
+Frühlingszwiebeln drüber, mit Reis essen.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Chinese mapo tofu in a black wok: soft white silken tofu cubes in glossy fiery red chili oil sauce with crumbled browned minced beef, sprinkled with green spring onion rings, a small bowl of white rice beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a block of white silken tofu, raw minced beef on parchment, a small jar of dark red chili bean paste, two garlic cloves, a glass of water, two spring onions. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Minced beef browning and crumbling in a black wok on a gas stove, a spoon of dark red chili bean paste and chopped garlic being added, red oil appearing. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Soft white silken tofu cubes being gently slid from a cutting board into bubbling red chili sauce with minced beef in a black wok. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `Bubbling red mapo tofu sauce with white tofu cubes in a black wok on a gas stove, a hand sprinkling green spring onion rings on top. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Das schärfste Gericht aus Sichuan 🇨🇳🌶️ Mapo Tofu in 15 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #mapotofu #tofu #chinesischessen #scharf #foodtok #loeffelweise

@@ -47,7 +47,7 @@ Regeln für neue Rezepte:
 | 21 | 15.12.2026 (Di) 18 Uhr | Lomo Saltado – peruanische Steak-Pommes-Pfanne | 15 Min | Video fertig |
 | 22 | 16.12.2026 (Mi) 12 Uhr | Kimchi-Käse-Toastie mit Käsekruste | 10 Min | Video fertig |
 | 23 | 16.12.2026 (Mi) 18 Uhr | Kefta-Tajine – marokkanische Hackbällchen mit Ei | 15 Min | Video fertig |
-| 24 | 21.12.2026 (Mo) 12 Uhr | Knusprige Gnocchi mit Pesto Rosso & Burrata | 12 Min | vorgeschlagen |
+| 24 | 21.12.2026 (Mo) 12 Uhr | Knusprige Gnocchi mit Pesto Rosso & Burrata | 12 Min | Video fertig |
 | 25 | 21.12.2026 (Mo) 18 Uhr | Mie Goreng – indonesische gebratene Nudeln mit Hähnchen | 15 Min | vorgeschlagen |
 | 26 | 21.12.2026 (Mo) extra | Paneer Tikka aus der Pfanne | 15 Min | vorgeschlagen |
 | 27 | 21.12.2026 (Mo) extra | Elote-Maissalat – mexikanischer Röstmais | 10 Min | vorgeschlagen |

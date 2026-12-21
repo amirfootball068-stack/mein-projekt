@@ -1,0 +1,366 @@
+{
+ "datei": "rezepte/r26/stimme.mp3",
+ "dauer": 30.040813,
+ "woerter": [
+  {
+   "wort": "Indischer",
+   "von": 0.0,
+   "bis": 0.36
+  },
+  {
+   "wort": "Grillkäse,",
+   "von": 0.36,
+   "bis": 1.12
+  },
+  {
+   "wort": "der",
+   "von": 1.14,
+   "bis": 1.32
+  },
+  {
+   "wort": "nicht",
+   "von": 1.32,
+   "bis": 1.6
+  },
+  {
+   "wort": "schmilzt.",
+   "von": 1.6,
+   "bis": 2.1
+  },
+  {
+   "wort": "Paneer-Tikka.",
+   "von": 2.32,
+   "bis": 3.2
+  },
+  {
+   "wort": "250",
+   "von": 3.54,
+   "bis": 4.22
+  },
+  {
+   "wort": "Gramm",
+   "von": 4.22,
+   "bis": 4.96
+  },
+  {
+   "wort": "Paneer",
+   "von": 4.96,
+   "bis": 5.38
+  },
+  {
+   "wort": "in",
+   "von": 5.38,
+   "bis": 5.54
+  },
+  {
+   "wort": "Würfel",
+   "von": 5.54,
+   "bis": 5.9
+  },
+  {
+   "wort": "schneiden.",
+   "von": 5.9,
+   "bis": 6.3
+  },
+  {
+   "wort": "150",
+   "von": 6.46,
+   "bis": 7.04
+  },
+  {
+   "wort": "Gramm",
+   "von": 7.04,
+   "bis": 7.58
+  },
+  {
+   "wort": "Joghurt",
+   "von": 7.58,
+   "bis": 8.02
+  },
+  {
+   "wort": "mit",
+   "von": 8.02,
+   "bis": 8.24
+  },
+  {
+   "wort": "2",
+   "von": 8.24,
+   "bis": 8.48
+  },
+  {
+   "wort": "Esslöffeln",
+   "von": 8.48,
+   "bis": 9.14
+  },
+  {
+   "wort": "Tikka-Masala-Paste",
+   "von": 9.14,
+   "bis": 10.14
+  },
+  {
+   "wort": "verrühren",
+   "von": 10.14,
+   "bis": 10.6
+  },
+  {
+   "wort": "und",
+   "von": 10.6,
+   "bis": 11.04
+  },
+  {
+   "wort": "den",
+   "von": 11.04,
+   "bis": 11.18
+  },
+  {
+   "wort": "Paneer",
+   "von": 11.18,
+   "bis": 11.6
+  },
+  {
+   "wort": "darin",
+   "von": 11.6,
+   "bis": 11.88
+  },
+  {
+   "wort": "wenden.",
+   "von": 11.88,
+   "bis": 12.12
+  },
+  {
+   "wort": "Paprika",
+   "von": 12.46,
+   "bis": 13.1
+  },
+  {
+   "wort": "und",
+   "von": 13.1,
+   "bis": 13.34
+  },
+  {
+   "wort": "rote",
+   "von": 13.34,
+   "bis": 13.68
+  },
+  {
+   "wort": "Zwiebel",
+   "von": 13.68,
+   "bis": 14.1
+  },
+  {
+   "wort": "in",
+   "von": 14.1,
+   "bis": 14.26
+  },
+  {
+   "wort": "große",
+   "von": 14.26,
+   "bis": 14.56
+  },
+  {
+   "wort": "Stücke",
+   "von": 14.56,
+   "bis": 14.96
+  },
+  {
+   "wort": "schneiden",
+   "von": 14.96,
+   "bis": 15.42
+  },
+  {
+   "wort": "und",
+   "von": 15.42,
+   "bis": 15.82
+  },
+  {
+   "wort": "abwechselnd",
+   "von": 15.82,
+   "bis": 16.5
+  },
+  {
+   "wort": "mit",
+   "von": 16.5,
+   "bis": 16.58
+  },
+  {
+   "wort": "dem",
+   "von": 16.58,
+   "bis": 16.72
+  },
+  {
+   "wort": "Käse",
+   "von": 16.72,
+   "bis": 17.12
+  },
+  {
+   "wort": "auf",
+   "von": 17.12,
+   "bis": 17.26
+  },
+  {
+   "wort": "Spieße",
+   "von": 17.26,
+   "bis": 17.62
+  },
+  {
+   "wort": "stecken.",
+   "von": 17.62,
+   "bis": 17.98
+  },
+  {
+   "wort": "Jetzt",
+   "von": 18.14,
+   "bis": 18.74
+  },
+  {
+   "wort": "der",
+   "von": 18.74,
+   "bis": 18.9
+  },
+  {
+   "wort": "Trick.",
+   "von": 18.9,
+   "bis": 19.18
+  },
+  {
+   "wort": "In",
+   "von": 19.36,
+   "bis": 19.74
+  },
+  {
+   "wort": "einer",
+   "von": 19.74,
+   "bis": 19.92
+  },
+  {
+   "wort": "richtig",
+   "von": 19.92,
+   "bis": 20.32
+  },
+  {
+   "wort": "heißen",
+   "von": 20.32,
+   "bis": 20.8
+  },
+  {
+   "wort": "Pfanne",
+   "von": 20.8,
+   "bis": 21.12
+  },
+  {
+   "wort": "ohne",
+   "von": 21.12,
+   "bis": 21.36
+  },
+  {
+   "wort": "viel",
+   "von": 21.36,
+   "bis": 21.68
+  },
+  {
+   "wort": "Öl",
+   "von": 21.68,
+   "bis": 22.0
+  },
+  {
+   "wort": "braten,",
+   "von": 22.0,
+   "bis": 22.34
+  },
+  {
+   "wort": "bis",
+   "von": 22.38,
+   "bis": 22.78
+  },
+  {
+   "wort": "die",
+   "von": 22.78,
+   "bis": 22.96
+  },
+  {
+   "wort": "Ränder",
+   "von": 22.96,
+   "bis": 23.26
+  },
+  {
+   "wort": "schwarz",
+   "von": 23.26,
+   "bis": 23.62
+  },
+  {
+   "wort": "werden.",
+   "von": 23.62,
+   "bis": 23.84
+  },
+  {
+   "wort": "Je",
+   "von": 24.12,
+   "bis": 24.42
+  },
+  {
+   "wort": "Seite",
+   "von": 24.42,
+   "bis": 24.74
+  },
+  {
+   "wort": "2",
+   "von": 24.74,
+   "bis": 25.12
+  },
+  {
+   "wort": "Minuten.",
+   "von": 25.12,
+   "bis": 25.48
+  },
+  {
+   "wort": "Limette",
+   "von": 25.9,
+   "bis": 26.42
+  },
+  {
+   "wort": "drüber.",
+   "von": 26.42,
+   "bis": 26.8
+  },
+  {
+   "wort": "Speicher",
+   "von": 26.92,
+   "bis": 27.6
+  },
+  {
+   "wort": "dir",
+   "von": 27.6,
+   "bis": 27.76
+  },
+  {
+   "wort": "das",
+   "von": 27.76,
+   "bis": 27.92
+  },
+  {
+   "wort": "Rezept.",
+   "von": 27.92,
+   "bis": 28.3
+  },
+  {
+   "wort": "Morgen",
+   "von": 28.32,
+   "bis": 28.84
+  },
+  {
+   "wort": "kommt",
+   "von": 28.84,
+   "bis": 29.18
+  },
+  {
+   "wort": "das",
+   "von": 29.18,
+   "bis": 29.38
+  },
+  {
+   "wort": "Nächste.",
+   "von": 29.38,
+   "bis": 29.74
+  }
+ ]
+}

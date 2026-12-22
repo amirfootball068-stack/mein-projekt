@@ -49,9 +49,9 @@ Regeln für neue Rezepte:
 | 23 | 16.12.2026 (Mi) 18 Uhr | Kefta-Tajine – marokkanische Hackbällchen mit Ei | 15 Min | Video fertig |
 | 24 | 21.12.2026 (Mo) 12 Uhr | Knusprige Gnocchi mit Pesto Rosso & Burrata | 12 Min | Video fertig |
 | 25 | 21.12.2026 (Mo) 18 Uhr | Mie Goreng – indonesische gebratene Nudeln mit Hähnchen | 15 Min | Video fertig |
-| 26 | 21.12.2026 (Mo) extra | Paneer Tikka aus der Pfanne | 15 Min | Video fertig |
-| 27 | 21.12.2026 (Mo) extra | Elote-Maissalat – mexikanischer Röstmais | 10 Min | vorgeschlagen |
-| 28 | 21.12.2026 (Mo) extra | Mapo Tofu – scharfer Sichuan-Tofu | 15 Min | vorgeschlagen |
+| 26 | 21.12.2026 (Mo) 16 Uhr | Paneer Tikka aus der Pfanne | 15 Min | Video fertig |
+| 27 | 22.12.2026 (Di) 18 Uhr | Elote-Maissalat – mexikanischer Röstmais | 10 Min | vorgeschlagen |
+| 28 | 22.12.2026 (Di) 12 Uhr | Mapo Tofu – scharfer Sichuan-Tofu | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl

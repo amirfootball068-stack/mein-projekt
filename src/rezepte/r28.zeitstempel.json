@@ -1,0 +1,366 @@
+{
+ "datei": "rezepte/r28/stimme.mp3",
+ "dauer": 31.555875,
+ "woerter": [
+  {
+   "wort": "Das",
+   "von": 0.0,
+   "bis": 0.12
+  },
+  {
+   "wort": "schärfste",
+   "von": 0.12,
+   "bis": 0.6
+  },
+  {
+   "wort": "Gericht",
+   "von": 0.6,
+   "bis": 0.98
+  },
+  {
+   "wort": "aus",
+   "von": 0.98,
+   "bis": 1.16
+  },
+  {
+   "wort": "Sichuan.",
+   "von": 1.16,
+   "bis": 1.58
+  },
+  {
+   "wort": "Und",
+   "von": 1.72,
+   "bis": 2.04
+  },
+  {
+   "wort": "du",
+   "von": 2.04,
+   "bis": 2.12
+  },
+  {
+   "wort": "brauchst",
+   "von": 2.12,
+   "bis": 2.46
+  },
+  {
+   "wort": "nur",
+   "von": 2.46,
+   "bis": 2.6
+  },
+  {
+   "wort": "15",
+   "von": 2.6,
+   "bis": 2.98
+  },
+  {
+   "wort": "Minuten.",
+   "von": 2.98,
+   "bis": 3.44
+  },
+  {
+   "wort": "Mapo",
+   "von": 4.0,
+   "bis": 4.46
+  },
+  {
+   "wort": "Tofu.",
+   "von": 4.46,
+   "bis": 4.94
+  },
+  {
+   "wort": "150",
+   "von": 5.14,
+   "bis": 5.8
+  },
+  {
+   "wort": "Gramm",
+   "von": 5.8,
+   "bis": 6.4
+  },
+  {
+   "wort": "Hack",
+   "von": 6.4,
+   "bis": 6.62
+  },
+  {
+   "wort": "in",
+   "von": 6.62,
+   "bis": 6.8
+  },
+  {
+   "wort": "einer",
+   "von": 6.8,
+   "bis": 6.98
+  },
+  {
+   "wort": "heißen",
+   "von": 6.98,
+   "bis": 7.46
+  },
+  {
+   "wort": "Pfanne",
+   "von": 7.46,
+   "bis": 7.78
+  },
+  {
+   "wort": "krümelig",
+   "von": 7.78,
+   "bis": 8.32
+  },
+  {
+   "wort": "braten.",
+   "von": 8.32,
+   "bis": 8.7
+  },
+  {
+   "wort": "Zwei",
+   "von": 8.9,
+   "bis": 9.46
+  },
+  {
+   "wort": "Knoblauchzehen",
+   "von": 9.46,
+   "bis": 10.16
+  },
+  {
+   "wort": "und",
+   "von": 10.16,
+   "bis": 10.42
+  },
+  {
+   "wort": "zwei",
+   "von": 10.42,
+   "bis": 10.68
+  },
+  {
+   "wort": "Esslöffel",
+   "von": 10.68,
+   "bis": 11.28
+  },
+  {
+   "wort": "Chili-Bohnenpaste",
+   "von": 11.28,
+   "bis": 12.1
+  },
+  {
+   "wort": "dazu.",
+   "von": 12.1,
+   "bis": 12.38
+  },
+  {
+   "wort": "Eine",
+   "von": 12.52,
+   "bis": 13.06
+  },
+  {
+   "wort": "Minute",
+   "von": 13.06,
+   "bis": 13.36
+  },
+  {
+   "wort": "rösten,",
+   "von": 13.36,
+   "bis": 13.86
+  },
+  {
+   "wort": "bis",
+   "von": 13.9,
+   "bis": 14.14
+  },
+  {
+   "wort": "das",
+   "von": 14.14,
+   "bis": 14.32
+  },
+  {
+   "wort": "Öl",
+   "von": 14.32,
+   "bis": 14.66
+  },
+  {
+   "wort": "rot",
+   "von": 14.66,
+   "bis": 14.88
+  },
+  {
+   "wort": "wird.",
+   "von": 14.88,
+   "bis": 15.16
+  },
+  {
+   "wort": "200",
+   "von": 15.5,
+   "bis": 15.92
+  },
+  {
+   "wort": "Milliliter",
+   "von": 15.92,
+   "bis": 16.6
+  },
+  {
+   "wort": "Wasser",
+   "von": 16.6,
+   "bis": 16.86
+  },
+  {
+   "wort": "dazu.",
+   "von": 16.86,
+   "bis": 17.16
+  },
+  {
+   "wort": "Jetzt",
+   "von": 17.48,
+   "bis": 18.0
+  },
+  {
+   "wort": "der",
+   "von": 18.0,
+   "bis": 18.28
+  },
+  {
+   "wort": "Trick.",
+   "von": 18.28,
+   "bis": 18.58
+  },
+  {
+   "wort": "Den",
+   "von": 18.72,
+   "bis": 19.16
+  },
+  {
+   "wort": "weichen",
+   "von": 19.16,
+   "bis": 19.58
+  },
+  {
+   "wort": "Seidentofu",
+   "von": 19.58,
+   "bis": 20.4
+  },
+  {
+   "wort": "in",
+   "von": 20.4,
+   "bis": 20.56
+  },
+  {
+   "wort": "Würfeln",
+   "von": 20.56,
+   "bis": 21.04
+  },
+  {
+   "wort": "vorsichtig",
+   "von": 21.04,
+   "bis": 21.78
+  },
+  {
+   "wort": "reinschieben",
+   "von": 21.78,
+   "bis": 22.42
+  },
+  {
+   "wort": "und",
+   "von": 22.42,
+   "bis": 22.66
+  },
+  {
+   "wort": "nur",
+   "von": 22.66,
+   "bis": 23.02
+  },
+  {
+   "wort": "schwenken.",
+   "von": 23.02,
+   "bis": 23.58
+  },
+  {
+   "wort": "Nicht",
+   "von": 23.64,
+   "bis": 23.98
+  },
+  {
+   "wort": "rühren.",
+   "von": 23.98,
+   "bis": 24.4
+  },
+  {
+   "wort": "Fünf",
+   "von": 24.56,
+   "bis": 25.08
+  },
+  {
+   "wort": "Minuten",
+   "von": 25.08,
+   "bis": 25.3
+  },
+  {
+   "wort": "köcheln.",
+   "von": 25.3,
+   "bis": 25.88
+  },
+  {
+   "wort": "Frühlingszwiebeln",
+   "von": 26.4,
+   "bis": 27.06
+  },
+  {
+   "wort": "drüber",
+   "von": 27.06,
+   "bis": 27.36
+  },
+  {
+   "wort": "mit",
+   "von": 27.36,
+   "bis": 27.68
+  },
+  {
+   "wort": "Reis",
+   "von": 27.68,
+   "bis": 28.08
+  },
+  {
+   "wort": "essen.",
+   "von": 28.08,
+   "bis": 28.26
+  },
+  {
+   "wort": "Speicher",
+   "von": 28.26,
+   "bis": 29.06
+  },
+  {
+   "wort": "dir",
+   "von": 29.06,
+   "bis": 29.22
+  },
+  {
+   "wort": "das",
+   "von": 29.22,
+   "bis": 29.38
+  },
+  {
+   "wort": "Rezept.",
+   "von": 29.38,
+   "bis": 29.82
+  },
+  {
+   "wort": "Morgen",
+   "von": 29.88,
+   "bis": 30.32
+  },
+  {
+   "wort": "kommt",
+   "von": 30.32,
+   "bis": 30.62
+  },
+  {
+   "wort": "das",
+   "von": 30.62,
+   "bis": 30.82
+  },
+  {
+   "wort": "nächste.",
+   "von": 30.82,
+   "bis": 31.06
+  }
+ ]
+}

@@ -52,6 +52,8 @@ Regeln für neue Rezepte:
 | 26 | 21.12.2026 (Mo) 16 Uhr | Paneer Tikka aus der Pfanne | 15 Min | Video fertig |
 | 27 | 22.12.2026 (Di) 18 Uhr | Elote-Maissalat – mexikanischer Röstmais | 10 Min | Video fertig |
 | 28 | 22.12.2026 (Di) 12 Uhr | Mapo Tofu – scharfer Sichuan-Tofu | 15 Min | Video fertig |
+| 29 | 23.12.2026 (Mi) 12 Uhr | Bánh Tráng Nướng – vietnamesische Reispapier-Pizza | 8 Min | vorgeschlagen |
+| 30 | 23.12.2026 (Mi) 18 Uhr | Chicken Adobo – philippinisches Soja-Essig-Hähnchen | 15 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -911,3 +913,71 @@ Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Das schärfste Gericht aus Sichuan 🇨🇳🌶️ Mapo Tofu in 15 Minuten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #mapotofu #tofu #chinesischessen #scharf #foodtok #loeffelweise
+
+---
+
+## Rezept 29 – Bánh Tráng Nướng, vietnamesische Reispapier-Pizza (8 Min)
+Warum besonders: virales Streetfood aus Vietnam – Reispapier wird in der Pfanne zur knusprigen Pizza.
+**Zutaten (2 Stück):** 2 Blätter Reispapier · 2 Eier · 1 Frühlingszwiebel · 2 EL Mayonnaise · 1 EL Sriracha · 2 EL Röstzwiebeln
+
+**Voiceover:**
+```
+Die Pizza aus Vietnam ist aus Reispapier, und sie ist in fünf Minuten fertig: Bánh Tráng Nướng.
+
+Ein Blatt Reispapier trocken in eine Pfanne legen, mittlere Hitze.
+
+Ein Ei direkt draufschlagen und mit einem Löffel bis an den Rand verstreichen.
+
+Eine gehackte Frühlingszwiebel drüber.
+
+Jetzt der Trick: Nicht wenden. Warten, bis das Reispapier unten knusprig wird und das Ei fest ist. Etwa drei Minuten.
+
+Mayo und Sriracha in Streifen drüber, Röstzwiebeln drauf, zusammenklappen.
+
+Wie Streetfood in Saigon.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Vietnamese banh trang nuong rice paper pizza on a black plate: a round crispy golden rice paper sheet covered with a thin set layer of egg, green spring onion slices, zigzag stripes of white mayonnaise and red sriracha, crispy fried onions on top, one piece folded in half beside it showing the crispy edge. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a stack of round white rice paper sheets, two brown eggs, one spring onion, a small bowl of mayonnaise, a small bowl of red sriracha sauce, a small bowl of crispy fried onions. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `A round dry rice paper sheet lying flat in a black non-stick pan on a gas stove, a raw egg just cracked onto the middle of it. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `A spoon spreading beaten egg evenly across a round rice paper sheet in a black pan up to the edges, chopped green spring onion being sprinkled on, the edges turning crisp and bubbly. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A hand drawing zigzag stripes of mayonnaise and red sriracha over the egg-covered crispy rice paper in a black pan, crispy fried onions scattered on top. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Pizza aus Reispapier?! 🇻🇳 Das virale Streetfood aus Vietnam in 8 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #banhtrangnuong #reispapier #vietnamesischessen #streetfood #foodtok #loeffelweise
+
+---
+
+## Rezept 30 – Chicken Adobo, philippinisches Soja-Essig-Hähnchen (15 Min)
+Warum besonders: das Nationalgericht der Philippinen – kaum jemand kennt es, nur 6 Zutaten, Sauce wird von allein dick und glänzend.
+**Zutaten:** 500 g Hähnchenschenkel (ohne Knochen) · 100 ml Sojasauce · 70 ml heller Essig (Reis- oder Apfelessig) · 4 Knoblauchzehen · 2 Lorbeerblätter · 1 TL schwarzer Pfeffer (grob)
+
+**Voiceover:**
+```
+Das Nationalgericht der Philippinen, und du brauchst nur sechs Zutaten: Chicken Adobo.
+
+Fünfhundert Gramm Hähnchenschenkel in Stücke schneiden und fünf Minuten scharf anbraten.
+
+Vier zerdrückte Knoblauchzehen kurz mitbraten.
+
+Hundert Milliliter Sojasauce und siebzig Milliliter Essig dazu, zwei Lorbeerblätter und viel schwarzen Pfeffer.
+
+Jetzt der Trick: Nach dem Essig erst mal nicht umrühren. So kocht die Schärfe raus. Dann zehn Minuten köcheln, bis die Sauce dick und glänzend ist.
+
+Mit Reis essen.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `Filipino chicken adobo in a black pan: glossy dark brown caramelized chicken thigh pieces in a thick shiny soy-vinegar glaze, whole garlic cloves, two bay leaves, cracked black pepper, a white bowl of steamed rice beside. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: raw boneless chicken thighs on parchment, a small glass of dark soy sauce, a small glass of clear vinegar, a whole garlic bulb with a few peeled cloves, three dried bay leaves, a small bowl of black peppercorns. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Bite-sized chicken thigh pieces searing golden brown in a black pan on a gas stove, crushed garlic cloves added between them. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Dark soy sauce and clear vinegar being poured over browned chicken pieces in a black pan, two bay leaves and black peppercorns added, bubbling liquid. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `Chicken pieces in a black pan simmering in a reduced thick glossy dark brown sauce, a wooden spoon lifting one shiny glazed piece. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „Das Nationalgericht der Philippinen 🇵🇭 Chicken Adobo mit nur 6 Zutaten. Speichern & nachmachen 🔖“
+**Hashtags:** #rezept #schnellerezepte #chickenadobo #haehnchen #philippinischessen #abendessen #foodtok #loeffelweise

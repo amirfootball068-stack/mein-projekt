@@ -52,8 +52,9 @@ Regeln für neue Rezepte:
 | 26 | 21.12.2026 (Mo) 16 Uhr | Paneer Tikka aus der Pfanne | 15 Min | Video fertig |
 | 27 | 22.12.2026 (Di) 18 Uhr | Elote-Maissalat – mexikanischer Röstmais | 10 Min | Video fertig |
 | 28 | 22.12.2026 (Di) 12 Uhr | Mapo Tofu – scharfer Sichuan-Tofu | 15 Min | Video fertig |
-| 29 | 26.12.2026 (Sa) 12 Uhr | Bánh Tráng Nướng – vietnamesische Reispapier-Pizza | 8 Min | vorgeschlagen |
-| 30 | 26.12.2026 (Sa) 18 Uhr | Chicken Adobo – philippinisches Soja-Essig-Hähnchen | 15 Min | vorgeschlagen |
+| 29 | Reserve (noch offen) | Bánh Tráng Nướng – vietnamesische Reispapier-Pizza | 8 Min | vorgeschlagen |
+| 30 | 27.12.2026 (So) 18 Uhr | Chicken Adobo – philippinisches Soja-Essig-Hähnchen | 15 Min | vorgeschlagen |
+| 31 | 27.12.2026 (So) 12 Uhr | BOWL-SONNTAG: Falafel-Hummus-Bowl | 12 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
 - Mango-Kokos-Bowl
@@ -981,3 +982,36 @@ Speicher dir das Rezept, morgen kommt das nächste.
 
 **Caption:** „Das Nationalgericht der Philippinen 🇵🇭 Chicken Adobo mit nur 6 Zutaten. Speichern & nachmachen 🔖“
 **Hashtags:** #rezept #schnellerezepte #chickenadobo #haehnchen #philippinischessen #abendessen #foodtok #loeffelweise
+
+---
+
+## Rezept 31 – BOWL-SONNTAG: Falafel-Hummus-Bowl (12 Min)
+Warum besonders: bunteste Bowl bisher, alles aus dem Supermarkt (TK-Falafel, fertiger Hummus) – herzhaft statt süß.
+**Zutaten:** 8 TK-Falafel · 60 g Couscous · 3 EL Hummus · ½ Gurke · 100 g Kirschtomaten · 2 EL Granatapfelkerne
+
+**Voiceover:**
+```
+Die bunteste Bowl der Woche, und alles kommt aus dem Supermarkt. Bowl-Sonntag: Falafel-Hummus-Bowl.
+
+Sechzig Gramm Couscous mit der gleichen Menge kochendem Wasser übergießen, fünf Minuten abgedeckt quellen lassen.
+
+Acht Tiefkühl-Falafel in etwas Öl sechs Minuten rundum knusprig braten.
+
+Eine halbe Gurke und hundert Gramm Kirschtomaten klein schneiden.
+
+Jetzt der Trick: Drei Esslöffel Hummus mit dem Löffelrücken als Welle in die Schüssel streichen. Dann alles nebeneinander anrichten.
+
+Granatapfelkerne drüber. Knusprig, frisch, satt.
+
+Speicher dir das Rezept, morgen kommt das nächste.
+```
+
+**Bilder (Gemini):**
+1. Hook: `A wide white bowl arranged in colorful sections: fluffy yellow couscous, golden crispy falafel balls with one cut in half showing the green herby inside, a swirl of creamy hummus spread in a wave along the bowl, diced fresh cucumber, halved red cherry tomatoes, sprinkled with ruby red pomegranate seeds. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+2. Zutaten: `Ingredients laid out neatly: a small bowl of dry couscous, a plate of frozen falafel balls, a small bowl of hummus, half a cucumber, a handful of red cherry tomatoes, a small bowl of pomegranate seeds. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+3. Schritt 1: `Boiling water being poured from a kettle over dry couscous in a white bowl, steam rising. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+4. Schritt 2: `Golden crispy falafel balls frying in a little oil in a black pan on a gas stove, turned with tongs, browned on all sides. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+5. Schritt 3: `A spoon spreading creamy hummus in a wave shape along the side of a wide white bowl, fluffy couscous, diced cucumber and halved cherry tomatoes already beside it. STYLE: vertical 9:16, top-down overhead food photography, light beige stone kitchen countertop, soft natural daylight from the left, clean minimal styling, fresh appetizing colors, realistic, no text, no logos, no hands with distorted fingers.`
+
+**Caption:** „BOWL-SONNTAG 🥣 Falafel-Hummus-Bowl – alles aus dem Supermarkt, fertig in 12 Minuten. Speichern & nachmachen 🔖“
+**Hashtags:** #bowlsonntag #rezept #schnellerezepte #falafel #hummus #bowl #foodtok #loeffelweise

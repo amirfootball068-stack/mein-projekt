@@ -52,8 +52,8 @@ Regeln für neue Rezepte:
 | 26 | 21.12.2026 (Mo) 16 Uhr | Paneer Tikka aus der Pfanne | 15 Min | Video fertig |
 | 27 | 22.12.2026 (Di) 18 Uhr | Elote-Maissalat – mexikanischer Röstmais | 10 Min | Video fertig |
 | 28 | 22.12.2026 (Di) 12 Uhr | Mapo Tofu – scharfer Sichuan-Tofu | 15 Min | Video fertig |
-| 29 | 28.12.2026 (Mo) 12 Uhr | Bánh Tráng Nướng – vietnamesische Reispapier-Pizza | 8 Min | vorgeschlagen |
-| 30 | 28.12.2026 (Mo) 18 Uhr | Chicken Adobo – philippinisches Soja-Essig-Hähnchen | 15 Min | vorgeschlagen |
+| 29 | 29.12.2026 (Di) 12 Uhr | Bánh Tráng Nướng – vietnamesische Reispapier-Pizza | 8 Min | vorgeschlagen |
+| 30 | 29.12.2026 (Di) 18 Uhr | Chicken Adobo – philippinisches Soja-Essig-Hähnchen | 15 Min | vorgeschlagen |
 | 31 | 03.01.2027 (So) 12 Uhr | BOWL-SONNTAG: Falafel-Hummus-Bowl | 12 Min | vorgeschlagen |
 
 ## Bowl-Sonntag-Ideen
